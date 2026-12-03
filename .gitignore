@@ -1,0 +1,15 @@
+# Backups & Temporary Files
+*.bak
+*.tmp
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Node modules / Scratch
+node_modules/
+scratch/
+
+google-pool-proxy/
