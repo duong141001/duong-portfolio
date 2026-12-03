@@ -42,13 +42,12 @@
     if (motion.matches || !Element.prototype.animate || !window.IntersectionObserver) return;
 
     observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (!entry.isIntersecting) return;
+      entries.filter(entry => entry.isIntersecting).forEach((entry, i) => {
         observer.unobserve(entry.target);
         animate(entry.target, [
-          { opacity: .35, transform: 'translateY(14px)' },
+          { opacity: 0, transform: 'translateY(32px)' },
           { opacity: 1, transform: 'translateY(0)' }
-        ], { duration: 480, easing: 'cubic-bezier(.2,.65,.3,1)' });
+        ], { duration: 700, delay: i * 110, fill: 'backwards', easing: 'cubic-bezier(.2,.65,.3,1)' });
       });
     }, { threshold: .08 });
 

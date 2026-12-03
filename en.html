@@ -125,6 +125,18 @@
     dt { font-weight: 700; margin-bottom: 6px; }
     dd { margin: 0 0 18px; color: var(--muted); }
     dd:last-child { margin-bottom: 0; }
+    .metric-surface { background: #140b0c; color: var(--ink); padding: 28px; display: grid; gap: 22px; }
+    .metric-surface .metric-label { font-size: .8125rem; letter-spacing: .08em; text-transform: uppercase; color: #c3b7b5; margin-bottom: 6px; }
+    .metric-surface .metric-value { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(2.4rem, 6vw, 3.4rem); line-height: 1; margin: 0; }
+    .metric-surface .metric-value > span:not(.metric-from) { color: var(--accent); }
+    .metric-surface .metric-from { color: #8f8483; font-size: .55em; font-weight: 600; }
+    .metric-surface figcaption { font-size: .8125rem; color: #c3b7b5; border-top: 1px solid var(--line); padding-top: 14px; }
+    .why-list { margin: 0; padding-left: 1.1rem; }
+    .why-list li { margin-bottom: 10px; }
+    .why-list strong { color: var(--ink); }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+    .tag-list li { margin: 0; border: 1px solid var(--line); padding: 4px 12px; font-size: .8125rem; color: var(--ink); }
+    .project-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; }
     .timeline { position: relative; isolation: isolate; list-style: none; padding: 0 0 0 24px; margin: 32px 0 0; }
     .timeline::before, .timeline::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background: var(--line); z-index: -1; }
     .timeline::after { background: var(--accent); transform: scaleY(var(--timeline-progress, 1)); transform-origin: top; }
@@ -148,6 +160,34 @@
       .button, .contact-links a, .email { transition: color .2s, background-color .2s, border-color .2s; }
       .project-evidence { transition: border-color .2s; }
       .project:hover .project-evidence { border-color: var(--accent); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .hm-ring-mid, .hm-ring-outer, .hm-nodes path { transform-box: fill-box; transform-origin: center; }
+      .hm-ring-mid { animation: hm-spin 48s linear infinite; }
+      .hm-ring-outer { animation: hm-spin-rev 90s linear infinite; }
+      .hm-nodes path { animation: hm-twinkle 2.8s ease-in-out infinite; }
+      .hm-nodes circle { animation: hm-pulse 3.6s ease-in-out infinite; }
+      .portrait { animation: hm-rise 1s cubic-bezier(.2,.65,.3,1) both; }
+      .hero-content > * { animation: hm-rise .8s cubic-bezier(.2,.65,.3,1) both; }
+      .hero-content > :nth-child(1) { animation-delay: 0.15s; }
+      .hero-content > :nth-child(2) { animation-delay: 0.30s; }
+      .hero-content > :nth-child(3) { animation-delay: 0.45s; }
+      .hero-content > :nth-child(4) { animation-delay: 0.60s; }
+      .hero-content > :nth-child(5) { animation-delay: 0.75s; }
+      .hero-aside { animation: hm-rise .8s .9s cubic-bezier(.2,.65,.3,1) both; }
+      .project, .skill, .job { transition: transform .3s cubic-bezier(.2,.65,.3,1); }
+      .project:hover, .skill:hover { transform: translateY(-4px); }
+      .logo-surface img { transition: transform .4s cubic-bezier(.2,.65,.3,1); }
+      .project:hover .logo-surface img { transform: scale(1.04); }
+      .timeline .job::before { transition: background-color .3s, box-shadow .3s; }
+      .timeline .job:hover::before { background: var(--accent); box-shadow: 0 0 0 6px rgba(243,77,89,.18); }
+      .hero-cta::before { display: inline-block; animation: hm-nudge 2.4s ease-in-out infinite; }
+      @keyframes hm-spin { to { transform: rotate(360deg); } }
+      @keyframes hm-spin-rev { from { transform: rotate(-120deg); } to { transform: rotate(-480deg); } }
+      @keyframes hm-twinkle { 0%, 100% { opacity: .9; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
+      @keyframes hm-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+      @keyframes hm-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+      @keyframes hm-nudge { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(3px, -3px); } }
     }
     @media (min-width: 768px) {
       .wrap { width: min(100% - 64px, 1200px); }
@@ -203,10 +243,10 @@
             <p class="eyebrow">Introduction</p>
             <h1>Dương Nguyễn</h1>
             <p class="role">Scrum Master &amp; Project Coordinator</p>
-            <p class="hero-copy">I set my sights on Project Management from the start and chose QA as a stepping stone to test products directly and gather user feedback. I later worked as a Project Coordinator / Scrum Master, bringing PO, Design, Dev and QA together to clarify requirements and address delivery blockers.</p>
+            <p class="hero-copy">Bachelor of Information Technology (RMIT University) with 3 years of experience in the game industry, aiming for Project Management from the start. Started in QA to test products directly and gather user feedback, then worked as a Project Coordinator / Scrum Master, connecting PO, Game Design, Dev and QA to clarify requirements and resolve delivery blockers.</p>
             <a class="hero-cta" href="en.html#du-an">Explore projects ↓</a>
           </div>
-          <aside class="hero-aside" aria-label="Product perspective"><p><strong>Product<br>perspective</strong>I care about the need a feature addresses, why it should be prioritised and what gets in the way of delivery.</p></aside>
+          <aside class="hero-aside" aria-label="Product perspective"><p><strong>Product<br>perspective</strong>Focused on the need a feature addresses, why it should be prioritised and what gets in the way of delivery.</p></aside>
         </div>
       </div>
     </section>
@@ -219,38 +259,39 @@
           <div class="skill">
             <h3>Agile &amp; Delivery Management</h3>
             <ul>
-              <li><strong>Scrum Events:</strong> facilitate Sprint Planning, Daily Scrum, Sprint Review and Sprint Retrospective; support self-management and focus on the Sprint Goal.</li>
-              <li><strong>Product Thinking &amp; Backlog Refinement:</strong> consider user needs, value and reasons for prioritisation; clarify User Stories and Acceptance Criteria with PO, Dev and QA.</li>
-              <li><strong>Kanban &amp; Lean:</strong> use Task Logs, Blocked Time, In-progress Time and WIP to identify bottlenecks.</li>
+              <li><strong>Scrum Events:</strong> Facilitated Sprint Planning, Daily Scrum, Sprint Review and Sprint Retrospective, helping the team self-manage and stay on the Sprint Goal.</li>
+              <li><strong>Product Thinking &amp; Backlog Refinement:</strong> Worked with PO, Dev and QA to clarify User Stories and Acceptance Criteria, based on user needs, value and reasons for prioritisation.</li>
+              <li><strong>Kanban &amp; Lean:</strong> Tracked Task Logs, Blocked Time, In-progress Time and WIP to find bottlenecks.</li>
             </ul>
           </div>
           <div class="skill">
             <h3>Coaching &amp; Leadership</h3>
             <ul>
-              <li><strong>Team Facilitation:</strong> keep discussions focused, make room for team input and agree on ways of working.</li>
-              <li><strong>Cross-functional Collaboration:</strong> connect PO, Design, Dev and QA directly; keep stakeholders informed of progress and risks.</li>
-              <li><strong>Conflict Resolution &amp; Mentoring:</strong> understand the causes of disagreements and support teammates through one-to-one conversations and onboarding.</li>
+              <li><strong>Team Facilitation:</strong> Kept discussions focused, helped members share their views and agree on ways of working.</li>
+              <li><strong>Cross-functional Collaboration:</strong> Connected PO, Game Design, Dev and QA, and kept stakeholders updated on progress and risks.</li>
+              <li><strong>Conflict Resolution &amp; Mentoring:</strong> Found the causes of disagreements, ran one-to-one talks, and supported and coached new members.</li>
             </ul>
           </div>
           <div class="skill">
             <h3>Technical Knowledge</h3>
             <ul>
-              <li><strong>SDLC &amp; QA:</strong> hands-on testing, Regression Testing, Root Cause analysis and fix verification with Dev.</li>
-              <li><strong>Definition of Done:</strong> agree on a shared quality standard, distinct from the Acceptance Criteria of individual items.</li>
-              <li><strong>Cloud Fundamentals:</strong> study cloud fundamentals, shared responsibility, security and cost; put them into practice by self-hosting small services on AWS.</li>
+              <li><strong>SDLC &amp; QA:</strong> Hands-on testing, regression testing, fix verification and Root Cause analysis with Dev.</li>
+              <li><strong>Definition of Done:</strong> Agreed on a team-wide quality standard, separate from the Acceptance Criteria of each item.</li>
+              <li><strong>Cloud Fundamentals:</strong> Studied cloud fundamentals, shared responsibility, security and cost, and self-hosted small services on AWS.</li>
             </ul>
           </div>
         </div>
         <div class="tools">
           <h3>Tools</h3>
-          <p><strong>Jira · Trello · n8n · Lark Base · AWS Management Console.</strong> I use work boards to track progress and bugs, and n8n, Lark Base and AI-assisted Reporting to consolidate data, always reviewing reports manually before sharing them.</p>
+          <p><strong>Jira · Trello · n8n · Lark Base · AWS Management Console.</strong> Used Jira and Trello to track progress and bugs; used n8n and Lark Base with AI to consolidate report data, with every output reviewed by a person.</p>
         </div>
         <div class="credentials">
           <h3>Credentials &amp; education</h3>
           <ul class="credential-list">
-            <li><strong>Professional Scrum Product Owner II</strong>Scrum.org · 11/2026. I pursued this to understand the PO perspective on product goals, user value and Backlog priorities, supporting my coordination work and direction toward Project / Product Management.</li>
+            <li><strong>Professional Scrum Product Owner II</strong>Scrum.org · 11/2026. Taken to understand the PO perspective on product goals, user value and Backlog priorities, supporting coordination work and the direction toward Project / Product Management.</li>
             <li><strong>Bachelor of Information Technology</strong>RMIT University · 2020–2023.</li>
             <li><strong>Registered Scrum Basic (RSB)</strong>12/2025 · Foundational Scrum knowledge.</li>
+            <li><strong>Essentials: Seven AI Project Patterns</strong>04/2026 · Practical Application of Gen AI for Project Manager.</li>
             <li><strong>AWS Cloud Practitioner Essentials</strong>11/2026 · A foundational course on cloud, shared responsibility, security and cost.</li>
           </ul>
         </div>
@@ -260,15 +301,15 @@
       <div class="wrap">
         <p class="eyebrow">02 / Projects</p>
         <h2>Personal projects</h2>
-        <p class="section-intro">I built Cosu and SkillToBand independently, from concept, requirements and design through development, testing and iteration.</p>
+        <p class="section-intro">Built Cosu and SkillToBand independently, from concept, requirements and design through development, testing and iteration.</p>
         <article class="project">
           <div class="project-heading"><h3>Cosu</h3><p>Cosplay Marketplace · Shop OS</p></div>
           <figure class="project-evidence">
             <div class="logo-surface cosu"><img src="assets/portfolio-b/cosu-logo.svg" width="400" height="120" loading="lazy" alt="Cosu logo"></div>
           </figure>
           <div class="project-details"><dl>
-            <dt>Problem</dt><dd>A platform for customers, shops and sellers to rent, buy, sell and exchange cosplay costumes, with a clear process from booking and deposits to pickup and returns.</dd>
-            <dt>My work</dt><dd>Design booking, deposit, handover and return flows; build a Shop OS for inventory and rental schedules.</dd>
+            <dt>Problem</dt><dd>A marketplace to rent, resell and exchange cosplay costumes for buyers, shops and admins, with a clear process from booking and deposits to pickup and returns. In development, not yet launched.</dd>
+            <dt>Work done</dt><dd>Designed booking, deposit, handover and return flows, built a Shop OS for inventory and rental schedules, and broke work down in Linear with Acceptance Criteria.</dd>
           </dl></div>
         </article>
         <article class="project">
@@ -278,17 +319,28 @@
           </figure>
           <div class="project-details"><dl>
             <dt>Problem</dt><dd>Turn YouTube videos, PDFs or specialist topics into English lessons, combining subject learning with practice across the four IELTS/TOEIC skills.</dd>
-            <dt>My work</dt><dd>Independently implement bilingual lessons, vocabulary with IPA, timestamp-based listening and AI-assisted speaking and writing practice. I also use the project to practise the full SDLC and improve how I build products.</dd>
+            <dt>Work done</dt><dd>Built bilingual lessons, vocabulary with IPA, timestamp-based listening and AI-assisted speaking and writing practice; used the project to practise the full SDLC and improve how products are built.</dd>
           </dl></div>
         </article>
         <article class="project">
-          <div class="project-heading"><h3>ChargeFair</h3><p>Personal project · Built for and submitted at the Confluent AI Day: Streamhouse Edition hackathon (APAC, online) · 3 Dec 2026</p></div>
+          <div class="project-heading"><h3>ChargeFair</h3><p>Personal project · Built for the Confluent AI Day: Streamhouse Edition hackathon, APAC · 3 Dec 2026</p></div>
+          <figure class="project-evidence metric-surface">
+            <div><p class="metric-label">Vehicles charged before departure</p><p class="metric-value"><span class="metric-from">18/24 →</span> <span>21/24</span></p></div>
+            <div><p class="metric-label">Unmet energy at departure</p><p class="metric-value"><span class="metric-from">42.48 →</span> <span>25.60</span> kWh</p></div>
+            <figcaption>Two runs compared on the same synthetic scenario, not production results.</figcaption>
+          </figure>
           <div class="project-details"><dl>
-            <dt>Problem</dt><dd>Allocate charging power across a fleet when station capacity drops.</dd>
-            <dt>My work</dt><dd>Built a 24-hour Python simulation for 24 vehicles across 3 sites. A Confluent Streaming Agent, called via Flink <code>AI_RUN_AGENT</code>, recommends one of the precomputed candidates. The app validates it locally, and only a human can approve it, for simulation only.</dd>
-            <dt>Simulation results</dt><dd>On the same synthetic scenario, one approved AI recommendation raised on-time departures from 18/24 to 21/24 and cut unmet energy from 42.48 to 25.60 kWh. These are results from a synthetic scenario, not production results.</dd>
-            <dt>Tools</dt><dd>Python · Confluent Cloud · Flink SQL · Streaming Agents · human-in-the-loop</dd>
-            <dt>Source code</dt><dd><a href="https://github.com/duong141001/chargefair" target="_blank" rel="noopener">View source</a></dd>
+            <dt>Problem</dt><dd>When a depot loses power, sharing it equally sounds fair, but a vehicle leaving soon may not get enough energy. A dispatcher needs to compare options, see why one ranks higher and decide whether to apply it.</dd>
+            <dt>Measuring success</dt><dd>Measured by the outcome a dispatcher cares about, not by AI output: the main metric is vehicles charged before departure, and unmet energy breaks ties between options.</dd>
+            <dt>Decisions and why</dt><dd><ul class="why-list">
+              <li><strong>AI recommends, it does not control:</strong> code precomputes two candidates, equal-share and earliest-departure; a Confluent Streaming Agent called via Flink <code>AI_RUN_AGENT</code> only picks one with a short explanation and cannot set charger power, so a wrong answer never reaches operations directly.</li>
+              <li><strong>A human makes the final call:</strong> the app re-checks version, feasibility and ranking, then only a dispatcher can approve it, for future simulated allocations.</li>
+              <li><strong>Conditions keep changing:</strong> every recommendation is versioned, stale ones are rejected and a repeated approval is never applied twice; at most 6 AI calls per simulated day, and without cloud access the system keeps equal-share and never fakes a recommendation.</li>
+            </ul></dd>
+            <dt>Work done</dt><dd>Built a 24-hour Python simulation for 24 vehicles across 3 sites with power drops and an outage; connected Confluent Cloud for real recommendations and tested the approval flow in the browser.</dd>
+            <dt>Simulation results</dt><dd>One approved AI recommendation raised on-time departures from 18/24 to 21/24 and cut unmet energy by about 39.7%, from 42.48 to 25.60 kWh.</dd>
+            <dt>Tools</dt><dd><ul class="tag-list"><li>Python</li><li>Confluent Cloud</li><li>Flink SQL</li><li>Streaming Agents</li><li>Human-in-the-loop</li></ul></dd>
+            <dt>Source code</dt><dd><a class="project-link" href="https://github.com/duong141001/chargefair" target="_blank" rel="noopener">View source on GitHub ↗</a></dd>
           </dl></div>
         </article>
       </div>
@@ -297,30 +349,34 @@
       <div class="wrap">
         <p class="eyebrow">03 / Experience</p>
         <h2>Career journey</h2>
-        <p class="section-intro">At Sabo Game, I looked at how work moved through PO, Dev and QA, not just product defects. Leadership recognised my whole-project perspective and Root Cause analysis; I was later promoted to Project Coordinator.</p>
+        <p class="section-intro">Started in QA at Sabo Game, following how work moved through PO, Dev and QA rather than only product bugs. Leadership recognised this whole-project view and Root Cause analysis, leading to a promotion to Project Coordinator.</p>
         <ol class="timeline" aria-label="Experience, newest first">
           <li class="job"><p class="job-date">07/2026 – 10/2026</p><div>
-            <h3>Kazuo Game</h3><p class="job-role">Scrum Master / Project Coordinator</p><p class="job-project">Tian Long Mobile · 15-person team (7 GD, 6 Dev, 2 QA)</p>
-            <ul><li>Tracked progress and resolved cross-functional blockers.</li><li>Implemented AI-assisted reporting with manual review before sharing.</li><li>Performed quality checks and Regression Testing as the build cadence changed from every 3–4 days to daily builds.</li></ul>
+            <h3>Kazuo Game</h3><p class="job-role">Scrum Master / Project Coordinator</p><p class="job-project">Tian Long Mobile · 15-member team</p>
+            <ul><li>Tracked progress and resolved cross-department blockers between Game Design, Dev and QA.</li><li>Applied AI to progress reporting, with every output reviewed by a person, cutting reporting time from <strong>about 3~4 hours to 15~30 minutes</strong>.</li><li>Ran regression testing as the team moved from builds every 3~4 days to daily builds, removing QA wait time for builds.</li></ul>
           </div></li>
           <li class="job"><p class="job-date">11/2025 – 05/2026</p><div>
             <h3>Sabo Game</h3><p class="job-role">Project Coordinator / Scrum Master</p><p class="job-project">Jian Xia World · Jian Xia - GenZ · Horde Master</p>
-            <ul><li>Used Task Logs and Blocked Time to analyse a Bottleneck: QA received whole features only after development, while bugs queued as Dev moved on to other work. Discussed workflow changes with QA, Dev and PO.</li><li>Facilitated Requirement Reviews with Dev and QA before work began to clarify missing requirements and improve subsequent documentation.</li><li>Consolidated data with n8n and Lark Base for Sprint Retrospectives; provided one-to-one coaching and helped resolve blockers.</li></ul>
+            <ul><li>Coordinated 2 parallel teams, <strong>about 30 members</strong> in total, for Jian Xia World and Jian Xia - GenZ.</li><li>Unclear requirements between teams caused blockers: facilitated Requirement Reviews with Dev and QA before work began and ran Backlog Refinement with the PO, cutting blockers caused by unclear requirements between teams by <strong>about 40%</strong>.</li><li>QA received features only after Dev finished them, and bugs piled up once Dev moved on: tracked Task Logs and Blocked Time to find the Bottleneck, helped apply Shift-Left to test earlier and agreed a Definition of Done, cutting escaped bugs by <strong>about 35%</strong>.</li><li>Automated Sprint Retrospective data collection with n8n and Lark Base, saving <strong>about 3 hours a week</strong>.</li><li>Supported and coached 3 members one-to-one, helping the team resolve blockers.</li></ul>
           </div></li>
           <li class="job"><p class="job-date">03/2024 – 11/2025</p><div>
             <h3>Sabo Game</h3><p class="job-role">QA Leader</p><p class="job-project">Jian Xia Viet · Jian Xia G4</p>
-            <ul><li>Established QA workflows and trained two new teammates; reviewed documentation early so Dev could ask about missing requirements rather than guess.</li><li>Standardised bug workflows with reproducible steps, QA-assigned Severity and status; tracked fixes by Priority and analysed Root Causes with Dev.</li></ul>
+            <ul><li>Managed a 6-member QA team, built the QA process and personally trained 2 QA freshers/interns.</li><li>Reviewed documents early so Dev asked about missing requirements instead of guessing.</li><li>Standardised the Bug Workflow with full reproduction steps, Severity and status set by QA; tracked bug fixes by Priority and analysed Root Causes with Dev.</li></ul>
           </div></li>
           <li class="job"><p class="job-date">09/2023 – 12/2023</p><div>
             <h3>Koei Tecmo Viet Nam</h3><p class="job-role">Tester</p><p class="job-project">Rise of the Ronin · Fate/Samurai Remnant DLC</p>
-            <ul><li>Executed test cases; identified, reproduced and documented defects before release.</li></ul>
+            <ul><li>Tested 2 console games against test cases and checklists, reporting <strong>about 2~3 bugs</strong> per working day.</li><li>Ran regression testing and verified bug fixes on each build before release.</li></ul>
+          </div></li>
+          <li class="job"><p class="job-date">03/2022 – 12/2023</p><div>
+            <h3>Shaak JSC</h3><p class="job-role">Sales &amp; Operations</p><p class="job-project">Purchasing &amp; logistics</p>
+            <ul><li>Handled sales, operations and cash flow as part of a 4-member founding team.</li></ul>
           </div></li>
         </ol>
       </div>
     </section>
     <section id="lien-he">
       <div class="wrap contact-grid">
-        <div><p class="eyebrow">04 / Contact</p><h2>Contact</h2><p class="lead">Get in touch about Scrum Master or Project Coordinator opportunities, or the projects I have built.</p></div>
+        <div><p class="eyebrow">04 / Contact</p><h2>Contact</h2><p class="lead">Get in touch about Scrum Master or Project Coordinator opportunities, or the projects above.</p></div>
         <div><div class="actions"><a class="button" href="mailto:duongnguyendang.work@gmail.com">Send email</a><a class="button" href="files/CV-Nguyen-Dang-Duong-SM-PO-EN.pdf" type="application/pdf">Download CV (PDF)</a></div><a class="email" href="mailto:duongnguyendang.work@gmail.com">duongnguyendang.work@gmail.com</a><div class="contact-links"><a href="https://www.linkedin.com/in/nguyen-dang-duong/">LinkedIn</a><a href="https://github.com/duong141001">GitHub</a></div></div>
       </div>
     </section>

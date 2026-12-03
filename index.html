@@ -125,6 +125,18 @@
     dt { font-weight: 700; margin-bottom: 6px; }
     dd { margin: 0 0 18px; color: var(--muted); }
     dd:last-child { margin-bottom: 0; }
+    .metric-surface { background: #140b0c; color: var(--ink); padding: 28px; display: grid; gap: 22px; }
+    .metric-surface .metric-label { font-size: .8125rem; letter-spacing: .08em; text-transform: uppercase; color: #c3b7b5; margin-bottom: 6px; }
+    .metric-surface .metric-value { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: clamp(2.4rem, 6vw, 3.4rem); line-height: 1; margin: 0; }
+    .metric-surface .metric-value > span:not(.metric-from) { color: var(--accent); }
+    .metric-surface .metric-from { color: #8f8483; font-size: .55em; font-weight: 600; }
+    .metric-surface figcaption { font-size: .8125rem; color: #c3b7b5; border-top: 1px solid var(--line); padding-top: 14px; }
+    .why-list { margin: 0; padding-left: 1.1rem; }
+    .why-list li { margin-bottom: 10px; }
+    .why-list strong { color: var(--ink); }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+    .tag-list li { margin: 0; border: 1px solid var(--line); padding: 4px 12px; font-size: .8125rem; color: var(--ink); }
+    .project-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; }
     .timeline { position: relative; isolation: isolate; list-style: none; padding: 0 0 0 24px; margin: 32px 0 0; }
     .timeline::before, .timeline::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background: var(--line); z-index: -1; }
     .timeline::after { background: var(--accent); transform: scaleY(var(--timeline-progress, 1)); transform-origin: top; }
@@ -148,6 +160,34 @@
       .button, .contact-links a, .email { transition: color .2s, background-color .2s, border-color .2s; }
       .project-evidence { transition: border-color .2s; }
       .project:hover .project-evidence { border-color: var(--accent); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .hm-ring-mid, .hm-ring-outer, .hm-nodes path { transform-box: fill-box; transform-origin: center; }
+      .hm-ring-mid { animation: hm-spin 48s linear infinite; }
+      .hm-ring-outer { animation: hm-spin-rev 90s linear infinite; }
+      .hm-nodes path { animation: hm-twinkle 2.8s ease-in-out infinite; }
+      .hm-nodes circle { animation: hm-pulse 3.6s ease-in-out infinite; }
+      .portrait { animation: hm-rise 1s cubic-bezier(.2,.65,.3,1) both; }
+      .hero-content > * { animation: hm-rise .8s cubic-bezier(.2,.65,.3,1) both; }
+      .hero-content > :nth-child(1) { animation-delay: 0.15s; }
+      .hero-content > :nth-child(2) { animation-delay: 0.30s; }
+      .hero-content > :nth-child(3) { animation-delay: 0.45s; }
+      .hero-content > :nth-child(4) { animation-delay: 0.60s; }
+      .hero-content > :nth-child(5) { animation-delay: 0.75s; }
+      .hero-aside { animation: hm-rise .8s .9s cubic-bezier(.2,.65,.3,1) both; }
+      .project, .skill, .job { transition: transform .3s cubic-bezier(.2,.65,.3,1); }
+      .project:hover, .skill:hover { transform: translateY(-4px); }
+      .logo-surface img { transition: transform .4s cubic-bezier(.2,.65,.3,1); }
+      .project:hover .logo-surface img { transform: scale(1.04); }
+      .timeline .job::before { transition: background-color .3s, box-shadow .3s; }
+      .timeline .job:hover::before { background: var(--accent); box-shadow: 0 0 0 6px rgba(243,77,89,.18); }
+      .hero-cta::before { display: inline-block; animation: hm-nudge 2.4s ease-in-out infinite; }
+      @keyframes hm-spin { to { transform: rotate(360deg); } }
+      @keyframes hm-spin-rev { from { transform: rotate(-120deg); } to { transform: rotate(-480deg); } }
+      @keyframes hm-twinkle { 0%, 100% { opacity: .9; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
+      @keyframes hm-pulse { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+      @keyframes hm-rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+      @keyframes hm-nudge { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(3px, -3px); } }
     }
     @media (min-width: 768px) {
       .wrap { width: min(100% - 64px, 1200px); }
@@ -203,10 +243,10 @@
             <p class="eyebrow">Giới thiệu</p>
             <h1>Dương Nguyễn</h1>
             <p class="role">Scrum Master &amp; Project Coordinator</p>
-            <p class="hero-copy">Tôi định hướng trở thành Project Manager từ đầu và chọn QA làm bước đệm để trực tiếp kiểm thử sản phẩm, tiếp nhận User Feedback. Sau đó, tôi đảm nhiệm vai trò Project Coordinator / Scrum Master, phối hợp giữa PO, Design, Dev và QA để làm rõ yêu cầu và xử lý vướng mắc trong quá trình triển khai.</p>
+            <p class="hero-copy">Cử nhân Công nghệ Thông tin (RMIT University) với 3 năm kinh nghiệm trong ngành game, định hướng Project Manager ngay từ đầu. Xuất phát điểm là QA để trực tiếp kiểm thử sản phẩm và tiếp nhận User Feedback, sau đó đảm nhiệm vai trò Project Coordinator / Scrum Master, kết nối PO, Game Design, Dev và QA để làm rõ yêu cầu và xử lý vướng mắc trong quá trình triển khai.</p>
             <a class="hero-cta" href="index.html#du-an">Khám phá dự án ↓</a>
           </div>
-          <aside class="hero-aside" aria-label="Góc nhìn sản phẩm"><p><strong>Góc nhìn<br>sản phẩm</strong>Tôi quan tâm tính năng giải quyết nhu cầu gì, vì sao cần ưu tiên và những vướng mắc khi triển khai.</p></aside>
+          <aside class="hero-aside" aria-label="Góc nhìn sản phẩm"><p><strong>Góc nhìn<br>sản phẩm</strong>Quan tâm tính năng giải quyết nhu cầu gì, vì sao cần ưu tiên và những vướng mắc khi triển khai.</p></aside>
         </div>
       </div>
     </section>
@@ -219,38 +259,39 @@
           <div class="skill">
             <h3>Agile &amp; Delivery Management</h3>
             <ul>
-              <li><strong>Scrum Events:</strong> điều phối Sprint Planning, Daily Scrum, Sprint Review và Sprint Retrospective; hỗ trợ đội ngũ tự quản và bám Sprint Goal.</li>
-              <li><strong>Product Thinking &amp; Backlog Refinement:</strong> quan tâm nhu cầu người dùng, giá trị và lý do ưu tiên; cùng PO, Dev và QA làm rõ User Stories, Acceptance Criteria.</li>
-              <li><strong>Kanban &amp; Lean:</strong> đọc Task Log, theo dõi Blocked Time, In-progress Time và WIP để nhận ra điểm nghẽn.</li>
+              <li><strong>Scrum Events:</strong> Điều phối Sprint Planning, Daily Scrum, Sprint Review và Sprint Retrospective, hỗ trợ team tự quản và bám Sprint Goal.</li>
+              <li><strong>Product Thinking &amp; Backlog Refinement:</strong> Làm việc với PO, Dev và QA để làm rõ User Story, Acceptance Criteria, dựa trên nhu cầu người dùng, giá trị và lý do ưu tiên.</li>
+              <li><strong>Kanban &amp; Lean:</strong> Đọc Task Log, theo dõi Blocked Time, In-progress Time và WIP để tìm Bottleneck.</li>
             </ul>
           </div>
           <div class="skill">
             <h3>Coaching &amp; Leadership</h3>
             <ul>
-              <li><strong>Team Facilitation:</strong> giữ trao đổi đúng trọng tâm, để thành viên nêu ý kiến và thống nhất cách làm.</li>
-              <li><strong>Cross-functional Collaboration:</strong> kết nối trực tiếp PO, Design, Dev và QA; cập nhật tiến độ và rủi ro cho các bên liên quan.</li>
-              <li><strong>Conflict Resolution &amp; Mentoring:</strong> tìm nguyên nhân bất đồng, trao đổi 1-1 và hỗ trợ thành viên mới hòa nhập.</li>
+              <li><strong>Team Facilitation:</strong> Giữ trao đổi đúng trọng tâm, giúp thành viên nêu ý kiến và thống nhất cách làm.</li>
+              <li><strong>Cross-functional Collaboration:</strong> Kết nối PO, Game Design, Dev và QA, cập nhật tiến độ và rủi ro cho các bên liên quan.</li>
+              <li><strong>Conflict Resolution &amp; Mentoring:</strong> Tìm nguyên nhân bất đồng, trao đổi 1-1, hỗ trợ và coaching thành viên mới.</li>
             </ul>
           </div>
           <div class="skill">
             <h3>Technical Knowledge</h3>
             <ul>
-              <li><strong>SDLC &amp; QA:</strong> trực tiếp kiểm thử, Regression Testing, phân tích Root Cause và xác minh bản sửa cùng Dev.</li>
-              <li><strong>Definition of Done:</strong> thống nhất tiêu chuẩn chất lượng chung, phân biệt với Acceptance Criteria của từng hạng mục.</li>
-              <li><strong>Cloud Fundamentals:</strong> học nền tảng cloud, trách nhiệm chia sẻ, bảo mật và chi phí; thực hành tự host các service nhỏ trên AWS.</li>
+              <li><strong>SDLC &amp; QA:</strong> Trực tiếp kiểm thử, kiểm thử hồi quy, xác minh sửa lỗi và phân tích Root Cause cùng Dev.</li>
+              <li><strong>Definition of Done:</strong> Thống nhất tiêu chuẩn chất lượng chung của team, tách biệt với Acceptance Criteria của từng hạng mục.</li>
+              <li><strong>Cloud Fundamentals:</strong> Học nền tảng cloud, trách nhiệm chia sẻ, bảo mật và chi phí, thực hành tự host các service nhỏ trên AWS.</li>
             </ul>
           </div>
         </div>
         <div class="tools">
           <h3>Công cụ</h3>
-          <p><strong>Jira · Trello · n8n · Lark Base · AWS Management Console.</strong> Tôi dùng bảng việc để theo dõi tiến độ và lỗi; dùng n8n, Lark Base và AI-assisted Reporting để tổng hợp dữ liệu, luôn rà soát thủ công trước khi gửi báo cáo.</p>
+          <p><strong>Jira · Trello · n8n · Lark Base · AWS Management Console.</strong> Dùng Jira, Trello để theo dõi tiến độ và bug; dùng n8n, Lark Base kết hợp AI để tổng hợp dữ liệu báo cáo, kết quả đều có người rà soát lại.</p>
         </div>
         <div class="credentials">
           <h3>Chứng chỉ &amp; học vấn</h3>
           <ul class="credential-list">
-            <li><strong>Professional Scrum Product Owner II</strong>Scrum.org · 11/2026. Tôi học để hiểu góc nhìn PO về mục tiêu sản phẩm, giá trị người dùng và ưu tiên Backlog, bổ trợ công việc điều phối và định hướng Project / Product Management.</li>
+            <li><strong>Professional Scrum Product Owner II</strong>Scrum.org · 11/2026. Học để hiểu góc nhìn PO về mục tiêu sản phẩm, giá trị người dùng và ưu tiên Backlog, bổ trợ công việc điều phối và định hướng Project / Product Management.</li>
             <li><strong>Cử nhân Công nghệ Thông tin</strong>RMIT University · 2020–2023.</li>
             <li><strong>Registered Scrum Basic (RSB)</strong>12/2025 · Kiến thức nền tảng Scrum.</li>
+            <li><strong>Essentials: Seven AI Project Patterns</strong>04/2026 · Practical Application of Gen AI for Project Manager.</li>
             <li><strong>AWS Cloud Practitioner Essentials</strong>11/2026 · Khóa học nền tảng cloud, trách nhiệm chia sẻ, bảo mật và chi phí.</li>
           </ul>
         </div>
@@ -260,15 +301,15 @@
       <div class="wrap">
         <p class="eyebrow">02 / Dự án</p>
         <h2>Dự án cá nhân</h2>
-        <p class="section-intro">Tôi tự thực hiện Cosu và SkillToBand từ ý tưởng, phân tích yêu cầu và thiết kế đến phát triển, kiểm thử và cải tiến.</p>
+        <p class="section-intro">Tự thực hiện Cosu và SkillToBand từ ý tưởng, phân tích yêu cầu, thiết kế đến phát triển, kiểm thử và cải tiến.</p>
         <article class="project">
           <div class="project-heading"><h3>Cosu</h3><p>Cosplay Marketplace · Shop OS</p></div>
           <figure class="project-evidence">
             <div class="logo-surface cosu"><img src="assets/portfolio-b/cosu-logo.svg" width="400" height="120" loading="lazy" alt="Logo Cosu"></div>
           </figure>
           <div class="project-details"><dl>
-            <dt>Bài toán</dt><dd>Nền tảng thuê, mua bán và trao đổi trang phục cosplay giữa khách hàng, cửa hàng và người bán, với quy trình rõ ràng từ đặt lịch, đặt cọc đến nhận và trả đồ.</dd>
-            <dt>Tôi thực hiện</dt><dd>Thiết kế luồng đặt lịch, đặt cọc, bàn giao và hoàn trả; xây dựng Shop OS quản lý tồn kho và lịch cho thuê.</dd>
+            <dt>Bài toán</dt><dd>Sàn cho thuê, bán lại và trao đổi trang phục cosplay giữa người mua, cửa hàng và quản trị viên, với quy trình rõ ràng từ đặt lịch, đặt cọc đến nhận và trả đồ. Sản phẩm đang phát triển, chưa ra mắt.</dd>
+            <dt>Đã thực hiện</dt><dd>Thiết kế luồng đặt lịch, đặt cọc, bàn giao và hoàn trả, xây dựng Shop OS quản lý tồn kho và lịch cho thuê, chia việc trong Linear kèm Acceptance Criteria.</dd>
           </dl></div>
         </article>
         <article class="project">
@@ -278,17 +319,28 @@
           </figure>
           <div class="project-details"><dl>
             <dt>Bài toán</dt><dd>Chuyển video YouTube, PDF hoặc chủ đề chuyên môn thành bài học tiếng Anh; kết hợp học chuyên ngành và luyện bốn kỹ năng IELTS/TOEIC.</dd>
-            <dt>Tôi thực hiện</dt><dd>Tự triển khai bài học song ngữ, từ vựng kèm IPA, Listening theo mốc âm thanh và luyện nói, viết có AI hỗ trợ. Tôi dùng dự án để thực hành toàn bộ SDLC và rút kinh nghiệm cho cách làm sản phẩm.</dd>
+            <dt>Đã thực hiện</dt><dd>Xây dựng bài học song ngữ, từ vựng kèm IPA, Listening theo mốc âm thanh và luyện nói, viết có AI hỗ trợ; dùng dự án để thực hành toàn bộ SDLC và rút kinh nghiệm cho cách làm sản phẩm.</dd>
           </dl></div>
         </article>
         <article class="project">
-          <div class="project-heading"><h3>ChargeFair</h3><p>Dự án cá nhân · Tham gia và nộp bài tại hackathon Confluent AI Day: Streamhouse Edition (APAC, trực tuyến) · 03/12/2026</p></div>
+          <div class="project-heading"><h3>ChargeFair</h3><p>Dự án cá nhân · Tham gia hackathon Confluent AI Day: Streamhouse Edition khu vực APAC · 03/12/2026</p></div>
+          <figure class="project-evidence metric-surface">
+            <div><p class="metric-label">Xe đủ năng lượng đúng giờ khởi hành</p><p class="metric-value"><span class="metric-from">18/24 →</span> <span>21/24</span></p></div>
+            <div><p class="metric-label">Năng lượng thiếu lúc khởi hành</p><p class="metric-value"><span class="metric-from">42,48 →</span> <span>25,60</span> kWh</p></div>
+            <figcaption>So sánh 2 lượt chạy trên cùng kịch bản dữ liệu tổng hợp, không phải kết quả vận hành thực tế.</figcaption>
+          </figure>
           <div class="project-details"><dl>
-            <dt>Bài toán</dt><dd>Phân bổ công suất sạc cho đội xe khi trạm bị giảm công suất.</dd>
-            <dt>Tôi thực hiện</dt><dd>Mô phỏng 24 giờ bằng Python cho 24 xe tại 3 trạm. Confluent Streaming Agent gọi qua Flink <code>AI_RUN_AGENT</code> để đề xuất một phương án đã tính sẵn. Ứng dụng kiểm tra phương án tại chỗ; chỉ người vận hành mới được phê duyệt, và chỉ áp dụng trong mô phỏng.</dd>
-            <dt>Kết quả mô phỏng</dt><dd>Trên cùng một kịch bản dùng dữ liệu tổng hợp, một đề xuất AI được phê duyệt giúp số xe đủ năng lượng đúng giờ khởi hành tăng từ 18/24 lên 21/24 và giảm năng lượng thiếu từ 42,48 xuống 25,60 kWh. Đây không phải kết quả vận hành thực tế.</dd>
-            <dt>Công nghệ</dt><dd>Python · Confluent Cloud · Flink SQL · Streaming Agents · human-in-the-loop</dd>
-            <dt>Mã nguồn</dt><dd><a href="https://github.com/duong141001/chargefair" target="_blank" rel="noopener">Xem mã nguồn</a></dd>
+            <dt>Bài toán</dt><dd>Khi trạm sạc mất công suất, chia đều cho mọi xe nghe công bằng nhưng xe sắp khởi hành có thể không đủ năng lượng. Người điều phối cần so sánh các phương án, hiểu vì sao một phương án xếp trên và tự quyết định có áp dụng hay không.</dd>
+            <dt>Cách đo thành công</dt><dd>Đo theo outcome người điều phối quan tâm chứ không theo output của AI: chỉ số chính là số xe đủ năng lượng trước giờ khởi hành, chỉ số phụ là năng lượng còn thiếu, dùng để xếp hạng khi hai phương án bằng nhau.</dd>
+            <dt>Quyết định và lý do</dt><dd><ul class="why-list">
+              <li><strong>AI chỉ đề xuất, không điều khiển:</strong> code tính sẵn 2 phương án là chia đều và ưu tiên xe khởi hành sớm, Confluent Streaming Agent gọi qua Flink <code>AI_RUN_AGENT</code> chỉ chọn một trong hai kèm giải thích, không được tự đặt công suất sạc. Rủi ro AI trả lời sai không đi thẳng vào vận hành.</li>
+              <li><strong>Con người quyết định cuối:</strong> ứng dụng kiểm tra lại phiên bản, tính khả thi và thứ tự ưu tiên, sau đó chỉ người vận hành được phê duyệt, áp dụng cho các lượt phân bổ tiếp theo trong mô phỏng.</li>
+              <li><strong>Điều kiện thay đổi liên tục:</strong> mỗi đề xuất gắn phiên bản, đề xuất cũ bị từ chối, phê duyệt lặp lại không áp dụng hai lần; tối đa 6 lượt gọi AI mỗi ngày mô phỏng, không có cloud thì hệ thống vẫn chia đều và không tạo đề xuất giả.</li>
+            </ul></dd>
+            <dt>Đã thực hiện</dt><dd>Xây dựng mô phỏng 24 giờ bằng Python cho 24 xe tại 3 trạm, có giảm công suất và mất điện; nối Confluent Cloud để nhận đề xuất thật và kiểm thử luồng phê duyệt trên trình duyệt.</dd>
+            <dt>Kết quả mô phỏng</dt><dd>Một đề xuất AI được phê duyệt giúp số xe đủ năng lượng đúng giờ tăng từ 18/24 lên 21/24, năng lượng thiếu giảm khoảng 39,7%, từ 42,48 xuống 25,60 kWh.</dd>
+            <dt>Công nghệ</dt><dd><ul class="tag-list"><li>Python</li><li>Confluent Cloud</li><li>Flink SQL</li><li>Streaming Agents</li><li>Human-in-the-loop</li></ul></dd>
+            <dt>Mã nguồn</dt><dd><a class="project-link" href="https://github.com/duong141001/chargefair" target="_blank" rel="noopener">Xem mã nguồn trên GitHub ↗</a></dd>
           </dl></div>
         </article>
       </div>
@@ -297,30 +349,34 @@
       <div class="wrap">
         <p class="eyebrow">03 / Kinh nghiệm</p>
         <h2>Hành trình nghề nghiệp</h2>
-        <p class="section-intro">Tại Sabo Game, tôi theo dõi cả cách công việc đi qua PO, Dev và QA, không chỉ lỗi sản phẩm. Góc nhìn toàn dự án và việc tìm Root Cause được lãnh đạo ghi nhận; sau đó tôi được đề bạt sang Project Coordinator.</p>
+        <p class="section-intro">Xuất phát điểm là QA tại Sabo Game, theo dõi cả cách công việc đi qua PO, Dev và QA chứ không chỉ bug sản phẩm. Góc nhìn toàn dự án và cách tìm Root Cause được ban lãnh đạo ghi nhận, sau đó được đề bạt lên Project Coordinator.</p>
         <ol class="timeline" aria-label="Kinh nghiệm từ mới nhất đến cũ nhất">
           <li class="job"><p class="job-date">07/2026 – 10/2026</p><div>
-            <h3>Kazuo Game</h3><p class="job-role">Scrum Master / Project Coordinator</p><p class="job-project">Tian Long Mobile · Đội ngũ 15 thành viên (7 GD, 6 Dev, 2 QA)</p>
-            <ul><li>Theo dõi tiến độ và tháo gỡ vướng mắc liên phòng ban.</li><li>Triển khai báo cáo có AI hỗ trợ, rà soát thủ công trước khi gửi.</li><li>Kiểm tra chất lượng và Regression Testing khi chuyển nhịp build từ 3–4 ngày sang daily builds.</li></ul>
+            <h3>Kazuo Game</h3><p class="job-role">Scrum Master / Project Coordinator</p><p class="job-project">Tian Long Mobile · Team 15 thành viên</p>
+            <ul><li>Theo dõi tiến độ và tháo gỡ vướng mắc liên phòng ban giữa Game Design, Dev và QA.</li><li>Ứng dụng AI vào báo cáo tiến độ, kết quả đều có người rà soát lại, giảm thời gian làm báo cáo từ <strong>khoảng 3~4 giờ xuống 15~30 phút</strong>.</li><li>Kiểm thử hồi quy khi team chuyển nhịp build từ 3~4 ngày sang build hằng ngày, cắt phần QA chờ build.</li></ul>
           </div></li>
           <li class="job"><p class="job-date">11/2025 – 05/2026</p><div>
             <h3>Sabo Game</h3><p class="job-role">Project Coordinator / Scrum Master</p><p class="job-project">Jian Xia World · Jian Xia - GenZ · Horde Master</p>
-            <ul><li>Đối chiếu Task Log và Blocked Time để phân tích Bottleneck: QA chỉ nhận bàn giao sau khi Dev làm xong cả tính năng, bug tồn đọng khi Dev đã chuyển việc khác. Tôi trao đổi với QA, Dev và PO để đề xuất điều chỉnh quy trình.</li><li>Điều phối Requirement Review với Dev và QA trước khi làm để làm rõ phần yêu cầu còn thiếu và rút kinh nghiệm cho tài liệu sau.</li><li>Tổng hợp dữ liệu bằng n8n và Lark Base cho Sprint Retrospective; coaching 1-1 và hỗ trợ tháo gỡ vướng mắc.</li></ul>
+            <ul><li>Điều phối 2 team song song, tổng <strong>khoảng 30 thành viên</strong>, cho Jian Xia World và Jian Xia - GenZ.</li><li>Yêu cầu không rõ ràng giữa các team gây blocker: điều phối Requirement Review với Dev và QA trước khi làm, cùng PO làm Backlog Refinement, giảm <strong>khoảng 40%</strong> blocker do yêu cầu không rõ ràng giữa các team.</li><li>QA chỉ nhận bàn giao khi Dev đã làm xong cả tính năng, bug tồn đọng khi Dev chuyển sang việc khác: đối chiếu Task Log và Blocked Time để tìm Bottleneck, hỗ trợ áp dụng Shift-Left để đưa kiểm thử lên sớm và thống nhất Definition of Done, giảm <strong>khoảng 35%</strong> bug lọt qua kiểm thử.</li><li>Tự động hóa tổng hợp dữ liệu Sprint Retrospective bằng n8n và Lark Base, tiết kiệm <strong>khoảng 3 giờ mỗi tuần</strong>.</li><li>Hỗ trợ và coaching 1-1 cho 3 thành viên, giúp team tháo gỡ vướng mắc.</li></ul>
           </div></li>
           <li class="job"><p class="job-date">03/2024 – 11/2025</p><div>
             <h3>Sabo Game</h3><p class="job-role">QA Leader</p><p class="job-project">Jian Xia Viet · Jian Xia G4</p>
-            <ul><li>Xây dựng quy trình QA, đào tạo 2 thành viên mới; rà tài liệu sớm để gợi mở Dev hỏi phần yêu cầu thiếu thay vì tự suy đoán.</li><li>Chuẩn hóa Bug Workflow: đủ bước tái hiện, QA gắn Severity và trạng thái; theo dõi sửa theo Priority, phân tích Root Cause cùng Dev.</li></ul>
+            <ul><li>Quản lý đội QA 6 thành viên, xây dựng quy trình QA và trực tiếp đào tạo 2 QA fresher/intern.</li><li>Rà tài liệu sớm để Dev hỏi lại phần yêu cầu còn thiếu thay vì tự suy đoán.</li><li>Chuẩn hóa Bug Workflow với đủ bước tái hiện, Severity và trạng thái do QA gắn; theo dõi sửa bug theo Priority và phân tích Root Cause cùng Dev.</li></ul>
           </div></li>
           <li class="job"><p class="job-date">09/2023 – 12/2023</p><div>
             <h3>Koei Tecmo Viet Nam</h3><p class="job-role">Tester</p><p class="job-project">Rise of the Ronin · Fate/Samurai Remnant DLC</p>
-            <ul><li>Thực thi kịch bản kiểm thử; phát hiện, tái hiện và ghi nhận lỗi trước phát hành.</li></ul>
+            <ul><li>Kiểm thử 2 game console theo test case và checklist, báo cáo <strong>khoảng 2~3 bug</strong> mỗi ngày làm việc.</li><li>Kiểm thử hồi quy, xác minh sửa lỗi trên từng build trước phát hành.</li></ul>
+          </div></li>
+          <li class="job"><p class="job-date">03/2022 – 12/2023</p><div>
+            <h3>Shaak JSC</h3><p class="job-role">Sales &amp; Operations</p><p class="job-project">Mua hàng &amp; logistics</p>
+            <ul><li>Phụ trách bán hàng, vận hành và dòng tiền cùng nhóm sáng lập 4 thành viên.</li></ul>
           </div></li>
         </ol>
       </div>
     </section>
     <section id="lien-he">
       <div class="wrap contact-grid">
-        <div><p class="eyebrow">04 / Liên hệ</p><h2>Liên Hệ</h2><p class="lead">Trao đổi về cơ hội Scrum Master, Project Coordinator hoặc các dự án tôi đã thực hiện.</p></div>
+        <div><p class="eyebrow">04 / Liên hệ</p><h2>Liên Hệ</h2><p class="lead">Trao đổi về cơ hội Scrum Master, Project Coordinator hoặc các dự án đã thực hiện.</p></div>
         <div><div class="actions"><a class="button" href="mailto:duongnguyendang.work@gmail.com">Gửi email</a><a class="button" href="files/CV-Nguyen-Dang-Duong-SM-PO-VI.pdf" type="application/pdf">Tải CV (PDF)</a></div><a class="email" href="mailto:duongnguyendang.work@gmail.com">duongnguyendang.work@gmail.com</a><div class="contact-links"><a href="https://www.linkedin.com/in/nguyen-dang-duong/">LinkedIn</a><a href="https://github.com/duong141001">GitHub</a></div></div>
       </div>
     </section>
