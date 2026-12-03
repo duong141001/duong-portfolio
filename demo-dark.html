@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo C — Dark Tech</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg:#0c0e10; --panel:#12151a; --ink:#e8eaed; --mut:#8b939e; --line:#22272f; --acc:#3ddc97; }
+  *{margin:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'IBM Plex Sans',sans-serif;-webkit-font-smoothing:antialiased}
+  .mono{font-family:'IBM Plex Mono',monospace}
+  header{display:flex;justify-content:space-between;align-items:center;height:60px;padding:0 32px;border-bottom:1px solid var(--line);font-family:'IBM Plex Mono',monospace;font-size:13px}
+  header a{color:var(--mut);text-decoration:none;margin-left:22px}
+  header a:hover{color:var(--acc)}
+  main{max-width:900px;margin:0 auto;padding:88px 24px 0}
+  .path{color:var(--acc);font-size:13px}
+  h1{font-size:clamp(34px,4.6vw,54px);line-height:1.15;font-weight:600;letter-spacing:-.02em;margin:18px 0 0}
+  h1 span{color:var(--mut)}
+  .sub{margin-top:20px;color:var(--mut);font-size:15.5px;line-height:1.7;max-width:58ch}
+  .cta{margin-top:32px;display:flex;gap:12px}
+  .btn{height:42px;padding:0 18px;border-radius:6px;font-family:'IBM Plex Mono',monospace;font-size:13px;display:inline-flex;align-items:center;cursor:pointer;border:1px solid var(--line);background:var(--panel);color:var(--ink);transition:border-color .2s}
+  .btn:hover{border-color:var(--acc)}
+  .btn.p{background:var(--acc);border-color:var(--acc);color:#06281b;font-weight:500}
+  .stats{margin:72px 0 0;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .stat{padding:22px;border-right:1px solid var(--line);background:var(--panel)}
+  .stat:last-child{border-right:0}
+  .stat b{font-family:'IBM Plex Mono',monospace;font-size:24px;font-weight:500;color:var(--acc);display:block}
+  .stat span{font-size:12px;color:var(--mut);font-family:'IBM Plex Mono',monospace}
+  section{border-top:1px solid var(--line);margin-top:72px;padding:56px 0 96px}
+  h2{font-size:20px;font-weight:600;font-family:'IBM Plex Mono',monospace}
+  h2::before{content:'// ';color:var(--acc)}
+  section p{margin-top:16px;color:var(--mut);line-height:1.75;font-size:15px;max-width:64ch}
+  @media(max-width:768px){.stats{grid-template-columns:1fr 1fr}main{padding:56px 20px 0}header{padding:0 20px}}
+</style>
+</head>
+<body>
+<header>
+  <span style="color:var(--ink)">duong@portfolio:~$</span>
+  <nav><a href="#">./about</a><a href="#">./projects</a><a href="#">./lab</a><a href="#" style="color:var(--acc)">./contact</a></nav>
+</header>
+<main>
+  <p class="mono path">~/product-builder/duong.nguyen</p>
+  <h1>Turning ideas into shippable products.<br><span>Product, Agile, AI Builder &amp; Project Coordinator.</span></h1>
+  <p class="sub">Founder initiative to take action, QA discipline to safeguard quality, and a collaborative Scrum/PO mindset eagar to coordinate, deliver, and continuously learn with engineering teams.</p>
+  <div class="cta"><button class="btn p">$ contact --me</button><button class="btn">ls ./projects</button></div>
+  <div class="stats">
+    <div class="stat"><b>8+</b><span>projects_built</span></div>
+    <div class="stat"><b>5y</b><span>software_dev</span></div>
+    <div class="stat"><b>1</b><span>founder_mode</span></div>
+    <div class="stat"><b>∞</b><span>continuous_learning</span></div>
+  </div>
+  <section>
+    <h2>about_me</h2>
+    <p>I started in Game QA where I developed an obsessive eye for edge cases and release stability. Moving into Project Coordinator and Producer roles taught me how to unblock cross-functional teams and maintain delivery cadence. Today, I combine that execution discipline with a Founder mindset: proactively building AI-assisted products, defining clear PRDs, and bridging the gap between business vision and engineering reality.</p>
+  </section>
+</main>
+</body>
+</html>

@@ -1,0 +1,130 @@
+{
+  "source_size": [
+    736,
+    1307
+  ],
+  "measurement": "Approximate pixel bounds on the supplied flattened screenshot",
+  "regions": [
+    {
+      "file": "01-topbar.jpg",
+      "label": "Top bar",
+      "bounds": [
+        20,
+        12,
+        718,
+        51
+      ],
+      "layer_asset": false
+    },
+    {
+      "file": "02-hero.jpg",
+      "label": "Hero composition",
+      "bounds": [
+        20,
+        51,
+        721,
+        548
+      ],
+      "layer_asset": false
+    },
+    {
+      "file": "03-title-composite.jpg",
+      "label": "Background title (occluded)",
+      "bounds": [
+        20,
+        56,
+        722,
+        381
+      ],
+      "layer_asset": false
+    },
+    {
+      "file": "04-person-composite.jpg",
+      "label": "Person region (not a cutout)",
+      "bounds": [
+        220,
+        100,
+        606,
+        548
+      ],
+      "layer_asset": false
+    },
+    {
+      "file": "05-identity.jpg",
+      "label": "Identity and introduction",
+      "bounds": [
+        21,
+        216,
+        226,
+        539
+      ],
+      "layer_asset": false
+    },
+    {
+      "file": "06-aside.jpg",
+      "label": "Aside and metrics",
+      "bounds": [
+        535,
+        272,
+        718,
+        538
+      ],
+      "layer_asset": false
+    },
+    {
+      "file": "07-projects.jpg",
+      "label": "Selected projects",
+      "bounds": [
+        20,
+        550,
+        719,
+        789
+      ],
+      "layer_asset": false
+    },
+    {
+      "file": "08-education-skills.jpg",
+      "label": "Education and skills",
+      "bounds": [
+        20,
+        791,
+        285,
+        1091
+      ],
+      "layer_asset": false
+    },
+    {
+      "file": "09-process.jpg",
+      "label": "Work process",
+      "bounds": [
+        286,
+        791,
+        573,
+        1091
+      ],
+      "layer_asset": false
+    },
+    {
+      "file": "10-quote.jpg",
+      "label": "Quote panel",
+      "bounds": [
+        574,
+        791,
+        735,
+        1091
+      ],
+      "layer_asset": false
+    },
+    {
+      "file": "11-contact.jpg",
+      "label": "Contact and mockup",
+      "bounds": [
+        20,
+        1094,
+        735,
+        1306
+      ],
+      "layer_asset": false
+    }
+  ]
+}

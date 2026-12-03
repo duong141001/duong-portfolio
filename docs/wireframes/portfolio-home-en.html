@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dương Nguyễn — Scrum Master &amp; Project Coordinator</title>
+  <meta name="description" content="Portfolio of Dương Nguyễn — Scrum Master &amp; Project Coordinator with a Game QA background, covering Scrum delivery practices, personal projects, and career history.">
+  <link rel="alternate" hreflang="vi" href="portfolio-home.html">
+  <link rel="alternate" hreflang="en" href="portfolio-home-en.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="portfolio-motion.js"></script>
+  <style>
+    :root { color-scheme: dark; --ink: #f5f0e9; --muted: #b4aaa8; --line: #332625; --paper: #090808; --panel: #100c0c; --backdrop: #1a1010; --hero-bg: #090808; --hero-ink: #f5f0e9; --hero-muted: #c3b7b5; --hero-title: #ae1423; --accent: #f34d59; --red-deep: #4a0b13; --display-font: 'Barlow Condensed', Impact, sans-serif; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font: 15px/1.75 'Be Vietnam Pro', system-ui, sans-serif; }
+    ::selection { background: var(--accent); color: var(--paper); }
+    img, svg { max-width: 100%; }
+    .wrap > *, .section-heading > *, .projects > *, .skills-grid > *, .job > * { min-width: 0; }
+    a { color: inherit; }
+    a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+    .skip { position: absolute; top: -5rem; left: 1rem; z-index: 3; background: var(--paper); padding: .75rem; }
+    .skip:focus { top: 1rem; }
+    .wrap { width: min(100% - 2rem, 1200px); margin-inline: auto; }
+    .notice { padding: .4rem 1rem; text-align: center; font-size: .65rem; font-weight: 500; letter-spacing: .12em; color: var(--muted); background: var(--backdrop); }
+    .header { border-bottom: 1px solid var(--line); }
+    .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .25rem 1rem; padding-block: .75rem; }
+    .brand { font-family: var(--display-font); font-size: 1.5rem; font-weight: 700; text-decoration: none; padding: .6rem 0; text-transform: uppercase; }
+    .brand::after { content: ' ✦'; color: var(--accent); }
+    nav { font-size: .75rem; text-transform: uppercase; letter-spacing: .03em; display: flex; flex-wrap: wrap; gap: 0 1rem; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; text-decoration: none; }
+    nav a:hover, .contact-links a:hover { text-decoration: underline; }
+    .lang-switch { display: inline-flex; align-items: center; border: 1px solid var(--line); background: var(--panel); }
+    .lang-switch a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding-inline: .65rem; font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-decoration: none; color: var(--muted); transition: color .2s, background-color .2s; }
+    .lang-switch a + a { border-left: 1px solid var(--line); }
+    .lang-switch a:hover { color: var(--ink); }
+    .lang-switch a[aria-current="page"] { color: var(--ink); background: var(--red-deep); box-shadow: inset 0 -2px 0 var(--accent); }
+    .lang-switch a:focus-visible { position: relative; z-index: 1; }
+    @media (max-width: 767px) { nav { flex-basis: 100%; } }
+    section { padding-block: 4rem; border-bottom: 1px solid var(--line); }
+    .eyebrow { margin: 0 0 .75rem; color: var(--muted); font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    h1, h2, h3, p, figure { margin-top: 0; }
+    h1, h2, h3 { line-height: 1; font-family: var(--display-font); text-wrap: balance; }
+    h1 { font-size: clamp(3rem, 8vw, 6rem); margin-bottom: .7rem; font-weight: 800; text-transform: uppercase; }
+    h2 { font-size: clamp(2.7rem, 5vw, 4.5rem); margin-bottom: 1.5rem; text-transform: uppercase; font-weight: 700; }
+    h3 { font-size: 1.8rem; margin-bottom: .7rem; font-weight: 600; }
+    p { max-width: 68ch; }
+    .hero { padding-block: 0; color: var(--hero-ink); background: var(--hero-bg); overflow-x: clip; }
+    .hero-stage { position: relative; isolation: isolate; min-height: 640px; }
+    .display { position: absolute; z-index: 0; top: 1.25rem; left: 0; width: 100%; height: 320px; overflow: hidden; color: var(--hero-title); pointer-events: none; }
+    .display text { font-family: var(--display-font); font-weight: 900; }
+    .display { mask-image: linear-gradient(to bottom, black 35%, #0008 100%); }
+    .hero-motion { position: absolute; z-index: 0; top: 1.5rem; left: 27%; width: 55%; height: calc(100% - 1.5rem); pointer-events: none; overflow: visible; }
+    .hero-person { position: absolute; z-index: 1; top: 5rem; bottom: 0; left: 30%; width: 49%; margin: 0; pointer-events: none; }
+    .portrait { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; filter: grayscale(100%) brightness(.8); mask-image: linear-gradient(to bottom, black 78%, transparent 100%); }
+    .hero-content { position: relative; z-index: 2; width: 31%; padding-block: 17rem 2.5rem; }
+    .hero h1 { font-size: clamp(3.5rem, 6.8vw, 6.4rem); max-width: 5ch; }
+    .hero .eyebrow { color: var(--hero-muted); font-weight: 400; letter-spacing: .12em; }
+    .role { font-family: var(--display-font); text-transform: uppercase; color: var(--accent); font-size: 1.6rem; line-height: 1.15; font-weight: 600; }
+    .hero-copy { max-width: 35ch; color: var(--hero-muted); }
+    .hero-cta { display: inline-flex; align-items: center; gap: .75rem; min-height: 44px; text-decoration: none; border-bottom: 1px solid var(--accent); }
+    .hero-cta::before { content: '↗'; color: var(--accent); font-size: 1.6rem; }
+    .hero a:focus-visible { outline-color: var(--hero-ink); }
+    .hero-aside { position: absolute; z-index: 2; top: 23rem; right: 0; width: 17%; }
+    .hero-aside p { font-size: .9rem; color: var(--hero-muted); }
+    .hero-aside strong { display: block; color: var(--hero-ink); margin-bottom: .5rem; }
+    .portrait-note { position: relative; z-index: 2; margin: 0; padding-block: .6rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .65rem; }
+    .hero-aside::before { content: '✦'; display: block; color: var(--accent); font-size: 2rem; margin-bottom: 1rem; }
+    @media (max-width: 767px) {
+      .hero-stage { min-height: 0; padding-top: 21rem; }
+      .display { top: 1rem; height: 140px; }
+      .hero-motion { top: 1rem; left: 8%; width: 84%; height: 21rem; }
+      .hero-person { top: 3rem; bottom: auto; left: 15%; width: 70%; height: 19rem; }
+      .hero-content { width: 100%; padding-block: 1.5rem; }
+      .hero h1 { font-size: clamp(3rem, 12vw, 4.5rem); max-width: none; }
+      .hero-aside { position: relative; top: auto; right: auto; width: 100%; padding-block: 1rem; border-top: 1px solid var(--line); }
+      .hero-aside::before { display: none; }
+      .hero-aside p { max-width: 40ch; margin-bottom: 0; }
+      .hero-aside strong { display: inline; margin-right: .6rem; }
+    }
+    .section-heading { display: grid; gap: 0 2rem; align-items: end; }
+    .section-heading > p { color: var(--muted); }
+    .eyebrow { color: var(--accent); }
+    .projects { display: grid; gap: 0; }
+    .project { position: relative; display: grid; gap: 1.5rem 3rem; align-items: center; border-top: 1px solid var(--line); padding-block: 2rem; }
+    .project-body { min-width: 0; }
+    .project-body h3 { font-size: clamp(2.5rem, 4vw, 4rem); }
+    .project-body .contribution { border-left: 2px solid var(--accent); padding-left: 1rem; font-size: .9rem; }
+    .project-tags { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-block: 1rem; color: var(--accent); font-size: .7rem; text-transform: uppercase; letter-spacing: .06em; }
+    .project-art { min-height: 240px; padding-block: 2.75rem; position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: .75rem; overflow: hidden; border: 1px solid var(--line); background: radial-gradient(ellipse at 70% 50%, var(--red-deep), transparent 75%), var(--panel); }
+    .project-art::before { content: ''; position: absolute; inset: 1rem; border: 1px solid var(--line); }
+    .project-flow-svg { position: absolute; z-index: 0; width: 104px; height: 26px; pointer-events: none; }
+    .project-flow-tr { top: 1rem; right: 1rem; }
+    .project-flow-bl { bottom: 1rem; left: 1rem; }
+    .project-bridge { display: none; position: absolute; left: calc(50% - 1.5rem); top: 50%; width: 3rem; height: 24px; transform: translateY(-50%); pointer-events: none; }
+    .project-logo { display: block; position: relative; z-index: 1; width: min(72%, 360px); height: 120px; object-fit: contain; }
+    .project-logo.skilltoband { width: min(78%, 380px); }
+    .project-art small { position: relative; z-index: 1; color: var(--muted); text-transform: uppercase; font-size: .65rem; letter-spacing: .12em; }
+    .project-art small:not(.art-label) { padding-inline: 1.75rem; max-width: 44ch; text-align: center; line-height: 1.5; }
+    .project-art .art-label { position: absolute; z-index: 1; top: 1.5rem; left: 1.5rem; color: var(--accent); }
+    .project-meta { display: flex; align-items: baseline; gap: 1rem; padding-top: 1rem; }
+    .project-index { font: 600 2rem/1 var(--display-font); color: var(--accent); }
+    .project p { color: var(--muted); }
+    .project p:last-child { margin-bottom: 0; }
+    .path { display: grid; gap: 0; padding: 0; margin: 0 0 3rem; list-style: none; border-top: 1px solid var(--line); }
+    .path li { padding: 1rem 0; border-bottom: 1px solid var(--line); font-family: var(--display-font); font-size: 1.5rem; }
+    .path span { display: block; color: var(--accent); font-family: 'Be Vietnam Pro', sans-serif; font-size: .75rem; }
+    .experience { border-top: 1px solid var(--line); }
+    .job { display: grid; gap: .5rem 2rem; padding: 1.5rem 0; border-bottom: 1px solid var(--line); }
+    .job p { margin-bottom: 0; color: var(--muted); }
+    .job ul { margin: 1rem 0 0; padding-left: 1.1rem; color: var(--muted); }
+    .job li + li { margin-top: .5rem; }
+    .experience-layout { display: grid; gap: 2rem; }
+    .career-summary h2 { max-width: 9ch; }
+    .career-narrative { margin-bottom: 1.5rem; color: var(--muted); font-size: .95rem; line-height: 1.7; }
+    .path-wrap { position: relative; }
+    .path-rail { position: absolute; left: 0; top: 2.5rem; bottom: 2.5rem; width: 24px; height: calc(100% - 5rem); pointer-events: none; z-index: 0; }
+    .career-summary .path { grid-template-columns: 1fr; margin-bottom: 0; }
+    .career-summary .path li { position: relative; padding-block: .75rem; padding-left: 2rem; font-size: 1.25rem; }
+    .path-dot { position: absolute; left: 4px; top: 50%; transform: translateY(-50%); pointer-events: none; z-index: 1; }
+    .date { color: var(--muted); font-size: .8rem; }
+    .job { transition: border-color .2s; }
+    .job:hover { border-color: var(--accent); }
+    .skills-grid { display: grid; gap: 1rem; }
+    .skill-group { border-top: 1px solid var(--line); padding-block: 1.5rem; }
+    .skill-group.primary { border-top: 2px solid var(--accent); }
+    .skill-head { display: flex; align-items: center; gap: .85rem; margin-bottom: .85rem; }
+    .skill-head h3 { margin: 0; min-width: 0; }
+    .skill-badge { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 2.35rem; height: 2.35rem; border: 1px solid var(--line); background: var(--panel); color: var(--accent); }
+    .skill-group.primary .skill-badge { width: 2.75rem; height: 2.75rem; border-color: var(--accent); background: rgba(243, 77, 89, .1); }
+    .skill-icon { width: 1.25rem; height: 1.25rem; display: block; }
+    .skill-group.primary .skill-icon { width: 1.4rem; height: 1.4rem; }
+    .primary h3 { max-width: 18ch; font-size: 2.5rem; }
+    .primary ul { display: grid; column-gap: 2rem; }
+    .skill-group p { color: var(--muted); }
+    .skill-group ul { margin: 0; padding: 0; list-style: none; }
+    .skill-group li { padding-block: .9rem; border-bottom: 1px solid var(--line); }
+    .skill-group li::before { content: '↗'; color: var(--accent); margin-right: .7rem; }
+    .skill-group .skill-list li { display: grid; grid-template-columns: 1rem minmax(0, 1fr); gap: .7rem; align-items: start; }
+    .skill-group .skill-list li::before, .skill-group .tool-chip::before { content: none; }
+    .skill-row-icon { width: 1rem; height: 1rem; margin-top: .32rem; color: var(--accent); display: block; }
+    .skill-group .tool-chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
+    .skill-group .tool-chip { display: inline-flex; align-items: center; gap: .45rem; max-width: 100%; padding: .38rem .68rem; border: 1px solid var(--line); background: var(--panel); color: var(--ink); font-size: .82rem; line-height: 1.3; }
+    .tool-chip-icon { width: .95rem; height: .95rem; flex: none; color: var(--accent); display: block; }
+    #lien-he { background: linear-gradient(120deg, var(--paper) 60%, var(--red-deep)); }
+    #lien-he h2 { max-width: 10ch; font-size: clamp(4rem, 9vw, 8rem); }
+    #lien-he p { color: var(--muted); }
+    .contact-links a { text-decoration: none; border-bottom: 1px solid var(--line); }
+    .contact-links a:hover { color: var(--accent); }
+    @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+      .project-logo { transition: transform .3s ease; }
+      .project:hover .project-logo { transform: scale(1.04); }
+    }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+    .contact-links { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+    .contact-links a { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }
+    footer { padding-block: 1.5rem; color: var(--muted); font-size: .85rem; }
+    @media (min-width: 768px) {
+      .wrap { width: min(100% - 4rem, 1200px); }
+      nav { margin-inline-start: auto; }
+      section { padding-block: 6rem; }
+      .section-heading { grid-template-columns: 1fr 1fr; align-items: start; }
+      .project { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+      .project-art { min-height: 300px; }
+      .project:nth-child(even) .project-art { order: 2; }
+      .project-bridge { display: block; }
+      .project:nth-child(even) .project-bridge { transform: translateY(-50%) scaleX(-1); }
+      .project-meta { padding-top: 0; }
+      .experience-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 3rem; }
+      .job { padding-block: 2rem; }
+      .job .date { margin-bottom: .5rem; }
+      .skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 3rem; }
+      .primary { grid-column: 1 / -1; }
+      .primary ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: end; }
+      .contact-links { flex-direction: column; align-items: flex-start; }
+    }
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .hero-stage { min-height: 620px; }
+      .hero-content { width: 37%; }
+      .hero-motion { left: 32%; width: 64%; }
+      .hero-person { left: 35%; width: 58%; }
+      .hero-aside { display: none; }
+      .hero h1 { font-size: 4rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#noi-dung">Skip to content</a>
+  <div class="notice">DESIGN PREVIEW</div>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#dau-trang">Dương Nguyễn</a>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <a href="portfolio-home.html" hreflang="vi" lang="vi" aria-label="VI, Tiếng Việt">VI</a>
+        <a href="portfolio-home-en.html" hreflang="en" lang="en" aria-current="page" aria-label="EN, English">EN</a>
+      </div>
+      <nav aria-label="Primary navigation">
+        <a href="#ky-nang">Skills</a>
+        <a href="#du-an">Projects</a>
+        <a href="#kinh-nghiem">Experience</a>
+        <a href="#lien-he">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="noi-dung">
+    <section class="hero" id="dau-trang">
+      <div class="wrap">
+        <div class="hero-stage">
+          <svg class="display" viewBox="0 0 1200 320" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <text x="0" y="300" textLength="1200" lengthAdjust="spacingAndGlyphs" fill="currentColor" font-size="350">PORTFOLIO</text>
+          </svg>
+          <svg class="hero-motion" viewBox="0 0 640 600" aria-hidden="true" focusable="false">
+            <g class="hm-orbit">
+              <circle class="hm-ring hm-ring-outer" cx="320" cy="276" r="244" transform="rotate(-120 320 276)" fill="none" stroke="#ae1423" stroke-opacity="0.55" stroke-width="1.25" />
+              <circle class="hm-ring hm-ring-mid" cx="320" cy="276" r="196" fill="none" stroke="#f34d59" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="6 10" />
+              <path class="hm-arc" d="M 108.7 398 A 244 244 0 0 1 483.3 94.7" fill="none" stroke="#f34d59" stroke-opacity="0.85" stroke-width="1.75" stroke-linecap="round" />
+              <line class="hm-axis" x1="92" y1="472" x2="548" y2="80" stroke="#f34d59" stroke-opacity="0.32" stroke-width="1" />
+              <g class="hm-nodes">
+                <circle cx="483.3" cy="94.7" r="4" fill="#f34d59" />
+                <circle cx="108.7" cy="398" r="3.5" fill="#090808" stroke="#f34d59" stroke-width="1.5" />
+                <path d="M526 154 l3 8 l8 3 l-8 3 l-3 8 l-3 -8 l-8 -3 l8 -3 z" fill="#f34d59" fill-opacity="0.9" />
+                <path d="M134 168 h16 M142 160 v16" stroke="#ae1423" stroke-opacity="0.8" stroke-width="1.2" />
+              </g>
+            </g>
+          </svg>
+          <div class="hero-person">
+            <img class="portrait" src="portrait-owner-monochrome.png" width="1086" height="1448" alt="Monochrome portrait of Dương Nguyễn">
+          </div>
+          <div class="hero-content">
+            <p class="eyebrow">Introduction</p>
+            <h1>Dương Nguyễn</h1>
+            <p class="role">Scrum Master &amp; Project Coordinator</p>
+            <p class="hero-copy">Moving from Game QA and QA Leader into Project Coordinator and Scrum Master roles, I facilitate Scrum workflows, clarify requirements across PO, Dev, and QA, and help clear delivery blockers.</p>
+            <a class="hero-cta" href="#du-an">Explore projects ↓</a>
+          </div>
+          <aside class="hero-aside" aria-label="Career summary">
+            <p><strong>Roles &amp;<br>credentials</strong>Experience from Game QA to Scrum Master / Project Coordinator (09/2023–10/2026); PSPO II (11/2026) adds product backlog knowledge.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+    <section id="ky-nang">
+      <div class="wrap">
+        <p class="eyebrow">01 / Skills</p>
+        <h2>Skills &amp; Ways of Working</h2>
+        <div class="skills-grid">
+          <article class="skill-group primary">
+            <div class="skill-head">
+              <span class="skill-badge" aria-hidden="true">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                  <path d="M21 3v6h-6" />
+                  <circle cx="12" cy="12" r="2.5" />
+                </svg>
+              </span>
+              <h3>Scrum Master &amp; Project Coordinator</h3>
+            </div>
+            <p>I support collaborative planning and team self-management, work with the PO and developers to clarify requirements, track sprint progress openly, and apply QA habits to spot requirement and build issues early.</p>
+            <ul class="skill-list">
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-3-6.7" /><path d="M21 4v5h-5" /></svg>
+                <span><strong>Scrum Events:</strong> Facilitate Sprint Planning, Daily Scrum, Sprint Review, and Sprint Retrospective to support team self-management around the Sprint Goal.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16" /><path d="M4 12h11" /><path d="M4 17h7" /><path d="m17 15 3 3-3 3" /></svg>
+                <span><strong>Backlog Refinement:</strong> Partner with the PO and developers during ongoing refinement to clarify requirements and Acceptance Criteria before items enter a sprint.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7v5c0 5 3.5 8.5 8 9.5 4.5-1 8-4.5 8-9.5V7l-8-4Z" /><path d="m9.5 12 1.8 1.8 3.7-3.8" /></svg>
+                <span><strong>Quality / Definition of Done:</strong> Apply QA habits to catch requirement gaps early and align the team on a clear Definition of Done for usable Increments.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="18" r="2.5" /><circle cx="18" cy="6" r="2.5" /><path d="M8.5 16.5 15.5 7.5" /><circle cx="18" cy="18" r="2.5" /><path d="M8.5 18h7" /></svg>
+                <span><strong>Impediment Management:</strong> Track blocked items and cross-team dependencies and coordinate with the relevant owners to resolve them.</span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <div class="skill-head">
+              <span class="skill-badge" aria-hidden="true">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <rect x="3" y="4" width="18" height="16" rx="2" />
+                  <path d="M9 4v16" />
+                  <path d="M15 4v11" />
+                </svg>
+              </span>
+              <h3>Agile &amp; Delivery Management</h3>
+            </div>
+            <p>Collaborative planning practices, workflow visibility, and sprint progress tracking.</p>
+            <ul class="skill-list">
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-3-6.7" /><path d="M21 4v5h-5" /></svg>
+                <span><strong>Scrum Events &amp; Artifacts:</strong> Facilitate Sprint Planning, Daily Scrum, Sprint Review, and Sprint Retrospective for their intended purpose, supporting visibility across the Product Backlog, Sprint Backlog, and usable Increments meeting the Definition of Done.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 6h13" /><path d="M8 12h13" /><path d="M8 18h13" /><circle cx="4" cy="6" r="1" /><circle cx="4" cy="12" r="1" /><circle cx="4" cy="18" r="1" /></svg>
+                <span><strong>Backlog Refinement:</strong> Maintain refinement as an ongoing activity (distinct from formal Scrum events) with the PO, developers, and QA to break down User Stories and clarify item-level Acceptance Criteria before sprint work begins.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="5" width="4" height="14" rx="1" /><rect x="10" y="5" width="4" height="9" rx="1" /><rect x="16" y="5" width="4" height="12" rx="1" /></svg>
+                <span><strong>Kanban &amp; Lean Thinking:</strong> Keep boards and work-in-progress (WIP) visible to surface bottlenecks and streamline unnecessary handoff friction.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12h4l3-7 4 14 3-7h4" /></svg>
+                <span><strong>Sprint Metrics &amp; Impediment Management:</strong> Review Sprint Metrics—including task logs, blocked time, in-progress time, and timeline progress—to spot stalled work and address bottlenecks with the team.</span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <div class="skill-head">
+              <span class="skill-badge" aria-hidden="true">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <circle cx="9" cy="8" r="3.5" />
+                  <path d="M3 19c0-3 2.7-5 6-5s6 2 6 5" />
+                  <circle cx="17" cy="9" r="2.5" />
+                  <path d="M16.5 14.2c2.5.4 4.5 2.1 4.5 4.8" />
+                </svg>
+              </span>
+              <h3>Coaching &amp; Leadership</h3>
+            </div>
+            <p>How I facilitate discussions, keep communication clear, and support collaboration across roles.</p>
+            <ul class="skill-list">
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" /><path d="m15 9-6 2 2 4 4-6Z" /></svg>
+                <span><strong>Team Facilitation:</strong> Keep discussions on track so teammates can voice concerns openly and align on their own commitments.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="12" r="2.5" /><circle cx="18" cy="7" r="2.5" /><circle cx="18" cy="17" r="2.5" /><path d="M8.3 11 15.7 8" /><path d="M8.3 13 15.7 16" /></svg>
+                <span><strong>Cross-functional Collaboration:</strong> Encourage direct dialogue among PO, Game Design, Dev, and QA rather than relaying messages through layers.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H8l-4 4V5Z" /><path d="M8 10h8" /></svg>
+                <span><strong>Stakeholder Communication:</strong> Share realistic progress, scope updates, and delivery risks with management and stakeholders.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v3" /><path d="M5 10l4-4 4 4" /><path d="M19 14l-4 4-4-4" /><path d="M12 18v3" /></svg>
+                <span><strong>Conflict Resolution &amp; Coaching / Mentoring:</strong> Address disagreements calmly by looking for root causes, alongside 1-on-1 coaching to help members align with team workflows.</span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <div class="skill-head">
+              <span class="skill-badge" aria-hidden="true">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <rect x="4" y="4" width="16" height="7" rx="1.5" />
+                  <rect x="4" y="13" width="16" height="7" rx="1.5" />
+                  <circle cx="8" cy="7.5" r=".75" fill="currentColor" />
+                  <circle cx="8" cy="16.5" r=".75" fill="currentColor" />
+                </svg>
+              </span>
+              <h3>Technical Knowledge</h3>
+            </div>
+            <p>Foundational knowledge of software delivery, testing, and basic infrastructure to communicate in context with developers.</p>
+            <ul class="skill-list">
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 8-4 4 4 4" /><path d="m16 8 4 4-4 4" /><path d="m14 5-4 14" /></svg>
+                <span><strong>Software Development Life Cycle (SDLC):</strong> Familiar with end-to-end delivery stages from requirement intake and implementation through testing and build release.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 11l3 3L20 6" /><path d="M20 12v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h9" /></svg>
+                <span><strong>Quality Assurance &amp; Regression Testing:</strong> Direct experience executing test scenarios, running regression checks, tracing root causes, and partnering with developers to verify fixes.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 4 7v5c0 5 3.5 8.5 8 9.5 4.5-1 8-4.5 8-9.5V7l-8-4Z" /><path d="m9.5 12 1.8 1.8 3.7-3.8" /></svg>
+                <span><strong>Definition of Done:</strong> Distinguish a team-wide Definition of Done for usable Increments from item-specific Acceptance Criteria.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18h10a4 4 0 0 0 .8-7.9A5.5 5.5 0 0 0 7.2 8.8 3.8 3.8 0 0 0 7 18Z" /></svg>
+                <span><strong>Cloud Computing Fundamentals, AWS EC2 &amp; Ubuntu Server:</strong> Foundational familiarity with cloud concepts, AWS EC2, and Ubuntu Server to follow technical context in engineering discussions.</span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <div class="skill-head">
+              <span class="skill-badge" aria-hidden="true">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <rect x="3" y="4" width="6" height="6" rx="1" />
+                  <rect x="15" y="4" width="6" height="6" rx="1" />
+                  <rect x="9" y="14" width="6" height="6" rx="1" />
+                  <path d="M9 7h6" />
+                  <path d="M12 7v7" />
+                </svg>
+              </span>
+              <h3>Tools</h3>
+            </div>
+            <p>Tools for board tracking, automated data reporting (with manual verification), and foundational cloud interface familiarity.</p>
+            <ul class="tool-chips" aria-label="Tools listed on CV">
+              <li class="tool-chip">
+                <svg class="tool-chip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M9 4v16" /><path d="M15 4v10" /></svg>
+                <span>Jira</span>
+              </li>
+              <li class="tool-chip">
+                <svg class="tool-chip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2" /><rect x="6.5" y="7.5" width="4" height="9" rx=".5" /><rect x="13.5" y="7.5" width="4" height="6" rx=".5" /></svg>
+                <span>Trello</span>
+              </li>
+              <li class="tool-chip">
+                <svg class="tool-chip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="5" cy="12" r="2.5" /><circle cx="19" cy="7" r="2.5" /><circle cx="19" cy="17" r="2.5" /><path d="M7.5 11.2 16.5 7.8" /><path d="M7.5 12.8 16.5 16.2" /></svg>
+                <span>n8n</span>
+              </li>
+              <li class="tool-chip">
+                <svg class="tool-chip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M3 10h18" /><path d="M9 10v10" /></svg>
+                <span>Lark Base</span>
+              </li>
+              <li class="tool-chip">
+                <svg class="tool-chip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18h10a4 4 0 0 0 .8-7.9A5.5 5.5 0 0 0 7.2 8.8 3.8 3.8 0 0 0 7 18Z" /></svg>
+                <span>AWS Management Console</span>
+              </li>
+              <li class="tool-chip">
+                <svg class="tool-chip-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3Z" /><path d="M5 19h14" /></svg>
+                <span>AI-assisted Reporting &amp; Workflow Automation</span>
+              </li>
+            </ul>
+            <ul class="skill-list">
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M9 4v16" /></svg>
+                <span><strong>Jira &amp; Trello:</strong> Set up workflow boards and track sprint items, bug status, and progress.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3Z" /></svg>
+                <span><strong>n8n, Lark Base &amp; AI-assisted Reporting:</strong> Collect Sprint Retrospective input data automatically and draft AI-assisted summaries, manually verified before sharing.</span>
+              </li>
+              <li>
+                <svg class="skill-row-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 18h10a4 4 0 0 0 .8-7.9A5.5 5.5 0 0 0 7.2 8.8 3.8 3.8 0 0 0 7 18Z" /></svg>
+                <span><strong>AWS Management Console:</strong> Foundational familiarity with the AWS console interface alongside basic cloud training.</span>
+              </li>
+            </ul>
+          </article>
+          <article class="skill-group">
+            <div class="skill-head">
+              <span class="skill-badge" aria-hidden="true">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <circle cx="12" cy="9" r="5.5" />
+                  <path d="M9 13.8 8 21l4-2 4 2-1-7.2" />
+                </svg>
+              </span>
+              <h3>PSPO II · Product Insight, Effective Collaboration</h3>
+            </div>
+            <p>Professional Scrum Product Owner II — Scrum.org, 11/2026. Covers Product Goals, prioritization, and value-driven Product Backlog decisions; I apply this perspective to collaborate with the Product Owner, clarify requirements, and keep sprint delivery aligned with product value.</p>
+          </article>
+          <article class="skill-group">
+            <div class="skill-head">
+              <span class="skill-badge" aria-hidden="true">
+                <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M12 4 2 9l10 5 10-5-10-5Z" />
+                  <path d="M6 11v5c0 2 2.7 3.5 6 3.5s6-1.5 6-3.5v-5" />
+                  <path d="M22 9v6" />
+                </svg>
+              </span>
+              <h3>Education &amp; Foundational Training</h3>
+            </div>
+            <p><strong>Bachelor of Information Technology</strong> — RMIT University · 2020–2023.</p>
+            <p><strong>Registered Scrum Basic (RSB)</strong> · 12/2025 — Foundational Scrum concepts and team collaboration practices.</p>
+            <p><strong>AWS Cloud Practitioner Essentials</strong> · 11/2026 — Foundational course covering basic cloud concepts, shared responsibility, security, and cost to support technical discussions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="du-an">
+      <div class="wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow">02 / Projects</p><h2>Personal Projects</h2></div>
+          <p>Two personal projects where I handle every stage myself—from shaping requirements and designing flows to development, testing, and iteration.</p>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <div class="project-art">
+              <svg class="project-flow-svg project-flow-tr" viewBox="0 0 104 26" aria-hidden="true" focusable="false">
+                <path class="pf-guide" d="M 104 8 L 62 8 L 48 18 L 14 18" fill="none" stroke="#332625" stroke-width="1" />
+                <path class="pf-trace" d="M 104 8 L 62 8 L 48 18 L 14 18" fill="none" stroke="#f34d59" stroke-opacity="0.78" stroke-width="1.5" />
+                <circle class="pf-node" cx="62" cy="8" r="2.5" fill="#090808" stroke="#f34d59" stroke-width="1.25" />
+                <circle class="pf-node" cx="14" cy="18" r="3" fill="#f34d59" />
+              </svg>
+              <svg class="project-flow-svg project-flow-bl" viewBox="0 0 104 26" aria-hidden="true" focusable="false">
+                <path class="pf-guide" d="M 0 18 L 38 18 L 50 8 L 82 8" fill="none" stroke="#332625" stroke-width="1" />
+                <path class="pf-trace" d="M 0 18 L 38 18 L 50 8 L 82 8" fill="none" stroke="#ae1423" stroke-opacity="0.85" stroke-width="1.5" />
+                <circle class="pf-node" cx="38" cy="18" r="2.5" fill="#090808" stroke="#f34d59" stroke-width="1.25" />
+                <circle class="pf-node" cx="82" cy="8" r="3" fill="#f34d59" />
+              </svg>
+              <img class="project-logo" src="cosu-logo.svg" width="1472" height="412" alt="Cosu logo" loading="lazy">
+              <small>Cosplay marketplace · Shop OS</small>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-index">01</span><h3>Cosu</h3></div>
+              <p>A platform connecting cosplayers with shops and individual sellers to rent, buy, sell, or trade costumes, focused on defining clear workflows from booking and deposits through handoff and return.</p>
+              <p>Shop OS covers store-side costume inventory and rental schedules, linking store operations to marketplace transactions.</p>
+              <div class="project-tags"><span>Marketplace</span><span>Shop OS</span></div>
+              <p class="contribution">Role: build the project solo across all stages—problem framing, requirement analysis, user flow design, coding, and testing—to connect booking flows with store inventory operations.</p>
+            </div>
+            <svg class="project-bridge" viewBox="0 0 48 24" width="48" height="24" aria-hidden="true" focusable="false">
+              <line x1="0" y1="12" x2="48" y2="12" stroke="#332625" stroke-width="1" />
+              <path class="pb-line" d="M 0 12 L 42 12" fill="none" stroke="#f34d59" stroke-width="1.5" />
+              <circle class="pb-node" cx="6" cy="12" r="3" fill="#090808" stroke="#f34d59" stroke-width="1.5" />
+              <circle class="pb-node" cx="42" cy="12" r="3.5" fill="#f34d59" />
+            </svg>
+          </article>
+          <article class="project">
+            <div class="project-art">
+              <svg class="project-flow-svg project-flow-tr" viewBox="0 0 104 26" aria-hidden="true" focusable="false">
+                <path class="pf-guide" d="M 104 8 L 62 8 L 48 18 L 14 18" fill="none" stroke="#332625" stroke-width="1" />
+                <path class="pf-trace" d="M 104 8 L 62 8 L 48 18 L 14 18" fill="none" stroke="#f34d59" stroke-opacity="0.78" stroke-width="1.5" />
+                <circle class="pf-node" cx="62" cy="8" r="2.5" fill="#090808" stroke="#f34d59" stroke-width="1.25" />
+                <circle class="pf-node" cx="14" cy="18" r="3" fill="#f34d59" />
+              </svg>
+              <svg class="project-flow-svg project-flow-bl" viewBox="0 0 104 26" aria-hidden="true" focusable="false">
+                <path class="pf-guide" d="M 0 18 L 38 18 L 50 8 L 82 8" fill="none" stroke="#332625" stroke-width="1" />
+                <path class="pf-trace" d="M 0 18 L 38 18 L 50 8 L 82 8" fill="none" stroke="#ae1423" stroke-opacity="0.85" stroke-width="1.5" />
+                <circle class="pf-node" cx="38" cy="18" r="2.5" fill="#090808" stroke="#f34d59" stroke-width="1.25" />
+                <circle class="pf-node" cx="82" cy="8" r="3" fill="#f34d59" />
+              </svg>
+              <img class="project-logo skilltoband" src="skilltoband-logo-horizontal-transparent.png" width="1872" height="424" alt="SkillToBand logo with staircase S symbol and wordmark" loading="lazy">
+              <small>English for Specific Purposes</small>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span class="project-index">02</span><h3>SkillToBand</h3></div>
+              <p>A domain-focused English and 4-skill IELTS/TOEIC learning app designed to turn YouTube videos, PDF documents, or professional topics into structured lessons.</p>
+              <p>Content is organized into bilingual reading, vocabulary with IPA phonetics, and timestamped listening drills alongside AI-assisted speaking and writing practice within one study flow.</p>
+              <div class="project-tags"><span>EdTech</span><span>IELTS / TOEIC</span></div>
+              <p class="contribution">Role: build the project solo from concept, requirements, and design through coding and testing, using practical SDLC iterations to spot workflow friction and refine how I build.</p>
+            </div>
+            <svg class="project-bridge" viewBox="0 0 48 24" width="48" height="24" aria-hidden="true" focusable="false">
+              <line x1="0" y1="12" x2="48" y2="12" stroke="#332625" stroke-width="1" />
+              <path class="pb-line" d="M 0 12 L 42 12" fill="none" stroke="#f34d59" stroke-width="1.5" />
+              <circle class="pb-node" cx="6" cy="12" r="3" fill="#090808" stroke="#f34d59" stroke-width="1.5" />
+              <circle class="pb-node" cx="42" cy="12" r="3.5" fill="#f34d59" />
+            </svg>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="kinh-nghiem">
+      <div class="wrap experience-layout">
+        <div class="career-summary">
+        <p class="eyebrow">03 / Experience</p>
+        <h2>Career Journey</h2>
+        <p class="career-narrative">From the outset, I aimed to become a Project Manager (PM) and deliberately chose QA to test products firsthand and gather user feedback directly. At Sabo Game, I looked beyond individual bugs to the delivery flow across PO, Dev, and QA—analyzing root causes behind blockers—and was later promoted to Project Coordinator.</p>
+        <div class="path-wrap">
+          <svg class="path-rail" viewBox="0 0 24 244" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <line class="path-track" x1="12" y1="0" x2="12" y2="244" stroke="#332625" stroke-width="1.5" vector-effect="non-scaling-stroke" />
+            <line class="path-trace" x1="12" y1="0" x2="12" y2="244" stroke="#f34d59" stroke-width="1.5" vector-effect="non-scaling-stroke" />
+          </svg>
+          <ol class="path" aria-label="Career milestones from newest to 09/2023">
+            <li><svg class="path-dot" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><circle class="path-dot-ring" cx="8" cy="8" r="6" fill="#090808" stroke="#f34d59" stroke-width="1.5" /><circle class="path-dot-core" cx="8" cy="8" r="2.5" fill="#f34d59" /></svg><span>07/2026 · Kazuo Game</span>Scrum Master / Project Coordinator</li>
+            <li><svg class="path-dot" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><circle class="path-dot-ring" cx="8" cy="8" r="6" fill="#090808" stroke="#f34d59" stroke-width="1.5" /><circle class="path-dot-core" cx="8" cy="8" r="2.5" fill="#f34d59" /></svg><span>11/2025 · Sabo Game</span>Project Coordinator / Scrum Master</li>
+            <li><svg class="path-dot" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><circle class="path-dot-ring" cx="8" cy="8" r="6" fill="#090808" stroke="#f34d59" stroke-width="1.5" /><circle class="path-dot-core" cx="8" cy="8" r="2.5" fill="#f34d59" /></svg><span>03/2024 · Sabo Game</span>QA Leader</li>
+            <li><svg class="path-dot" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><circle class="path-dot-ring" cx="8" cy="8" r="6" fill="#090808" stroke="#f34d59" stroke-width="1.5" /><circle class="path-dot-core" cx="8" cy="8" r="2.5" fill="#f34d59" /></svg><span>09/2023 · Koei Tecmo VN</span>Tester</li>
+          </ol>
+        </div>
+        </div>
+        <div class="experience">
+          <article class="job">
+            <p class="date">07/2026 – 10/2026<br>Kazuo Game</p>
+            <div><h3>Scrum Master / Project Coordinator</h3>
+              <p>Tian Long Mobile · 15-member team (7 GD, 6 Dev, 2 QA)</p>
+              <ul><li>Tracked delivery progress and helped clear blockers across functional teams.</li><li>Set up AI-assisted reporting workflows with manual verification before sharing.</li><li>Verified build quality during the transition from 3–4 day builds to smaller daily builds with regression checks.</li></ul>
+            </div>
+          </article>
+          <article class="job">
+            <p class="date">11/2025 – 05/2026<br>Sabo Game</p>
+            <div><h3>Project Coordinator / Scrum Master</h3>
+              <p>Jian Xia World · Jian Xia - GenZ · Horde Master</p>
+              <ul><li>Analyzed task logs, blocked time, in-progress time, and project timelines to identify bottlenecks (high WIP buildup) and align process changes across QA, Dev, and GD/PO.</li><li>Facilitated pre-implementation requirement reviews with Dev and QA to surface requirement gaps early, document missing details, and feed lessons into later specs.</li><li>Compiled Sprint Retrospective data with n8n and Lark Base alongside 1-on-1 coaching and delivery impediment resolution.</li></ul>
+            </div>
+          </article>
+          <article class="job">
+            <p class="date">03/2024 – 11/2025<br>Sabo Game</p>
+            <div><h3>QA Leader</h3>
+              <p>Jian Xia Viet · Jian Xia G4</p>
+              <ul><li>Established QA workflows and trained 2 new QA members; reviewed feature docs upfront so QA could prompt developers to raise unclear requirements instead of guessing.</li><li>Standardized the bug workflow: required clear reproduction steps, QA-assigned severity and status, priority-ordered resolution, root-cause analysis, and direct QA–Dev communication.</li></ul>
+            </div>
+          </article>
+          <article class="job">
+            <p class="date">09/2023 – 12/2023<br>Koei Tecmo Viet Nam</p>
+            <div><h3>Tester</h3>
+              <p>Rise of the Ronin · Fate/Samurai Remnant DLC</p>
+              <ul><li>Executed test scenarios to detect, reproduce, and log defects prior to release milestones.</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="lien-he">
+      <div class="wrap contact-layout">
+        <div>
+          <p class="eyebrow">04 / Contact</p>
+          <h2>Contact</h2>
+          <p>Open to discussing Scrum Master and Project Coordinator opportunities, Scrum workflow facilitation, and the projects in this portfolio.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:duongnguyendang.work@gmail.com">duongnguyendang.work@gmail.com</a>
+          <a href="https://www.linkedin.com/in/nguyen-dang-duong/">LinkedIn</a>
+          <a href="https://github.com/duong141001">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">DƯƠNG NGUYỄN · SCRUM MASTER &amp; PROJECT COORDINATOR · 2026</footer>
+</body>
+</html>

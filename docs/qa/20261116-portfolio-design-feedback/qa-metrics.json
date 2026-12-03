@@ -1,0 +1,254 @@
+{
+  "desktopNormal": {
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "scrollTriggers": 7,
+    "activeTweens": 0,
+    "cosuArtLabels": 0,
+    "cosuLogoNaturalW": 300,
+    "sbArtLabel": "Logo dự án / 02",
+    "sbSubtitle": "Biến kiến thức chuyên môn thành bài tập tiếng Anh — học chuyên môn và ngoại ngữ song song.",
+    "sbSubContained": {
+      "leftInsetPx": 133,
+      "rightInsetPx": 133,
+      "bottomInsetPx": 61
+    },
+    "flowOverlapsContent": 0,
+    "skillSvgCount": 32,
+    "projectSvgCount": 6,
+    "pathDotCount": 4,
+    "pathAriaLabel": "Các cột mốc nghề nghiệp từ mới nhất đến 09/2023",
+    "pathOrder": [
+      "07/2026 · Kazuo GameScrum Master / PC",
+      "11/2025 · Sabo GamePC / Scrum Master",
+      "03/2024 · Sabo GameQA Leader",
+      "09/2023 · Koei Tecmo VNTester"
+    ],
+    "pathBeforeContent": [
+      "none",
+      "none",
+      "none",
+      "none"
+    ],
+    "jobOrder": [
+      {
+        "date": "07/2026 – 10/2026Kazuo Game",
+        "role": "Scrum Master / Project Coordinator"
+      },
+      {
+        "date": "11/2025 – 05/2026Sabo Game",
+        "role": "Project Coordinator / Scrum Master"
+      },
+      {
+        "date": "03/2024 – 11/2025Sabo Game",
+        "role": "QA Leader"
+      },
+      {
+        "date": "09/2023 – 12/2023Koei Tecmo Viet Nam",
+        "role": "Tester"
+      }
+    ],
+    "railAlign": {
+      "topDeltaPx": 0,
+      "bottomDeltaPx": 0
+    },
+    "pathTraceDashOffset": 0,
+    "projectTracesDashOffset": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "contactHeading": "Liên Hệ",
+    "invisibleTargets": 0
+  },
+  "mobileNormal": {
+    "docWidth": 375,
+    "viewportWidth": 375,
+    "scrollTriggers": 6,
+    "activeTweens": 0,
+    "cosuArtLabels": 0,
+    "cosuLogoNaturalW": 300,
+    "sbArtLabel": "Logo dự án / 02",
+    "sbSubtitle": "Biến kiến thức chuyên môn thành bài tập tiếng Anh — học chuyên môn và ngoại ngữ song song.",
+    "sbSubContained": {
+      "leftInsetPx": 17,
+      "rightInsetPx": 17,
+      "bottomInsetPx": 45
+    },
+    "flowOverlapsContent": 0,
+    "skillSvgCount": 32,
+    "projectSvgCount": 6,
+    "pathDotCount": 4,
+    "pathAriaLabel": "Các cột mốc nghề nghiệp từ mới nhất đến 09/2023",
+    "pathOrder": [
+      "07/2026 · Kazuo GameScrum Master / PC",
+      "11/2025 · Sabo GamePC / Scrum Master",
+      "03/2024 · Sabo GameQA Leader",
+      "09/2023 · Koei Tecmo VNTester"
+    ],
+    "pathBeforeContent": [
+      "none",
+      "none",
+      "none",
+      "none"
+    ],
+    "jobOrder": [
+      {
+        "date": "07/2026 – 10/2026Kazuo Game",
+        "role": "Scrum Master / Project Coordinator"
+      },
+      {
+        "date": "11/2025 – 05/2026Sabo Game",
+        "role": "Project Coordinator / Scrum Master"
+      },
+      {
+        "date": "03/2024 – 11/2025Sabo Game",
+        "role": "QA Leader"
+      },
+      {
+        "date": "09/2023 – 12/2023Koei Tecmo Viet Nam",
+        "role": "Tester"
+      }
+    ],
+    "railAlign": {
+      "topDeltaPx": 0,
+      "bottomDeltaPx": 0
+    },
+    "pathTraceDashOffset": 0,
+    "projectTracesDashOffset": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "contactHeading": "Liên Hệ",
+    "invisibleTargets": 0
+  },
+  "desktopReduced": {
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "scrollTriggers": 0,
+    "activeTweens": 0,
+    "cosuArtLabels": 0,
+    "cosuLogoNaturalW": 300,
+    "sbArtLabel": "Logo dự án / 02",
+    "sbSubtitle": "Biến kiến thức chuyên môn thành bài tập tiếng Anh — học chuyên môn và ngoại ngữ song song.",
+    "sbSubContained": {
+      "leftInsetPx": 133,
+      "rightInsetPx": 133,
+      "bottomInsetPx": 61
+    },
+    "flowOverlapsContent": 0,
+    "skillSvgCount": 32,
+    "projectSvgCount": 6,
+    "pathDotCount": 4,
+    "pathAriaLabel": "Các cột mốc nghề nghiệp từ mới nhất đến 09/2023",
+    "pathOrder": [
+      "07/2026 · Kazuo GameScrum Master / PC",
+      "11/2025 · Sabo GamePC / Scrum Master",
+      "03/2024 · Sabo GameQA Leader",
+      "09/2023 · Koei Tecmo VNTester"
+    ],
+    "pathBeforeContent": [
+      "none",
+      "none",
+      "none",
+      "none"
+    ],
+    "jobOrder": [
+      {
+        "date": "07/2026 – 10/2026Kazuo Game",
+        "role": "Scrum Master / Project Coordinator"
+      },
+      {
+        "date": "11/2025 – 05/2026Sabo Game",
+        "role": "Project Coordinator / Scrum Master"
+      },
+      {
+        "date": "03/2024 – 11/2025Sabo Game",
+        "role": "QA Leader"
+      },
+      {
+        "date": "09/2023 – 12/2023Koei Tecmo Viet Nam",
+        "role": "Tester"
+      }
+    ],
+    "railAlign": {
+      "topDeltaPx": -1,
+      "bottomDeltaPx": 1
+    },
+    "pathTraceDashOffset": 0,
+    "projectTracesDashOffset": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "contactHeading": "Liên Hệ",
+    "invisibleTargets": 0
+  },
+  "mobileReduced": {
+    "docWidth": 375,
+    "viewportWidth": 375,
+    "scrollTriggers": 0,
+    "activeTweens": 0,
+    "cosuArtLabels": 0,
+    "cosuLogoNaturalW": 300,
+    "sbArtLabel": "Logo dự án / 02",
+    "sbSubtitle": "Biến kiến thức chuyên môn thành bài tập tiếng Anh — học chuyên môn và ngoại ngữ song song.",
+    "sbSubContained": {
+      "leftInsetPx": 17,
+      "rightInsetPx": 17,
+      "bottomInsetPx": 45
+    },
+    "flowOverlapsContent": 0,
+    "skillSvgCount": 32,
+    "projectSvgCount": 6,
+    "pathDotCount": 4,
+    "pathAriaLabel": "Các cột mốc nghề nghiệp từ mới nhất đến 09/2023",
+    "pathOrder": [
+      "07/2026 · Kazuo GameScrum Master / PC",
+      "11/2025 · Sabo GamePC / Scrum Master",
+      "03/2024 · Sabo GameQA Leader",
+      "09/2023 · Koei Tecmo VNTester"
+    ],
+    "pathBeforeContent": [
+      "none",
+      "none",
+      "none",
+      "none"
+    ],
+    "jobOrder": [
+      {
+        "date": "07/2026 – 10/2026Kazuo Game",
+        "role": "Scrum Master / Project Coordinator"
+      },
+      {
+        "date": "11/2025 – 05/2026Sabo Game",
+        "role": "Project Coordinator / Scrum Master"
+      },
+      {
+        "date": "03/2024 – 11/2025Sabo Game",
+        "role": "QA Leader"
+      },
+      {
+        "date": "09/2023 – 12/2023Koei Tecmo Viet Nam",
+        "role": "Tester"
+      }
+    ],
+    "railAlign": {
+      "topDeltaPx": -1,
+      "bottomDeltaPx": 1
+    },
+    "pathTraceDashOffset": 0,
+    "projectTracesDashOffset": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "contactHeading": "Liên Hệ",
+    "invisibleTargets": 0
+  }
+}

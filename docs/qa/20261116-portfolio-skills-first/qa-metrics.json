@@ -1,0 +1,760 @@
+{
+  "desktopNormal": {
+    "initial": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 29,
+      "activeTweens": 0,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "duplicateIds": [],
+      "sectionOrder": [
+        "dau-trang",
+        "ky-nang",
+        "du-an",
+        "kinh-nghiem",
+        "lien-he"
+      ],
+      "navOrder": [
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "h": 44
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "h": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "h": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "h": 44
+        }
+      ],
+      "eyebrows": [
+        "Giới thiệu",
+        "01 / Kỹ năng",
+        "02 / Dự án",
+        "03 / Kinh nghiệm",
+        "04 / Liên hệ"
+      ],
+      "projectIndices": [
+        "01",
+        "02"
+      ],
+      "skillHeadings": [
+        "Scrum Master & Điều phối dự án",
+        "Agile & Delivery Management",
+        "Coaching & Leadership",
+        "Technical Knowledge",
+        "Tools",
+        "PSPO II · Góc nhìn PO bổ trợ",
+        "Học vấn & Nền tảng bổ trợ"
+      ],
+      "skillsFirstCheck": {
+        "eyebrowTop": 1001,
+        "eyebrowOpacity": 1,
+        "h2Top": 1035,
+        "h2Opacity": 1,
+        "primaryTop": 1131,
+        "primaryOpacity": 1
+      },
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "outerDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        94,
+        86,
+        94,
+        86
+      ],
+      "bridgeLinesDashOffset": [
+        42,
+        42
+      ],
+      "pathTraceDashOffset": 243,
+      "invisibleTargets": 0
+    },
+    "foldSamples": [
+      {
+        "scrollY": 40,
+        "eyebrowOp": "1",
+        "h2Op": "1",
+        "primaryOp": "1"
+      },
+      {
+        "scrollY": 80,
+        "eyebrowOp": "1",
+        "h2Op": "1",
+        "primaryOp": "1"
+      },
+      {
+        "scrollY": 120,
+        "eyebrowOp": "1",
+        "h2Op": "1",
+        "primaryOp": "1"
+      },
+      {
+        "scrollY": 200,
+        "eyebrowOp": "1",
+        "h2Op": "1",
+        "primaryOp": "1"
+      },
+      {
+        "scrollY": 400,
+        "eyebrowOp": "1",
+        "h2Op": "1",
+        "primaryOp": "0.295"
+      }
+    ],
+    "afterScroll": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 7,
+      "activeTweens": 0,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "duplicateIds": [],
+      "sectionOrder": [
+        "dau-trang",
+        "ky-nang",
+        "du-an",
+        "kinh-nghiem",
+        "lien-he"
+      ],
+      "navOrder": [
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "h": 44
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "h": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "h": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "h": 44
+        }
+      ],
+      "eyebrows": [
+        "Giới thiệu",
+        "01 / Kỹ năng",
+        "02 / Dự án",
+        "03 / Kinh nghiệm",
+        "04 / Liên hệ"
+      ],
+      "projectIndices": [
+        "01",
+        "02"
+      ],
+      "skillHeadings": [
+        "Scrum Master & Điều phối dự án",
+        "Agile & Delivery Management",
+        "Coaching & Leadership",
+        "Technical Knowledge",
+        "Tools",
+        "PSPO II · Góc nhìn PO bổ trợ",
+        "Học vấn & Nền tảng bổ trợ"
+      ],
+      "skillsFirstCheck": {
+        "eyebrowTop": -3934,
+        "eyebrowOpacity": 1,
+        "h2Top": -3900,
+        "h2Opacity": 1,
+        "primaryTop": -3804,
+        "primaryOpacity": 1
+      },
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "outerDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "invisibleTargets": 0
+    },
+    "clicks": [
+      {
+        "sel": ".brand",
+        "expected": "#dau-trang",
+        "actual": "#dau-trang"
+      },
+      {
+        "sel": "nav a[href=\"#ky-nang\"]",
+        "expected": "#ky-nang",
+        "actual": "#ky-nang"
+      },
+      {
+        "sel": "nav a[href=\"#du-an\"]",
+        "expected": "#du-an",
+        "actual": "#du-an"
+      },
+      {
+        "sel": "nav a[href=\"#kinh-nghiem\"]",
+        "expected": "#kinh-nghiem",
+        "actual": "#kinh-nghiem"
+      },
+      {
+        "sel": "nav a[href=\"#lien-he\"]",
+        "expected": "#lien-he",
+        "actual": "#lien-he"
+      },
+      {
+        "sel": ".hero-cta",
+        "expected": "#du-an",
+        "actual": "#du-an"
+      }
+    ],
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "mobileNormal": {
+    "state": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 6,
+      "activeTweens": 0,
+      "cssAnimations": 0,
+      "docWidth": 375,
+      "viewportWidth": 375,
+      "duplicateIds": [],
+      "sectionOrder": [
+        "dau-trang",
+        "ky-nang",
+        "du-an",
+        "kinh-nghiem",
+        "lien-he"
+      ],
+      "navOrder": [
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "h": 44
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "h": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "h": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "h": 44
+        }
+      ],
+      "eyebrows": [
+        "Giới thiệu",
+        "01 / Kỹ năng",
+        "02 / Dự án",
+        "03 / Kinh nghiệm",
+        "04 / Liên hệ"
+      ],
+      "projectIndices": [
+        "01",
+        "02"
+      ],
+      "skillHeadings": [
+        "Scrum Master & Điều phối dự án",
+        "Agile & Delivery Management",
+        "Coaching & Leadership",
+        "Technical Knowledge",
+        "Tools",
+        "PSPO II · Góc nhìn PO bổ trợ",
+        "Học vấn & Nền tảng bổ trợ"
+      ],
+      "skillsFirstCheck": {
+        "eyebrowTop": -7437,
+        "eyebrowOpacity": 1,
+        "h2Top": -7402,
+        "h2Opacity": 1,
+        "primaryTop": -7292,
+        "primaryOpacity": 1
+      },
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "outerDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "invisibleTargets": 0
+    },
+    "mobileClicks": [
+      {
+        "sel": "nav a[href=\"#ky-nang\"]",
+        "expected": "#ky-nang",
+        "actual": "#ky-nang"
+      },
+      {
+        "sel": "nav a[href=\"#du-an\"]",
+        "expected": "#du-an",
+        "actual": "#du-an"
+      },
+      {
+        "sel": "nav a[href=\"#kinh-nghiem\"]",
+        "expected": "#kinh-nghiem",
+        "actual": "#kinh-nghiem"
+      },
+      {
+        "sel": "nav a[href=\"#lien-he\"]",
+        "expected": "#lien-he",
+        "actual": "#lien-he"
+      },
+      {
+        "sel": ".hero-cta",
+        "expected": "#du-an",
+        "actual": "#du-an"
+      }
+    ]
+  },
+  "desktopReduced": {
+    "initial": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 0,
+      "activeTweens": 0,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "duplicateIds": [],
+      "sectionOrder": [
+        "dau-trang",
+        "ky-nang",
+        "du-an",
+        "kinh-nghiem",
+        "lien-he"
+      ],
+      "navOrder": [
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "h": 44
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "h": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "h": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "h": 44
+        }
+      ],
+      "eyebrows": [
+        "Giới thiệu",
+        "01 / Kỹ năng",
+        "02 / Dự án",
+        "03 / Kinh nghiệm",
+        "04 / Liên hệ"
+      ],
+      "projectIndices": [
+        "01",
+        "02"
+      ],
+      "skillHeadings": [
+        "Scrum Master & Điều phối dự án",
+        "Agile & Delivery Management",
+        "Coaching & Leadership",
+        "Technical Knowledge",
+        "Tools",
+        "PSPO II · Góc nhìn PO bổ trợ",
+        "Học vấn & Nền tảng bổ trợ"
+      ],
+      "skillsFirstCheck": {
+        "eyebrowTop": 1001,
+        "eyebrowOpacity": 1,
+        "h2Top": 1035,
+        "h2Opacity": 1,
+        "primaryTop": 1131,
+        "primaryOpacity": 1
+      },
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "outerDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "invisibleTargets": 0
+    },
+    "afterScroll": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 0,
+      "activeTweens": 0,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "duplicateIds": [],
+      "sectionOrder": [
+        "dau-trang",
+        "ky-nang",
+        "du-an",
+        "kinh-nghiem",
+        "lien-he"
+      ],
+      "navOrder": [
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "h": 44
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "h": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "h": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "h": 44
+        }
+      ],
+      "eyebrows": [
+        "Giới thiệu",
+        "01 / Kỹ năng",
+        "02 / Dự án",
+        "03 / Kinh nghiệm",
+        "04 / Liên hệ"
+      ],
+      "projectIndices": [
+        "01",
+        "02"
+      ],
+      "skillHeadings": [
+        "Scrum Master & Điều phối dự án",
+        "Agile & Delivery Management",
+        "Coaching & Leadership",
+        "Technical Knowledge",
+        "Tools",
+        "PSPO II · Góc nhìn PO bổ trợ",
+        "Học vấn & Nền tảng bổ trợ"
+      ],
+      "skillsFirstCheck": {
+        "eyebrowTop": -3934,
+        "eyebrowOpacity": 1,
+        "h2Top": -3900,
+        "h2Opacity": 1,
+        "primaryTop": -3804,
+        "primaryOpacity": 1
+      },
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "outerDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "invisibleTargets": 0
+    }
+  },
+  "mobileReduced": {
+    "initial": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 0,
+      "activeTweens": 0,
+      "cssAnimations": 0,
+      "docWidth": 375,
+      "viewportWidth": 375,
+      "duplicateIds": [],
+      "sectionOrder": [
+        "dau-trang",
+        "ky-nang",
+        "du-an",
+        "kinh-nghiem",
+        "lien-he"
+      ],
+      "navOrder": [
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "h": 44
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "h": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "h": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "h": 44
+        }
+      ],
+      "eyebrows": [
+        "Giới thiệu",
+        "01 / Kỹ năng",
+        "02 / Dự án",
+        "03 / Kinh nghiệm",
+        "04 / Liên hệ"
+      ],
+      "projectIndices": [
+        "01",
+        "02"
+      ],
+      "skillHeadings": [
+        "Scrum Master & Điều phối dự án",
+        "Agile & Delivery Management",
+        "Coaching & Leadership",
+        "Technical Knowledge",
+        "Tools",
+        "PSPO II · Góc nhìn PO bổ trợ",
+        "Học vấn & Nền tảng bổ trợ"
+      ],
+      "skillsFirstCheck": {
+        "eyebrowTop": 1122,
+        "eyebrowOpacity": 1,
+        "h2Top": 1157,
+        "h2Opacity": 1,
+        "primaryTop": 1267,
+        "primaryOpacity": 1
+      },
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "outerDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "invisibleTargets": 0
+    },
+    "afterScroll": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 0,
+      "activeTweens": 0,
+      "cssAnimations": 0,
+      "docWidth": 375,
+      "viewportWidth": 375,
+      "duplicateIds": [],
+      "sectionOrder": [
+        "dau-trang",
+        "ky-nang",
+        "du-an",
+        "kinh-nghiem",
+        "lien-he"
+      ],
+      "navOrder": [
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "h": 44
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "h": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "h": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "h": 44
+        }
+      ],
+      "eyebrows": [
+        "Giới thiệu",
+        "01 / Kỹ năng",
+        "02 / Dự án",
+        "03 / Kinh nghiệm",
+        "04 / Liên hệ"
+      ],
+      "projectIndices": [
+        "01",
+        "02"
+      ],
+      "skillHeadings": [
+        "Scrum Master & Điều phối dự án",
+        "Agile & Delivery Management",
+        "Coaching & Leadership",
+        "Technical Knowledge",
+        "Tools",
+        "PSPO II · Góc nhìn PO bổ trợ",
+        "Học vấn & Nền tảng bổ trợ"
+      ],
+      "skillsFirstCheck": {
+        "eyebrowTop": -7437,
+        "eyebrowOpacity": 1,
+        "h2Top": -7402,
+        "h2Opacity": 1,
+        "primaryTop": -7292,
+        "primaryOpacity": 1
+      },
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "outerDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "invisibleTargets": 0
+    }
+  },
+  "deepLinkSkills": {
+    "gsapVersion": "3.12.5",
+    "scrollTriggers": 29,
+    "activeTweens": 0,
+    "cssAnimations": 0,
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "duplicateIds": [],
+    "sectionOrder": [
+      "dau-trang",
+      "ky-nang",
+      "du-an",
+      "kinh-nghiem",
+      "lien-he"
+    ],
+    "navOrder": [
+      {
+        "text": "Kỹ năng",
+        "href": "#ky-nang",
+        "h": 44
+      },
+      {
+        "text": "Dự án",
+        "href": "#du-an",
+        "h": 44
+      },
+      {
+        "text": "Kinh nghiệm",
+        "href": "#kinh-nghiem",
+        "h": 44
+      },
+      {
+        "text": "Liên hệ",
+        "href": "#lien-he",
+        "h": 44
+      }
+    ],
+    "eyebrows": [
+      "Giới thiệu",
+      "01 / Kỹ năng",
+      "02 / Dự án",
+      "03 / Kinh nghiệm",
+      "04 / Liên hệ"
+    ],
+    "projectIndices": [
+      "01",
+      "02"
+    ],
+    "skillHeadings": [
+      "Scrum Master & Điều phối dự án",
+      "Agile & Delivery Management",
+      "Coaching & Leadership",
+      "Technical Knowledge",
+      "Tools",
+      "PSPO II · Góc nhìn PO bổ trợ",
+      "Học vấn & Nền tảng bổ trợ"
+    ],
+    "skillsFirstCheck": {
+      "eyebrowTop": 112,
+      "eyebrowOpacity": 1,
+      "h2Top": 146,
+      "h2Opacity": 1,
+      "primaryTop": 242,
+      "primaryOpacity": 1
+    },
+    "heroMotion": {
+      "orbitOpacity": 1,
+      "outerDashOffset": 0
+    },
+    "projectTracesDashOffset": [
+      94,
+      86,
+      94,
+      86
+    ],
+    "bridgeLinesDashOffset": [
+      42,
+      42
+    ],
+    "pathTraceDashOffset": 243,
+    "invisibleTargets": 0
+  }
+}

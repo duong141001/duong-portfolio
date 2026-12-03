@@ -1,0 +1,718 @@
+{
+  "desktopNormal": {
+    "afterScroll": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 7,
+      "activeTweens": 0,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "duplicateIds": [],
+      "duplicateSvgIds": [],
+      "sectionOrder": [
+        "dau-trang",
+        "ky-nang",
+        "du-an",
+        "kinh-nghiem",
+        "lien-he"
+      ],
+      "navOrder": [
+        "#ky-nang",
+        "#du-an",
+        "#kinh-nghiem",
+        "#lien-he"
+      ],
+      "skillSvgCount": 32,
+      "iconsA11yOk": true,
+      "newFocusableInSkills": 0,
+      "headAlignments": [
+        {
+          "title": "Scrum Master & Điều phối dự án",
+          "badgeW": 44,
+          "badgeH": 44,
+          "centerDeltaY": 0
+        },
+        {
+          "title": "Agile & Delivery Management",
+          "badgeW": 38,
+          "badgeH": 38,
+          "centerDeltaY": 0
+        },
+        {
+          "title": "Coaching & Leadership",
+          "badgeW": 38,
+          "badgeH": 38,
+          "centerDeltaY": 0
+        },
+        {
+          "title": "Technical Knowledge",
+          "badgeW": 38,
+          "badgeH": 38,
+          "centerDeltaY": 0
+        },
+        {
+          "title": "Tools",
+          "badgeW": 38,
+          "badgeH": 38,
+          "centerDeltaY": 0
+        },
+        {
+          "title": "PSPO II · Góc nhìn PO bổ trợ",
+          "badgeW": 38,
+          "badgeH": 38,
+          "centerDeltaY": 0
+        },
+        {
+          "title": "Học vấn & Nền tảng bổ trợ",
+          "badgeW": 38,
+          "badgeH": 38,
+          "centerDeltaY": 0
+        }
+      ],
+      "toolChips": [
+        {
+          "text": "Jira",
+          "w": 69,
+          "h": 31
+        },
+        {
+          "text": "Trello",
+          "w": 81,
+          "h": 31
+        },
+        {
+          "text": "n8n",
+          "w": 69,
+          "h": 31
+        },
+        {
+          "text": "Lark Base",
+          "w": 109,
+          "h": 31
+        },
+        {
+          "text": "AWS Management Console",
+          "w": 218,
+          "h": 31
+        },
+        {
+          "text": "AI-assisted Reporting & Workflow Automation",
+          "w": 342,
+          "h": 31
+        }
+      ],
+      "skillsHeadingOpacity": 1,
+      "skillsEyebrowOpacity": 1,
+      "heroMotionDashOffset": 0,
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "invisibleTargets": 0
+    },
+    "anchorHash": "#ky-nang",
+    "noSvgLabels": {
+      "headingsVisible": true,
+      "chipsVisible": true,
+      "rowsVisible": true
+    },
+    "consoleErrors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failedRequests": [
+      "404 http://127.0.0.1:55081/favicon.ico"
+    ]
+  },
+  "tabletNormal": {
+    "gsapVersion": "3.12.5",
+    "scrollTriggers": 7,
+    "activeTweens": 0,
+    "cssAnimations": 0,
+    "docWidth": 768,
+    "viewportWidth": 768,
+    "duplicateIds": [],
+    "duplicateSvgIds": [],
+    "sectionOrder": [
+      "dau-trang",
+      "ky-nang",
+      "du-an",
+      "kinh-nghiem",
+      "lien-he"
+    ],
+    "navOrder": [
+      "#ky-nang",
+      "#du-an",
+      "#kinh-nghiem",
+      "#lien-he"
+    ],
+    "skillSvgCount": 32,
+    "iconsA11yOk": true,
+    "newFocusableInSkills": 0,
+    "headAlignments": [
+      {
+        "title": "Scrum Master & Điều phối dự án",
+        "badgeW": 44,
+        "badgeH": 44,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Agile & Delivery Management",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Coaching & Leadership",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Technical Knowledge",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Tools",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "PSPO II · Góc nhìn PO bổ trợ",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Học vấn & Nền tảng bổ trợ",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      }
+    ],
+    "toolChips": [
+      {
+        "text": "Jira",
+        "w": 69,
+        "h": 31
+      },
+      {
+        "text": "Trello",
+        "w": 81,
+        "h": 31
+      },
+      {
+        "text": "n8n",
+        "w": 69,
+        "h": 31
+      },
+      {
+        "text": "Lark Base",
+        "w": 109,
+        "h": 31
+      },
+      {
+        "text": "AWS Management Console",
+        "w": 218,
+        "h": 31
+      },
+      {
+        "text": "AI-assisted Reporting & Workflow Automation",
+        "w": 328,
+        "h": 48
+      }
+    ],
+    "skillsHeadingOpacity": 1,
+    "skillsEyebrowOpacity": 1,
+    "heroMotionDashOffset": 0,
+    "projectTracesDashOffset": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bridgeLinesDashOffset": [
+      0,
+      0
+    ],
+    "pathTraceDashOffset": 0,
+    "invisibleTargets": 0
+  },
+  "mobileNormal": {
+    "gsapVersion": "3.12.5",
+    "scrollTriggers": 6,
+    "activeTweens": 0,
+    "cssAnimations": 0,
+    "docWidth": 375,
+    "viewportWidth": 375,
+    "duplicateIds": [],
+    "duplicateSvgIds": [],
+    "sectionOrder": [
+      "dau-trang",
+      "ky-nang",
+      "du-an",
+      "kinh-nghiem",
+      "lien-he"
+    ],
+    "navOrder": [
+      "#ky-nang",
+      "#du-an",
+      "#kinh-nghiem",
+      "#lien-he"
+    ],
+    "skillSvgCount": 32,
+    "iconsA11yOk": true,
+    "newFocusableInSkills": 0,
+    "headAlignments": [
+      {
+        "title": "Scrum Master & Điều phối dự án",
+        "badgeW": 44,
+        "badgeH": 44,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Agile & Delivery Management",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Coaching & Leadership",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Technical Knowledge",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Tools",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "PSPO II · Góc nhìn PO bổ trợ",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Học vấn & Nền tảng bổ trợ",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      }
+    ],
+    "toolChips": [
+      {
+        "text": "Jira",
+        "w": 69,
+        "h": 31
+      },
+      {
+        "text": "Trello",
+        "w": 81,
+        "h": 31
+      },
+      {
+        "text": "n8n",
+        "w": 69,
+        "h": 31
+      },
+      {
+        "text": "Lark Base",
+        "w": 109,
+        "h": 31
+      },
+      {
+        "text": "AWS Management Console",
+        "w": 218,
+        "h": 31
+      },
+      {
+        "text": "AI-assisted Reporting & Workflow Automation",
+        "w": 342,
+        "h": 31
+      }
+    ],
+    "skillsHeadingOpacity": 1,
+    "skillsEyebrowOpacity": 1,
+    "heroMotionDashOffset": 0,
+    "projectTracesDashOffset": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bridgeLinesDashOffset": [
+      0,
+      0
+    ],
+    "pathTraceDashOffset": 0,
+    "invisibleTargets": 0
+  },
+  "desktopReduced": {
+    "gsapVersion": "3.12.5",
+    "scrollTriggers": 0,
+    "activeTweens": 0,
+    "cssAnimations": 0,
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "duplicateIds": [],
+    "duplicateSvgIds": [],
+    "sectionOrder": [
+      "dau-trang",
+      "ky-nang",
+      "du-an",
+      "kinh-nghiem",
+      "lien-he"
+    ],
+    "navOrder": [
+      "#ky-nang",
+      "#du-an",
+      "#kinh-nghiem",
+      "#lien-he"
+    ],
+    "skillSvgCount": 32,
+    "iconsA11yOk": true,
+    "newFocusableInSkills": 0,
+    "headAlignments": [
+      {
+        "title": "Scrum Master & Điều phối dự án",
+        "badgeW": 44,
+        "badgeH": 44,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Agile & Delivery Management",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Coaching & Leadership",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Technical Knowledge",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Tools",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "PSPO II · Góc nhìn PO bổ trợ",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Học vấn & Nền tảng bổ trợ",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      }
+    ],
+    "toolChips": [
+      {
+        "text": "Jira",
+        "w": 69,
+        "h": 31
+      },
+      {
+        "text": "Trello",
+        "w": 81,
+        "h": 31
+      },
+      {
+        "text": "n8n",
+        "w": 69,
+        "h": 31
+      },
+      {
+        "text": "Lark Base",
+        "w": 109,
+        "h": 31
+      },
+      {
+        "text": "AWS Management Console",
+        "w": 218,
+        "h": 31
+      },
+      {
+        "text": "AI-assisted Reporting & Workflow Automation",
+        "w": 342,
+        "h": 31
+      }
+    ],
+    "skillsHeadingOpacity": 1,
+    "skillsEyebrowOpacity": 1,
+    "heroMotionDashOffset": 0,
+    "projectTracesDashOffset": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bridgeLinesDashOffset": [
+      0,
+      0
+    ],
+    "pathTraceDashOffset": 0,
+    "invisibleTargets": 0
+  },
+  "mobileReduced": {
+    "gsapVersion": "3.12.5",
+    "scrollTriggers": 0,
+    "activeTweens": 0,
+    "cssAnimations": 0,
+    "docWidth": 375,
+    "viewportWidth": 375,
+    "duplicateIds": [],
+    "duplicateSvgIds": [],
+    "sectionOrder": [
+      "dau-trang",
+      "ky-nang",
+      "du-an",
+      "kinh-nghiem",
+      "lien-he"
+    ],
+    "navOrder": [
+      "#ky-nang",
+      "#du-an",
+      "#kinh-nghiem",
+      "#lien-he"
+    ],
+    "skillSvgCount": 32,
+    "iconsA11yOk": true,
+    "newFocusableInSkills": 0,
+    "headAlignments": [
+      {
+        "title": "Scrum Master & Điều phối dự án",
+        "badgeW": 44,
+        "badgeH": 44,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Agile & Delivery Management",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Coaching & Leadership",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Technical Knowledge",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Tools",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "PSPO II · Góc nhìn PO bổ trợ",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Học vấn & Nền tảng bổ trợ",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      }
+    ],
+    "toolChips": [
+      {
+        "text": "Jira",
+        "w": 69,
+        "h": 31
+      },
+      {
+        "text": "Trello",
+        "w": 81,
+        "h": 31
+      },
+      {
+        "text": "n8n",
+        "w": 69,
+        "h": 31
+      },
+      {
+        "text": "Lark Base",
+        "w": 109,
+        "h": 31
+      },
+      {
+        "text": "AWS Management Console",
+        "w": 218,
+        "h": 31
+      },
+      {
+        "text": "AI-assisted Reporting & Workflow Automation",
+        "w": 342,
+        "h": 31
+      }
+    ],
+    "skillsHeadingOpacity": 1,
+    "skillsEyebrowOpacity": 1,
+    "heroMotionDashOffset": 0,
+    "projectTracesDashOffset": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "bridgeLinesDashOffset": [
+      0,
+      0
+    ],
+    "pathTraceDashOffset": 0,
+    "invisibleTargets": 0
+  },
+  "deepLinkSkills": {
+    "gsapVersion": "3.12.5",
+    "scrollTriggers": 29,
+    "activeTweens": 2,
+    "cssAnimations": 0,
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "duplicateIds": [],
+    "duplicateSvgIds": [],
+    "sectionOrder": [
+      "dau-trang",
+      "ky-nang",
+      "du-an",
+      "kinh-nghiem",
+      "lien-he"
+    ],
+    "navOrder": [
+      "#ky-nang",
+      "#du-an",
+      "#kinh-nghiem",
+      "#lien-he"
+    ],
+    "skillSvgCount": 32,
+    "iconsA11yOk": true,
+    "newFocusableInSkills": 0,
+    "headAlignments": [
+      {
+        "title": "Scrum Master & Điều phối dự án",
+        "badgeW": 44,
+        "badgeH": 44,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Agile & Delivery Management",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Coaching & Leadership",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Technical Knowledge",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Tools",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "PSPO II · Góc nhìn PO bổ trợ",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      },
+      {
+        "title": "Học vấn & Nền tảng bổ trợ",
+        "badgeW": 38,
+        "badgeH": 38,
+        "centerDeltaY": 0
+      }
+    ],
+    "toolChips": [
+      {
+        "text": "Jira",
+        "w": 69,
+        "h": 31
+      },
+      {
+        "text": "Trello",
+        "w": 81,
+        "h": 31
+      },
+      {
+        "text": "n8n",
+        "w": 69,
+        "h": 31
+      },
+      {
+        "text": "Lark Base",
+        "w": 109,
+        "h": 31
+      },
+      {
+        "text": "AWS Management Console",
+        "w": 218,
+        "h": 31
+      },
+      {
+        "text": "AI-assisted Reporting & Workflow Automation",
+        "w": 342,
+        "h": 31
+      }
+    ],
+    "skillsHeadingOpacity": 1,
+    "skillsEyebrowOpacity": 1,
+    "heroMotionDashOffset": 0,
+    "projectTracesDashOffset": [
+      94,
+      86,
+      94,
+      86
+    ],
+    "bridgeLinesDashOffset": [
+      42,
+      42
+    ],
+    "pathTraceDashOffset": 243,
+    "invisibleTargets": 0
+  }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo B — Bold / Awwwards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg:#f2f0ea; --ink:#141310; --acc:#ff4d00; }
+  *{margin:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased}
+  header{display:flex;justify-content:space-between;align-items:center;padding:22px 32px;border-bottom:2px solid var(--ink)}
+  header a{color:var(--ink);text-decoration:none;font-family:'Space Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.12em;margin-left:24px}
+  .brand{font-weight:900;font-size:18px;letter-spacing:-.02em;text-transform:uppercase}
+  main{padding:64px 32px 0}
+  .kicker{font-family:'Space Mono',monospace;font-size:12px;text-transform:uppercase;letter-spacing:.2em;color:var(--acc)}
+  h1{font-size:clamp(52px,9vw,128px);line-height:.95;letter-spacing:-.04em;font-weight:900;text-transform:uppercase;margin:20px 0 0}
+  h1 .l2{display:block;color:var(--acc);-webkit-text-stroke:0}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:48px;align-items:end}
+  .sub{font-size:17px;line-height:1.6;max-width:46ch;font-weight:500}
+  .btn{display:inline-flex;align-items:center;height:52px;padding:0 28px;border:2px solid var(--ink);background:var(--ink);color:var(--bg);font-family:'Space Mono',monospace;font-size:13px;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;transition:transform .12s,background .2s}
+  .btn:active{transform:scale(.97)}
+  .btn.alt{background:transparent;color:var(--ink);margin-left:12px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin:64px 0 0}
+  .stat{padding:24px;border-right:2px solid var(--ink)}
+  .stat:last-child{border-right:0}
+  .stat b{font-size:40px;font-weight:900;letter-spacing:-.03em;display:block}
+  .stat span{font-family:'Space Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+  section{padding:80px 0}
+  h2{font-size:clamp(32px,4vw,56px);font-weight:900;text-transform:uppercase;letter-spacing:-.03em}
+  section p{margin-top:20px;max-width:60ch;font-size:16px;line-height:1.7}
+  @media(max-width:768px){.row{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}main{padding:40px 20px 0}header{padding:16px 20px}}
+</style>
+</head>
+<body>
+<header>
+  <span class="brand">Dương Nguyễn®</span>
+  <nav><a href="#">About</a><a href="#">Work</a><a href="#">Lab</a><a href="#">Contact</a></nav>
+</header>
+<main>
+  <p class="kicker">Product · Agile · AI Builder — Hanoi, VN</p>
+  <h1>Shipping<span class="l2">products, not decks.</span></h1>
+  <div class="row">
+    <p class="sub">Founder initiative to take action, QA discipline to safeguard quality, and a collaborative Scrum/PO mindset eagar to coordinate, deliver, and continuously learn with engineering teams.</p>
+    <div><a class="btn" href="#">Contact me</a><a class="btn alt" href="#">Projects</a></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>8+</b><span>Projects built</span></div>
+    <div class="stat"><b>5y</b><span>Software dev</span></div>
+    <div class="stat"><b>QA→PO</b><span>Career path</span></div>
+    <div class="stat"><b>AI</b><span>Daily builder</span></div>
+  </div>
+  <section>
+    <h2>About me!</h2>
+    <p>I started in Game QA where I developed an obsessive eye for edge cases and release stability. Moving into Project Coordinator and Producer roles taught me how to unblock cross-functional teams and maintain delivery cadence. Today, I combine that execution discipline with a Founder mindset: proactively building AI-assisted products, defining clear PRDs, and bridging the gap between business vision and engineering reality.</p>
+  </section>
+</main>
+</body>
+</html>

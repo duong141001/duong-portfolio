@@ -1,0 +1,15 @@
+# Content audit repair handoff — awaiting original owner recovery
+
+Date2026-11-16. Independent QA completed partial source audit; read docs/qa/20261116-portfolio-content-audit/independent/partial-source-audit.md fully. QA has finished reading snapshot; no concurrent edits underway. Original AGY terminal exited and is no longer listed. This file is prepared, NOT dispatched; no replacement owner/model authorized or inferred. Do not claim implementation complete.
+
+Snapshot audited: VI566FD66CDCE1235BC9523B98D0DD09CFE8DAFF07964AB3E5763BAB75E7A3FC9E; ENBEF59EABDC5D3DD1EFFCAF45A1BA5193BE3791B1ADB6D9BAC08C88DE4294DEBB. Re-read actual files/features before any edits; do not restore stale snapshot. Read original strict-content-audit and humanity-review briefs; user wants natural CV/recruiter-grade logic, not ATS scores. Production/commit/deploy forbidden.
+
+## Repairs for original owner
+1. Verified terminology defect in both pages around310: Task Log is a record/source, not Sprint Metric. Distinguish reviewing Task Log from measuring Blocked/In-progress Time, no invented metrics.
+2. E1: consolidate duplicated Scrum Events/Refinement/DoD/Impediment explanations. Preserve truthful keywords in their primary section, keep meaningful distinct information; scoped content reductions can remove duplicate list entries and their decorative icons rather than requiring old32 icon count. No full layout redesign.
+3. E2: solo/full-role ownership once in section intro, not repeated full SDLC inventory in both projects. Keep project-specific contribution factual, SB practical SDLC learning explicit; do not invent discovery decisions/outcomes to fill missing material.
+4. E3: remove public editorial framing `trong hồ sơ`/`theo CV` and EN equivalents. Neutral tools list accessible label. Separate reporting/automation practice from actual tool names with smallest markup change if needed, preserving keywords not pretending activity is vendor/tool.
+5. E4: recover substantiated Sabo late whole-feature handoff/bugs queuing context using existing interview, replacing keyword pile, not adding long duplicate story. Do not assign undated interventions to precise role stage without evidence.
+6. E5 low: natural Kazuo Regression Testing phrase without upgrading role; simplify PSPO slogan to credential heading/fact, contact without asserting currently job hunting. Hero chronological summary not contradiction with PM intent, changing it optional not factual correction. Keep genuine AI-assisted reporting.
+
+Sync VI/EN meaning, actual roles/dates/credential/course/PM origin/full-role projects, no unbaselined40/35. Preserve portrait, transparent horizontal logos and motion. Read/update feature/status and author handoff with final hashes and implementation limits. Original author does NOT perform acceptance/browser QA per user; independent QA owns testing and must retest new snapshot, live currently BLOCKED by profile lock. No browser restart/config/model changes. Independent QA remains separate no feature edits. Coordinator verifies fixes then routes retest; no PASS until proved.

@@ -1,0 +1,1373 @@
+{
+  "desktopNormal": {
+    "midIntro": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 27,
+      "activeTweens": 6,
+      "totalTimelineChildren": 50,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "docHeight": 4945,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 588,
+            "h": 668
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 360,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 0.41,
+        "orbitTransform": "matrix(0.95446, -0.13883, 0.13883, 0.95446, -23.7443, 56.9946)",
+        "outerDashOffset": 978,
+        "arcDashOffset": 616,
+        "axisDashOffset": 602
+      },
+      "projectTracesDashOffset": [
+        94,
+        86,
+        94,
+        86
+      ],
+      "bridgeLinesDashOffset": [
+        42,
+        42
+      ],
+      "pathTraceDashOffset": 243,
+      "railAlign": {
+        "topDeltaPx": 0,
+        "bottomDeltaPx": 0
+      },
+      "invisibleSections": 0
+    },
+    "settledIntro": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 27,
+      "activeTweens": 0,
+      "totalTimelineChildren": 40,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "docHeight": 4945,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 588,
+            "h": 668
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 360,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "orbitTransform": "matrix(1, 0, 0, 1, 0, 0)",
+        "outerDashOffset": 0,
+        "arcDashOffset": 0,
+        "axisDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        94,
+        86,
+        94,
+        86
+      ],
+      "bridgeLinesDashOffset": [
+        42,
+        42
+      ],
+      "pathTraceDashOffset": 243,
+      "railAlign": {
+        "topDeltaPx": 0,
+        "bottomDeltaPx": 0
+      },
+      "invisibleSections": 0
+    },
+    "afterScroll": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 7,
+      "activeTweens": 0,
+      "totalTimelineChildren": 1,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "docHeight": 4945,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 588,
+            "h": 668
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 360,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "orbitTransform": "matrix(1, 0, 0, 1, 0, 0)",
+        "outerDashOffset": 0,
+        "arcDashOffset": 0,
+        "axisDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "railAlign": {
+        "topDeltaPx": 0,
+        "bottomDeltaPx": 0
+      },
+      "invisibleSections": 0
+    },
+    "clickTests": [
+      {
+        "selector": ".brand",
+        "expected": "#dau-trang",
+        "actualHash": "#dau-trang",
+        "targetTop": 16
+      },
+      {
+        "selector": "nav a[href=\"#du-an\"]",
+        "expected": "#du-an",
+        "actualHash": "#du-an",
+        "targetTop": 16
+      },
+      {
+        "selector": "nav a[href=\"#kinh-nghiem\"]",
+        "expected": "#kinh-nghiem",
+        "actualHash": "#kinh-nghiem",
+        "targetTop": 16
+      },
+      {
+        "selector": "nav a[href=\"#ky-nang\"]",
+        "expected": "#ky-nang",
+        "actualHash": "#ky-nang",
+        "targetTop": 16
+      },
+      {
+        "selector": "nav a[href=\"#lien-he\"]",
+        "expected": "#lien-he",
+        "actualHash": "#lien-he",
+        "targetTop": 353
+      },
+      {
+        "selector": ".hero-cta",
+        "expected": "#du-an",
+        "actualHash": "#du-an",
+        "targetTop": 16
+      }
+    ],
+    "skipFocused": "skip",
+    "afterSkipEnter": "#noi-dung",
+    "tabOrder": [
+      {
+        "text": "Khám phá dự án ↓",
+        "href": "#du-an"
+      },
+      {
+        "text": "duongnguyendang.work@gmail.com",
+        "href": "mailto:duongnguyendang.work@gmail.com"
+      },
+      {
+        "text": "LinkedIn",
+        "href": "https://www.linkedin.com/in/nguyen-dang-duong/"
+      },
+      {
+        "text": "GitHub",
+        "href": "https://github.com/duong141001"
+      },
+      {
+        "text": "Đi đến nội dung\n  BẢN THIẾT KẾ · ẢNH NHÂN VẬT MINH HỌA TẠM\n  \n    \n      Dương Nguyễn\n      \n        Dự án\n        Kinh nghiệm\n        Kỹ năng\n        Liên hệ\n      \n    \n  \n  \n    \n      \n        \n          \n          \n            PORTFOLIO\n          \n            \n              \n              \n              \n              \n              \n                \n                \n                \n                \n              \n            \n          \n          \n            \n          \n          \n            Giới thiệu\n            Dương Nguyễn\n            Scrum Master & Project Coordinator\n            Điều phối quy trình Scrum, tháo gỡ vướng mắc và kết nối các nhóm chức năng để giữ nhịp giao hàng ổn định từ nền tảng Game QA.\n            Khám phá dự án ↓\n          \n          \n            Nền tảngthực chiếnGame QA từ 09/2023, phát triển lên QA Leader và Scrum Master; PSPO II bổ trợ góc nhìn sản phẩm.\n          \n        \n        Ảnh nhân vật minh họa tạm — không phải ảnh chân dung của Dương.\n      \n    \n    \n      \n        \n          01 / Dự ánDự án lựa chọn\n          Hai dự án cá nhân tiêu biểu thể hiện cách tiếp cận bài toán sản phẩm, phân rã backlog và kiểm soát chất lượng giao hàng.\n        \n        \n          \n            \n              Logo dự án / 01\n              \n                \n                \n                \n                \n              \n              \n                \n                \n                \n                \n              \n              \n              Cosplay marketplace · Shop OS\n            \n            \n              01Cosu\n              Nền tảng thuê, mua bán và trao đổi trang phục cosplay; kết hợp Shop OS quản lý tồn kho và lịch cho thuê.\n              MarketplaceShop OSLinear\n              Điều phối sprint 2 tuần, làm rõ User Stories và tiêu chí nghiệm thu; kết nối Figma → Next.js/PostgreSQL → kiểm thử theo Definition of Done.\n            \n            \n              \n              \n              \n              \n            \n          \n          \n            \n              Logo dự án / 02\n              \n                \n                \n                \n                \n              \n              \n                \n                \n                \n                \n              \n              \n              Luyện tiếng Anh 4 kỹ năng · AI Pipeline\n            \n            \n              02SkillToBand\n              Học tiếng Anh và luyện 4 kỹ năng IELTS/TOEIC từ video YouTube, PDF và chủ đề chuyên môn; bài học song ngữ với AI hỗ trợ nói, viết.\n              EdTechAI PipelineIELTS / TOEIC\n              Phân rã sprint trên Linear, viết PRD và đặc tả luồng dữ liệu; thiết lập kiểm thử tự động và kiểm tra trình duyệt để kiểm soát phạm vi.\n            \n            \n              \n              \n              \n              \n            \n          \n        \n      \n    \n    \n      \n        \n        02 / Kinh nghiệm\n        Hành trình nghề nghiệp\n        \n          \n            \n            \n          \n          \n            09/2023 · Koei Tecmo VNTester\n            03/2024 · Sabo GameQA Leader\n            11/2025 · Sabo GamePC / Scrum Master\n            07/2026 · Kazuo GameScrum Master / PC\n          \n        \n        \n        \n          \n            07/2026 – 10/2026Kazuo Game\n            Scrum Master / Project Coordinator\n              Tian Long Mobile · Đội ngũ 15 thành viên (7 GD, 6 Dev, 2 QA)\n              Theo dõi tiến độ và tháo gỡ vướng mắc liên phòng ban.Triển khai báo cáo có AI hỗ trợ, kết hợp rà soát thủ công.Đồng hành chuyển từ build 3–4 ngày sang daily builds kèm kiểm thử hồi quy.\n            \n          \n          \n            11/2025 – 05/2026Sabo Game\n            Project Coordinator / Scrum Master\n              Jian Xia World · Jian Xia - GenZ · Horde Master\n              Điều phối Scrum; kết nối PO và Dev qua refinement, làm rõ User Stories và Acceptance Criteria.Tổng hợp dữ liệu bằng n8n/Lark Base phục vụ Sprint Retrospective.Áp dụng DoD, kiểm thử sớm; hỗ trợ xử lý vướng mắc tích hợp và coaching 1-1.\n            \n          \n          \n            03/2024 – 11/2025Sabo Game\n            QA Leader\n              Jian Xia Viet · Jian Xia G4\n              Xây dựng quy trình QA, đào tạo 2 thành viên mới.Chuẩn hóa kiểm thử hồi quy, phân tích nguyên nhân gốc và phối hợp xử lý lỗi với Dev.\n            \n          \n          \n            09/2023 – 12/2023Koei Tecmo Viet Nam\n            Tester\n              Rise of the Ronin · Fate/Samurai Remnant DLC\n              Thực thi kịch bản kiểm thử; phát hiện, tái hiện và ghi nhận lỗi trước phát hành.\n            \n          \n        \n      \n    \n    \n      \n        03 / Kỹ năng\n        Trọng tâm & góc nhìn bổ trợ\n        \n          \n            Scrum Master & Điều phối dự án\n            Trọng tâm nghề nghiệp là giữ nhịp giao hàng rõ ràng, thúc đẩy minh bạch và hỗ trợ đội ngũ liên phòng ban phối hợp trên Jira, Linear, Trello, Lark Base và n8n.\n            \n              Hỗ trợ điều phối Sprint Planning, Daily Scrum, Sprint Review và Sprint Retrospective; hỗ trợ làm rõ Product Backlog qua hoạt động refinement\n              Theo dõi phụ thuộc chéo, phát hiện sớm và hỗ trợ tháo gỡ vướng mắc kỹ thuật lẫn quy trình\n              Coaching 1-1 và hỗ trợ đội nhóm tự tổ chức, chủ động cam kết Sprint Goal\n              Kết nối giao tiếp minh bạch giữa Product Owner, Game Design, Development và QA\n              Thiết lập Definition of Done (DoD) và áp dụng tư duy kiểm thử sớm (Shift-Left) từ nền tảng QA\n              Cải tiến quy trình báo cáo tự động hóa (n8n, AI kết hợp rà soát thủ công) giúp giảm thao tác lặp\n            \n          \n          \n            PSPO II · Góc nhìn PO bổ trợ\n            Chứng chỉ Professional Scrum Product Owner II (Scrum.org · 11/2026) bổ trợ hiểu biết về Product Goal, giá trị sản phẩm, sắp xếp ưu tiên và quản trị Product Backlog. Góc nhìn này giúp đồng hành tốt hơn cùng PO khi làm rõ yêu cầu, trong khi trọng tâm chính vẫn là điều phối Scrum và hỗ trợ đội phát triển.\n          \n          \n            Học vấn & Nền tảng bổ trợ\n            Cử nhân Công nghệ Thông tin — RMIT University (2020–2023). Registered Scrum Basic (RSB · 12/2025) củng cố kiến thức Scrum cốt lõi. AWS Cloud Practitioner Essentials (11/2026) là khóa học nền tảng về dịch vụ cloud, mô hình trách nhiệm chia sẻ, bảo mật và chi phí cơ bản để trao đổi hiệu quả với đội kỹ thuật — không phải chứng chỉ AWS Certified.\n          \n        \n      \n    \n    \n      \n        \n          04 / Liên hệ\n          Cùng kết nối\n          Sẵn sàng trao đổi về cơ hội Scrum Master, Project Coordinator, cách tổ chức quy trình Scrum và các dự án đã thực hiện.\n        \n        \n          duongnguyendang.work@gmail.com\n          LinkedIn\n          GitHub\n        \n      \n    \n  \n  DƯƠNG NGUYỄN · SCRUM MASTER & PROJECT COORDINATOR · 2026",
+        "href": null
+      },
+      {
+        "text": "Đi đến nội dung",
+        "href": "#noi-dung"
+      },
+      {
+        "text": "Dương Nguyễn",
+        "href": "#dau-trang"
+      },
+      {
+        "text": "Dự án",
+        "href": "#du-an"
+      },
+      {
+        "text": "Kinh nghiệm",
+        "href": "#kinh-nghiem"
+      },
+      {
+        "text": "Kỹ năng",
+        "href": "#ky-nang"
+      }
+    ],
+    "consoleErrors": [
+      "error: Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failedRequests": [
+      "404 http://127.0.0.1:62498/favicon.ico"
+    ]
+  },
+  "tabletNormal": {
+    "state": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 8,
+      "activeTweens": 0,
+      "totalTimelineChildren": 1,
+      "cssAnimations": 0,
+      "docWidth": 768,
+      "viewportWidth": 768,
+      "docHeight": 5134,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 408,
+            "h": 656
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 235,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "orbitTransform": "matrix(1, 0, 0, 1, 0, 0)",
+        "outerDashOffset": 0,
+        "arcDashOffset": 0,
+        "axisDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "railAlign": {
+        "topDeltaPx": 0,
+        "bottomDeltaPx": 0
+      },
+      "invisibleSections": 0
+    },
+    "asideHidden": "none"
+  },
+  "mobileNormal": {
+    "state": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 6,
+      "activeTweens": 0,
+      "totalTimelineChildren": 1,
+      "cssAnimations": 0,
+      "docWidth": 375,
+      "viewportWidth": 375,
+      "docHeight": 7109,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 240,
+            "h": 304
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 246,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "orbitTransform": "matrix(1, 0, 0, 1, 0, 0)",
+        "outerDashOffset": 0,
+        "arcDashOffset": 0,
+        "axisDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "railAlign": {
+        "topDeltaPx": 0,
+        "bottomDeltaPx": 0
+      },
+      "invisibleSections": 0
+    },
+    "bridgeDisplay": "none",
+    "mobileClicks": [
+      {
+        "sel": ".brand",
+        "expected": "#dau-trang",
+        "actual": "#dau-trang"
+      },
+      {
+        "sel": "nav a[href=\"#du-an\"]",
+        "expected": "#du-an",
+        "actual": "#du-an"
+      },
+      {
+        "sel": "nav a[href=\"#kinh-nghiem\"]",
+        "expected": "#kinh-nghiem",
+        "actual": "#kinh-nghiem"
+      },
+      {
+        "sel": "nav a[href=\"#ky-nang\"]",
+        "expected": "#ky-nang",
+        "actual": "#ky-nang"
+      },
+      {
+        "sel": "nav a[href=\"#lien-he\"]",
+        "expected": "#lien-he",
+        "actual": "#lien-he"
+      },
+      {
+        "sel": ".hero-cta",
+        "expected": "#du-an",
+        "actual": "#du-an"
+      }
+    ],
+    "consoleErrors": []
+  },
+  "desktopReduced": {
+    "initial": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 0,
+      "activeTweens": 0,
+      "totalTimelineChildren": 1,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "docHeight": 4945,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 588,
+            "h": 668
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 360,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "orbitTransform": "none",
+        "outerDashOffset": 0,
+        "arcDashOffset": 0,
+        "axisDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "railAlign": {
+        "topDeltaPx": -1,
+        "bottomDeltaPx": 1
+      },
+      "invisibleSections": 0
+    },
+    "afterScroll": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 0,
+      "activeTweens": 0,
+      "totalTimelineChildren": 1,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "docHeight": 4945,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 588,
+            "h": 668
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 360,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "orbitTransform": "none",
+        "outerDashOffset": 0,
+        "arcDashOffset": 0,
+        "axisDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "railAlign": {
+        "topDeltaPx": -1,
+        "bottomDeltaPx": 1
+      },
+      "invisibleSections": 0
+    }
+  },
+  "mobileReduced": {
+    "initial": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 0,
+      "activeTweens": 0,
+      "totalTimelineChildren": 1,
+      "cssAnimations": 0,
+      "docWidth": 375,
+      "viewportWidth": 375,
+      "docHeight": 7109,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 240,
+            "h": 304
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 246,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "orbitTransform": "none",
+        "outerDashOffset": 0,
+        "arcDashOffset": 0,
+        "axisDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "railAlign": {
+        "topDeltaPx": -1,
+        "bottomDeltaPx": 1
+      },
+      "invisibleSections": 0
+    },
+    "afterScroll": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 0,
+      "activeTweens": 0,
+      "totalTimelineChildren": 1,
+      "cssAnimations": 0,
+      "docWidth": 375,
+      "viewportWidth": 375,
+      "docHeight": 7109,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 240,
+            "h": 304
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 246,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "orbitTransform": "none",
+        "outerDashOffset": 0,
+        "arcDashOffset": 0,
+        "axisDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "railAlign": {
+        "topDeltaPx": -1,
+        "bottomDeltaPx": 1
+      },
+      "invisibleSections": 0
+    }
+  },
+  "deepLink": {
+    "deepState": {
+      "gsapVersion": "3.12.5",
+      "scrollTriggers": 21,
+      "activeTweens": 0,
+      "totalTimelineChildren": 12,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "docHeight": 4945,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 588,
+            "h": 668
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 360,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "orbitTransform": "none",
+        "outerDashOffset": 0,
+        "arcDashOffset": 0,
+        "axisDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "railAlign": {
+        "topDeltaPx": 0,
+        "bottomDeltaPx": 0
+      },
+      "invisibleSections": 0
+    },
+    "expOpacity": "1"
+  },
+  "cdnFallback": {
+    "fallbackState": {
+      "gsapVersion": null,
+      "scrollTriggers": 0,
+      "activeTweens": 0,
+      "totalTimelineChildren": 0,
+      "cssAnimations": 0,
+      "docWidth": 1440,
+      "viewportWidth": 1440,
+      "docHeight": 4945,
+      "a11yDecorativeOk": true,
+      "decorativeSvgCount": 12,
+      "projectOverlapCount": 0,
+      "imgs": [
+        {
+          "src": "portrait-placeholder.png",
+          "complete": true,
+          "naturalWidth": 900,
+          "rect": {
+            "w": 588,
+            "h": 668
+          }
+        },
+        {
+          "src": "cosu-logo.svg",
+          "complete": true,
+          "naturalWidth": 300,
+          "rect": {
+            "w": 360,
+            "h": 120
+          }
+        },
+        {
+          "src": "skilltoband-logo.svg",
+          "complete": true,
+          "naturalWidth": 512,
+          "rect": {
+            "w": 120,
+            "h": 120
+          }
+        }
+      ],
+      "linkMetrics": [
+        {
+          "text": "Dương Nguyễn",
+          "href": "#dau-trang",
+          "height": 61
+        },
+        {
+          "text": "Dự án",
+          "href": "#du-an",
+          "height": 44
+        },
+        {
+          "text": "Kinh nghiệm",
+          "href": "#kinh-nghiem",
+          "height": 44
+        },
+        {
+          "text": "Kỹ năng",
+          "href": "#ky-nang",
+          "height": 44
+        },
+        {
+          "text": "Liên hệ",
+          "href": "#lien-he",
+          "height": 44
+        },
+        {
+          "text": "Khám phá dự án ↓",
+          "href": "#du-an",
+          "height": 46
+        },
+        {
+          "text": "duongnguyendang.work@gmail.com",
+          "href": "mailto:duongnguyendang.work@gmail.com",
+          "height": 44
+        },
+        {
+          "text": "LinkedIn",
+          "href": "https://www.linkedin.com/in/nguyen-dang-duong/",
+          "height": 44
+        },
+        {
+          "text": "GitHub",
+          "href": "https://github.com/duong141001",
+          "height": 44
+        }
+      ],
+      "heroMotion": {
+        "orbitOpacity": 1,
+        "orbitTransform": "none",
+        "outerDashOffset": 0,
+        "arcDashOffset": 0,
+        "axisDashOffset": 0
+      },
+      "projectTracesDashOffset": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "bridgeLinesDashOffset": [
+        0,
+        0
+      ],
+      "pathTraceDashOffset": 0,
+      "railAlign": {
+        "topDeltaPx": -1,
+        "bottomDeltaPx": 1
+      },
+      "invisibleSections": 0
+    },
+    "fallbackHash": "#du-an"
+  }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo A — Minimal / Linear</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg:#f7faff; --ink:#0e1e3a; --mut:#4a5b76; --line:#dbe6f7; --acc:#1d4ed8; --acc-soft:#dbeafe; --acc-deep:#1e3a8a; }
+  *{margin:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--ink);font-family:'Inter Tight',sans-serif;-webkit-font-smoothing:antialiased}
+  .mono{font-family:'JetBrains Mono',monospace}
+  header{position:sticky;top:0;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 40px;border-bottom:1px solid var(--line);background:rgba(250,250,250,.85);backdrop-filter:blur(8px)}
+  header nav{display:flex;gap:28px}
+  header a{color:var(--mut);text-decoration:none;font-size:14px}
+  header a:hover{color:var(--ink)}
+  .brand{font-weight:600;font-size:15px;letter-spacing:-.01em}
+  main{max-width:960px;margin:0 auto;padding:96px 40px 0}
+  .tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--acc-deep);border:1px solid var(--line);background:var(--acc-soft);border-radius:999px;padding:5px 12px}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--acc)}
+  h1{font-size:clamp(40px,5.4vw,64px);line-height:1.05;letter-spacing:-.035em;font-weight:600;margin:28px 0 0;max-width:14ch}
+  h1 em{font-style:normal;color:var(--acc)}
+  .sub{margin-top:22px;color:var(--mut);font-size:17px;line-height:1.6;max-width:52ch}
+  .cta{margin-top:36px;display:flex;gap:12px}
+  .btn{height:44px;padding:0 20px;border-radius:8px;font-size:14px;font-weight:500;display:inline-flex;align-items:center;cursor:pointer;transition:transform .12s}
+  .btn:active{transform:scale(.98)}
+  .btn-p{background:var(--ink);color:#fff;border:1px solid var(--ink)}
+  .btn-g{background:transparent;color:var(--ink);border:1px solid var(--line)}
+  .stats{margin:80px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+  .stat{padding:28px 24px 96px 0;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:0}
+  .stat b{font-size:30px;font-weight:600;letter-spacing:-.02em;display:block}
+  .stat span{font-size:12.5px;color:var(--mut);font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.08em}
+  section{border-top:1px solid var(--line);padding:72px 0}
+  h2{font-size:28px;letter-spacing:-.02em;font-weight:600}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:24px}
+  p{color:var(--mut);line-height:1.7;font-size:15px}
+  @media(max-width:768px){.stats{grid-template-columns:1fr 1fr}.cols{grid-template-columns:1fr}main{padding:64px 20px 0}header{padding:0 20px}}
+</style>
+</head>
+<body>
+<header>
+  <span class="brand">Dương Nguyễn</span>
+  <nav><a href="#">About</a><a href="#">Projects</a><a href="#">Playground</a></nav>
+  <a href="#" style="color:var(--ink);font-weight:500">Contact →</a>
+</header>
+<main>
+  <span class="tag"><span class="dot"></span>Open to work &amp; good problems</span>
+  <h1>Turning ideas into <em>shippable products.</em></h1>
+  <p class="sub">Product, Agile, AI Builder &amp; Project Coordinator. Founder initiative to take action, QA discipline to safeguard quality, and a collaborative Scrum/PO mindset eagar to coordinate, deliver, and continuously learn with engineering teams.</p>
+  <div class="cta"><button class="btn btn-p">Contact me</button><button class="btn btn-g">Explore projects</button></div>
+  <div class="stats">
+    <div class="stat"><b>8+</b><span>Projects built</span></div>
+    <div class="stat"><b>5y</b><span>In software dev</span></div>
+    <div class="stat"><b>1</b><span>Founder mindset</span></div>
+    <div class="stat"><b>∞</b><span>Continuous learning</span></div>
+  </div>
+  <section>
+    <h2>About me!</h2>
+    <div class="cols">
+      <p>I started in Game QA where I developed an obsessive eye for edge cases and release stability. Moving into Project Coordinator and Producer roles taught me how to unblock cross-functional teams and maintain delivery cadence. Today, I combine that execution discipline with a Founder mindset: proactively building AI-assisted products, defining clear PRDs, and bridging the gap between business vision and engineering reality.</p>
+      <p class="mono" style="font-size:13px">QA DISCIPLINE · SCRUM DELIVERY · FOUNDER INITIATIVE · COACHABILITY</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

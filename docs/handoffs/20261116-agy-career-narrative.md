@@ -1,0 +1,15 @@
+# Career narrative correction from interview
+
+Date: 2026-11-16. Continue current unaccepted portfolio revision. New interview handoff from peer: docs/handoffs/20261116-career-interview-content.md. Read it fully; it distinguishes first-party facts from suggested wording and unresolved metrics.
+
+## Ownership and constraints
+Workspace D:/duong-portfolio-responsive/duong-portfolio. Exclusive HTML ownership remains AGY. Read README.md, .claude/features/portfolio-home.md, current HTML/status and interview handoff. Work directly; no subagents, no model/provider/config changes, no clear of active unaccepted revision. No production edits, commit/push/deploy. Preserve portrait, full-role Cosu/SkillToBand clarification, layout, icons, timeline order, motion and unrelated copy. Do not introduce Founder/PM employment title. Existing global positioning Scrum Master / Project Coordinator stays.
+
+## Targeted implementation
+Correct career narrative using sourced interview rather than earlier implied accidental career pivot. Add a concise narrative paragraph within career-summary before the milestone path using the handoff's proposed narrative as source, trimming only for readability. It must explicitly state PM intent existed from the beginning and QA was chosen intentionally for direct product testing and User Feedback. Leadership recognition/promotion happened later, not the origin of PM intent.
+
+In Sabo experience, replace generic bullets as needed to describe substantiated actions: Task Log/Blocked Time/In-progress Time/Project Timeline used to identify Bottleneck/high WIP; QA prompting Dev to share missing requirement questions; Requirement Review involving Dev and QA before implementation; Bug Workflow with QA assigning Severity and fixes following Priority. Keep concise enough for portfolio, avoid massive interview dump. Do not assert who assigned Priority. Separate confirmed Sabo actions from Kazuo build practice. Preserve existing valid n8n/Lark Base/coaching facts where applicable without falsely explaining the unconfirmed emotional incident. Do not add the personal emotional lesson as public copy in this narrow change.
+
+Professional terminology in English, surrounding explanation in natural Vietnamese. No unverified code/architecture Technical Debt claim; use Requirement Gaps / Unclear Requirements. Do not add 40%/35% figures in this revision: baseline/time window/calculation unresolved. Do not infer incremental Sabo handoff or invent personal-project interview facts. Existing roles/date ranges preserved.
+
+Update feature/status docs with corrected career intent and evidence boundaries. Result docs/handoffs/20261116-agy-career-narrative-result.md includes exact edited copy, paths/hash and checks. Verify no accidental QA-then-discovered-PM narrative; 4 newest-first path entries and role positioning preserved; desktop/mobile readability/no overflow with longer career narrative. Live DevTools if available, actual blocker otherwise; do not restart browser. Persistent evidence docs/qa/20261116-portfolio-career-narrative/. Keep implementation complete vs independent/visual acceptance distinct.

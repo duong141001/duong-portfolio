@@ -1,0 +1,140 @@
+{
+  "desktop": {
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "sectionOrder": [
+      "dau-trang",
+      "ky-nang",
+      "du-an",
+      "kinh-nghiem",
+      "lien-he"
+    ],
+    "h2Texts": [
+      "Dự Án Cá Nhân"
+    ],
+    "introText": "Hai dự án cá nhân ứng dụng kiến thức sản phẩm, điều phối phát triển và kiểm thử: Cosu dành cho cộng đồng cosplay, SkillToBand phục vụ việc học tiếng Anh.",
+    "credentialPreserved": "Học vấn & nền tảng chuyên môn",
+    "projects": [
+      {
+        "title": "Cosu",
+        "paragraphs": [
+          "Nền tảng kết nối người chơi cosplay với cửa hàng và người bán để thuê, mua bán hoặc trao đổi trang phục. Dự án tập trung làm rõ quy trình giao dịch từ đặt lịch, đặt cọc đến bàn giao và hoàn trả.",
+          "Shop OS hỗ trợ phía cửa hàng quản lý tồn kho trang phục và lịch cho thuê, kết nối hoạt động vận hành với nhu cầu giao dịch trên marketplace."
+        ],
+        "contribution": "Phần phụ trách: phân rã yêu cầu thành User Stories và tiêu chí nghiệm thu; điều phối sprint 2 tuần trên Linear; kết nối bàn giao từ Figma đến Next.js/PostgreSQL và kiểm thử theo Definition of Done.",
+        "tags": [
+          "Marketplace",
+          "Shop OS",
+          "Linear"
+        ],
+        "logoNaturalW": 300,
+        "logoComplete": true,
+        "logoFit": "contain",
+        "artX": 120,
+        "bodyX": 744,
+        "artW": 576,
+        "bodyW": 576,
+        "bridgePointerEvents": "none",
+        "bridgeDisplay": "block",
+        "bodyOpacity": "1"
+      },
+      {
+        "title": "SkillToBand",
+        "paragraphs": [
+          "Ứng dụng học tiếng Anh chuyên ngành và luyện 4 kỹ năng IELTS/TOEIC. Người học có thể sử dụng video YouTube, tài liệu PDF hoặc chủ đề chuyên môn làm nguồn cho bài học.",
+          "Nội dung được tổ chức thành bài học song ngữ, từ vựng kèm phiên âm IPA và bài Listening theo mốc âm thanh; AI hỗ trợ luyện nói và viết. Dự án hướng tới kết nối học liệu với hoạt động luyện tập trong cùng một luồng học."
+        ],
+        "contribution": "Phần phụ trách: xây dựng PRD và đặc tả luồng dữ liệu; phân rã phạm vi thành các sprint trên Linear; thiết lập kiểm thử tự động và kiểm tra trình duyệt để rà soát chất lượng trước bàn giao.",
+        "tags": [
+          "EdTech",
+          "AI Pipeline",
+          "IELTS / TOEIC"
+        ],
+        "logoNaturalW": 512,
+        "logoComplete": true,
+        "logoFit": "contain",
+        "artX": 744,
+        "bodyX": 120,
+        "artW": 576,
+        "bodyW": 576,
+        "bridgePointerEvents": "none",
+        "bridgeDisplay": "block",
+        "bodyOpacity": "1"
+      }
+    ],
+    "overlapCheck": {
+      "bridgeOverlapsBody": 0,
+      "bridgeOverlapsArt": 0,
+      "flowOverlapsContent": 0
+    }
+  },
+  "mobile": {
+    "docWidth": 375,
+    "viewportWidth": 375,
+    "sectionOrder": [
+      "dau-trang",
+      "ky-nang",
+      "du-an",
+      "kinh-nghiem",
+      "lien-he"
+    ],
+    "h2Texts": [
+      "Dự Án Cá Nhân"
+    ],
+    "introText": "Hai dự án cá nhân ứng dụng kiến thức sản phẩm, điều phối phát triển và kiểm thử: Cosu dành cho cộng đồng cosplay, SkillToBand phục vụ việc học tiếng Anh.",
+    "credentialPreserved": "Học vấn & nền tảng chuyên môn",
+    "projects": [
+      {
+        "title": "Cosu",
+        "paragraphs": [
+          "Nền tảng kết nối người chơi cosplay với cửa hàng và người bán để thuê, mua bán hoặc trao đổi trang phục. Dự án tập trung làm rõ quy trình giao dịch từ đặt lịch, đặt cọc đến bàn giao và hoàn trả.",
+          "Shop OS hỗ trợ phía cửa hàng quản lý tồn kho trang phục và lịch cho thuê, kết nối hoạt động vận hành với nhu cầu giao dịch trên marketplace."
+        ],
+        "contribution": "Phần phụ trách: phân rã yêu cầu thành User Stories và tiêu chí nghiệm thu; điều phối sprint 2 tuần trên Linear; kết nối bàn giao từ Figma đến Next.js/PostgreSQL và kiểm thử theo Definition of Done.",
+        "tags": [
+          "Marketplace",
+          "Shop OS",
+          "Linear"
+        ],
+        "logoNaturalW": 300,
+        "logoComplete": true,
+        "logoFit": "contain",
+        "artX": 16,
+        "bodyX": 16,
+        "artW": 343,
+        "bodyW": 343,
+        "bridgePointerEvents": "none",
+        "bridgeDisplay": "none",
+        "bodyOpacity": "1"
+      },
+      {
+        "title": "SkillToBand",
+        "paragraphs": [
+          "Ứng dụng học tiếng Anh chuyên ngành và luyện 4 kỹ năng IELTS/TOEIC. Người học có thể sử dụng video YouTube, tài liệu PDF hoặc chủ đề chuyên môn làm nguồn cho bài học.",
+          "Nội dung được tổ chức thành bài học song ngữ, từ vựng kèm phiên âm IPA và bài Listening theo mốc âm thanh; AI hỗ trợ luyện nói và viết. Dự án hướng tới kết nối học liệu với hoạt động luyện tập trong cùng một luồng học."
+        ],
+        "contribution": "Phần phụ trách: xây dựng PRD và đặc tả luồng dữ liệu; phân rã phạm vi thành các sprint trên Linear; thiết lập kiểm thử tự động và kiểm tra trình duyệt để rà soát chất lượng trước bàn giao.",
+        "tags": [
+          "EdTech",
+          "AI Pipeline",
+          "IELTS / TOEIC"
+        ],
+        "logoNaturalW": 512,
+        "logoComplete": true,
+        "logoFit": "contain",
+        "artX": 16,
+        "bodyX": 16,
+        "artW": 343,
+        "bodyW": 343,
+        "bridgePointerEvents": "none",
+        "bridgeDisplay": "none",
+        "bodyOpacity": "1"
+      }
+    ],
+    "overlapCheck": {
+      "bridgeOverlapsBody": 0,
+      "bridgeOverlapsArt": 0,
+      "flowOverlapsContent": 0
+    }
+  }
+}

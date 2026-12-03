@@ -1,0 +1,257 @@
+{
+  "desktop": {
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "src": "portrait-owner-monochrome.png",
+    "alt": "Chân dung đơn sắc của Dương Nguyễn",
+    "attrW": "1086",
+    "attrH": "1448",
+    "complete": true,
+    "naturalW": 1086,
+    "naturalH": 1448,
+    "personZ": "1",
+    "displayZ": "0",
+    "contentZ": "2",
+    "noticeText": "BẢN THIẾT KẾ",
+    "hasPortraitNote": false,
+    "placeholderHits": false,
+    "rects": {
+      "display": {
+        "x": 120,
+        "y": 137,
+        "r": 1320,
+        "b": 457,
+        "w": 1200,
+        "h": 320
+      },
+      "person": {
+        "x": 480,
+        "y": 197,
+        "r": 1068,
+        "b": 865,
+        "w": 588,
+        "h": 668
+      },
+      "content": {
+        "x": 120,
+        "y": 117,
+        "r": 492,
+        "b": 865,
+        "w": 372,
+        "h": 748
+      },
+      "aside": {
+        "x": 1116,
+        "y": 485,
+        "r": 1320,
+        "b": 731,
+        "w": 204,
+        "h": 246
+      }
+    },
+    "errors": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "tablet": {
+    "docWidth": 768,
+    "viewportWidth": 768,
+    "src": "portrait-owner-monochrome.png",
+    "alt": "Chân dung đơn sắc của Dương Nguyễn",
+    "attrW": "1086",
+    "attrH": "1448",
+    "complete": true,
+    "naturalW": 1086,
+    "naturalH": 1448,
+    "personZ": "1",
+    "displayZ": "0",
+    "contentZ": "2",
+    "noticeText": "BẢN THIẾT KẾ",
+    "hasPortraitNote": false,
+    "placeholderHits": false,
+    "rects": {
+      "display": {
+        "x": 32,
+        "y": 137,
+        "r": 736,
+        "b": 457,
+        "w": 704,
+        "h": 320
+      },
+      "person": {
+        "x": 278,
+        "y": 197,
+        "r": 687,
+        "b": 853,
+        "w": 408,
+        "h": 656
+      },
+      "content": {
+        "x": 32,
+        "y": 117,
+        "r": 292,
+        "b": 853,
+        "w": 260,
+        "h": 736
+      },
+      "aside": null
+    },
+    "errors": []
+  },
+  "mobile": {
+    "docWidth": 375,
+    "viewportWidth": 375,
+    "src": "portrait-owner-monochrome.png",
+    "alt": "Chân dung đơn sắc của Dương Nguyễn",
+    "attrW": "1086",
+    "attrH": "1448",
+    "complete": true,
+    "naturalW": 1086,
+    "naturalH": 1448,
+    "personZ": "1",
+    "displayZ": "0",
+    "contentZ": "2",
+    "noticeText": "BẢN THIẾT KẾ",
+    "hasPortraitNote": false,
+    "placeholderHits": false,
+    "rects": {
+      "display": {
+        "x": 16,
+        "y": 181,
+        "r": 359,
+        "b": 321,
+        "w": 343,
+        "h": 140
+      },
+      "person": {
+        "x": 67,
+        "y": 213,
+        "r": 308,
+        "b": 517,
+        "w": 240,
+        "h": 304
+      },
+      "content": {
+        "x": 16,
+        "y": 501,
+        "r": 359,
+        "b": 867,
+        "w": 343,
+        "h": 366
+      },
+      "aside": {
+        "x": 16,
+        "y": 867,
+        "r": 359,
+        "b": 1001,
+        "w": 343,
+        "h": 134
+      }
+    },
+    "errors": []
+  },
+  "desktopReduced": {
+    "docWidth": 1440,
+    "viewportWidth": 1440,
+    "src": "portrait-owner-monochrome.png",
+    "alt": "Chân dung đơn sắc của Dương Nguyễn",
+    "attrW": "1086",
+    "attrH": "1448",
+    "complete": true,
+    "naturalW": 1086,
+    "naturalH": 1448,
+    "personZ": "1",
+    "displayZ": "0",
+    "contentZ": "2",
+    "noticeText": "BẢN THIẾT KẾ",
+    "hasPortraitNote": false,
+    "placeholderHits": false,
+    "rects": {
+      "display": {
+        "x": 120,
+        "y": 137,
+        "r": 1320,
+        "b": 457,
+        "w": 1200,
+        "h": 320
+      },
+      "person": {
+        "x": 480,
+        "y": 197,
+        "r": 1068,
+        "b": 865,
+        "w": 588,
+        "h": 668
+      },
+      "content": {
+        "x": 120,
+        "y": 117,
+        "r": 492,
+        "b": 865,
+        "w": 372,
+        "h": 748
+      },
+      "aside": {
+        "x": 1116,
+        "y": 485,
+        "r": 1320,
+        "b": 731,
+        "w": 204,
+        "h": 246
+      }
+    },
+    "triggers": 0
+  },
+  "mobileReduced": {
+    "docWidth": 375,
+    "viewportWidth": 375,
+    "src": "portrait-owner-monochrome.png",
+    "alt": "Chân dung đơn sắc của Dương Nguyễn",
+    "attrW": "1086",
+    "attrH": "1448",
+    "complete": true,
+    "naturalW": 1086,
+    "naturalH": 1448,
+    "personZ": "1",
+    "displayZ": "0",
+    "contentZ": "2",
+    "noticeText": "BẢN THIẾT KẾ",
+    "hasPortraitNote": false,
+    "placeholderHits": false,
+    "rects": {
+      "display": {
+        "x": 16,
+        "y": 181,
+        "r": 359,
+        "b": 321,
+        "w": 343,
+        "h": 140
+      },
+      "person": {
+        "x": 67,
+        "y": 213,
+        "r": 308,
+        "b": 517,
+        "w": 240,
+        "h": 304
+      },
+      "content": {
+        "x": 16,
+        "y": 501,
+        "r": 359,
+        "b": 867,
+        "w": 343,
+        "h": 366
+      },
+      "aside": {
+        "x": 16,
+        "y": 867,
+        "r": 359,
+        "b": 1001,
+        "w": 343,
+        "h": 134
+      }
+    },
+    "triggers": 0
+  }
+}

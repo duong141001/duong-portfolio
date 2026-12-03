@@ -1,0 +1,15 @@
+# Owner portrait replacement — active preview revision
+
+Date: 2026-11-16. User explicitly supplies their portrait and asks to use it in monochrome for the portfolio. Continue same unaccepted preview revision; retain context, no clear. Work directly, no subagents/model/provider changes. Workspace D:/duong-portfolio-responsive/duong-portfolio.
+
+## Read and exclusive scope
+Read README.md, .claude/features/portfolio-home.md, current docs/wireframes/portfolio-home.html, portrait-source.md and relevant status docs. AGY owns HTML and resulting portrait assets; controller will not edit concurrently. No production index/other pages/commit/push/deploy. No remote API, no AI generation, no global configuration edits.
+
+## Source and implementation
+Owner supplied file: C:/Users/kudos/AppData/Local/Temp/orca-paste-1794830606680-801c793d-b817-4841-98b9-15f56ab35d1e.png
+Controller checked with Pillow: 1086x1448 RGBA, alpha extrema0..255 (genuine transparent background). Persist this supplied source into docs/wireframes/portrait-owner-source.png so it survives temp cleanup. Create docs/wireframes/portrait-owner-monochrome.png locally using Pillow ImageOps.grayscale RGB then convert RGBA and reattach original alpha unchanged. Do NOT flatten onto black/white, modify facial features or generate another image. Preserve source unchanged. Use python -I for processing external image; available system Python has Pillow. Check destination existence before writing, do not overwrite unknown files.
+Replace hero img source with monochrome asset, intrinsic dimensions1086x1448, truthful concise alt for Duong Nguyen owner portrait. Preserve person-over-PORTFOLIO layering, existing CSS grayscale/mask and motion. If aspect ratio requires slight sizing/position adjustment to avoid face/text overlap at desktop/mobile, scope narrowly and verify. Remove visible temporary-photo disclaimer only because this new owner-supplied asset replaces placeholder; preserve unrelated preview disclaimers. Keep old placeholder file (no deletion needed) but update portrait-source.md to record active owner-supplied provenance and local monochrome processing; distinguish old retired placeholder rights from current asset, do not claim broader licensing verification.
+Update .claude/features/portfolio-home.md, docs/PORTFOLIO_STATUS.md and docs/handoffs/20261116-agy-owner-portrait-result.md. Preserve all accepted copy/icons/project logos and timeline order.
+
+## Verification
+Validate generated image dimensions, RGB equal on all pixels, alpha matches source byte-for-byte, transparency retained. Verify hero image loaded at desktop1440/mobile375; face/hair visible, person stays above PORTFOLIO, no horizontal overflow, no old placeholder note, no unwanted opaque rectangle. Screenshots under docs/qa/20261116-portfolio-owner-portrait/, open and inspect. Use live DevTools if possible; if profile blocked report explicitly and supplemental headless honestly. No browser restart/config changes. Record HTML/asset hash, unchanged motion JS/index hashes, actual tests and gaps. No complete-production-ready claim. Reply Vietnamese Sếp/Em.
