@@ -104,7 +104,6 @@ section:not(.hero) .eyebrow { color: var(--accent); }
 .project-heading h3 { font-size: 1.75rem; margin-bottom: 8px; }
 .project-heading p { margin-bottom: 0; color: var(--muted); }
 .project-evidence { align-self: start; background: #eeeeee; border: 1px solid var(--line); }
-#tu-menh .project-evidence img { height: auto; }
 .logo-surface { min-height: 180px; display: flex; align-items: center; justify-content: center; padding: 28px; }
 .logo-surface.cosu { background: #333333; }
 .logo-surface img { width: min(100%, 340px); height: 100px; object-fit: contain; }
