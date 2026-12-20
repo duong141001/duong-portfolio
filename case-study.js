@@ -265,6 +265,42 @@
         learningCopy: '<p>Khả năng quan sát "hệ thống đang làm gì và tại sao" quan trọng không kém gì độ thông minh của mô hình nền tảng.</p>'
       }
     },
+    'tu-menh': {
+      en: {
+        title: 'Tứ Mệnh',
+        kicker: 'Vietnamese-language web app',
+        status: 'Launching soon',
+        facts: ['Role', 'Product Owner and coordinator', 'Started', '11 December 2026', 'Implementation', 'Code written by agents', 'Status'],
+        summary: 'Tứ Mệnh brings together Tử Vi, Bát tự, numerology, Western astrology, Tarot and the I Ching. Code calculates the charts. AI only writes the interpretation from those facts, and the server checks it before showing it.',
+        tags: ['Vietnamese calendar', 'Chart calculations', 'PWA'],
+        problemTitle: 'Design for the run-up to Tết',
+        problemCopy: '<p>In Vietnam, interest in yearly readings and compatibility rises before Tết. The yearly outlook was designed for that season. The research also pointed to a gap: Vietnamese sites often explain each system separately using stock descriptions.</p>',
+        approachTitle: 'Lead with the charts, not the AI',
+        approachCopy: '<p>Brand testing revealed mistrust of AI-led astrology, so Tứ Mệnh dropped AI from the brand, buttons and package names. The consent prompt and privacy policy disclose the third-party model, and names are not sent to the provider.</p><p>Basic charts are free. Detailed readings and yearly outlooks use one-time purchases rather than a subscription.</p>',
+        systemTitle: 'Separate calculation from interpretation',
+        systemCopy: '<p>TypeScript calculates the charts using Vietnam’s historical time zones and lunar calendar. Tử Vi builds on the MIT-licensed ziwei-doushu engine. The server checks the model’s wording against the calculated facts, retries once, and returns the reading credit if the retry fails.</p><p>The product documents sources and licenses and presents readings for reference and entertainment, not as scientifically validated predictions.</p>',
+        diagram: ['Birth details', 'Chart calculation', 'AI-written reading', 'Server check'],
+        learningTitle: 'Product ownership and delivery',
+        learningCopy: '<p>I led research, made product and pricing decisions, approved designs, and reviewed and merged changes. Agents wrote the code; each feature had a spec, branch, pull request, tests and browser evidence.</p><p>From 11 to 17 December 2026: 422 commits, 91 merged pull requests and 88 local end-to-end tests. Every pull request ran type checks and chart regression tests.</p>'
+      },
+      vi: {
+        title: 'Tứ Mệnh',
+        kicker: 'Web app tiếng Việt',
+        status: 'Sắp ra mắt',
+        facts: ['Vai trò', 'Product Owner kiêm điều phối', 'Bắt đầu', '11/12/2026', 'Triển khai', 'Code do các agent viết', 'Trạng thái'],
+        summary: 'Tứ Mệnh kết hợp Tử Vi, Bát tự, Thần Số Học, Hoàng đạo, Tarot và Kinh Dịch. Lá số được tính bằng code; AI chỉ viết lời luận giải từ dữ kiện đã tính và máy chủ kiểm tra trước khi hiển thị.',
+        tags: ['Âm lịch Việt Nam', 'Tính lá số', 'PWA'],
+        problemTitle: 'Thiết kế cho mùa trước Tết',
+        problemCopy: '<p>Nhu cầu xem vận năm và hợp tuổi ở Việt Nam tăng trước Tết. Trang Vận năm được thiết kế cho giai đoạn này. Nghiên cứu cũng cho thấy nhiều trang tiếng Việt dùng văn mẫu để luận từng hệ riêng lẻ.</p>',
+        approachTitle: 'Đặt lá số lên trước AI',
+        approachCopy: '<p>Thử nghiệm tên thương hiệu cho thấy người dùng không tin “AI xem tử vi”, nên Tứ Mệnh bỏ chữ AI khỏi tên, nút và tên gói. Việc dùng mô hình bên thứ ba được công bố trong hộp xin đồng ý và chính sách bảo mật; họ tên không được gửi cho nhà cung cấp.</p><p>Lá số cơ bản miễn phí. Luận giải chi tiết và Vận năm được mở khóa bằng thanh toán một lần, không thuê bao.</p>',
+        systemTitle: 'Tách phép tính khỏi lời luận',
+        systemCopy: '<p>TypeScript tính lá số theo múi giờ lịch sử và âm lịch Việt Nam. Phần Tử Vi dựa trên bộ tính ziwei-doushu có giấy phép MIT. Máy chủ đối chiếu lời luận với dữ kiện, thử viết lại một lần và hoàn lượt nếu bản viết lại vẫn không đạt.</p><p>Sản phẩm công bố nguồn, giấy phép và nêu rõ luận giải chỉ để tham khảo, giải trí, không phải dự đoán đã được khoa học kiểm chứng.</p>',
+        diagram: ['Dữ kiện sinh', 'Tính lá số', 'AI viết lời luận', 'Máy chủ kiểm tra'],
+        learningTitle: 'Vai trò và cách triển khai',
+        learningCopy: '<p>Tôi phụ trách nghiên cứu, quyết định sản phẩm và giá, duyệt thiết kế, review và merge. Code do các agent viết; mỗi tính năng có đặc tả, nhánh, pull request, bài kiểm thử và ảnh kiểm tra trên trình duyệt.</p><p>Từ 11 đến 17/12/2026: 422 commit, 91 pull request đã merge và 88 ca kiểm thử đầu cuối chạy trên máy. Mọi pull request đều chạy kiểm tra kiểu dữ liệu và kiểm thử hồi quy lá số.</p>'
+      }
+    },
     affiliate: {
       chapter: '08',
       level: 'LVL 03 · PIPELINE',
@@ -308,9 +344,16 @@
   const params = new URLSearchParams(window.location.search);
   const caseId = params.get('id') || 'adhd';
   const currentCase = cases[caseId] || cases.adhd;
+  const isTuMenh = caseId === 'tu-menh';
+  const requestedLang = params.get('lang');
+  if (isTuMenh) document.body.dataset.case = caseId;
 
   // Language management
   let currentLang = window.getLanguage ? window.getLanguage() : (localStorage.getItem('portfolio_lang') || localStorage.getItem('site_lang') || 'en');
+  if (isTuMenh && (requestedLang === 'vi' || requestedLang === 'en')) {
+    currentLang = requestedLang;
+    window.setLanguage?.(currentLang, true);
+  }
 
   function renderCase(lang) {
     currentLang = lang;
@@ -321,6 +364,7 @@
     // Update Language Switcher Buttons
     document.querySelectorAll('.lang-btn').forEach(btn => {
       const active = btn.getAttribute('data-lang') === lang;
+      if (isTuMenh) btn.setAttribute('aria-pressed', String(active));
       btn.classList.toggle('active', active);
       if (active) {
         btn.classList.add('bg-[var(--ca-yellow)]');
@@ -342,10 +386,18 @@
     const hudLevel = document.getElementById('hudLevel');
     const hudProgress = document.getElementById('hudProgress');
 
-    if (hudChapter) hudChapter.textContent = `// CHAPTER ${currentCase.chapter} // 08`;
+    if (hudChapter) hudChapter.textContent = isTuMenh ? (lang === 'vi' ? 'Hồ sơ dự án' : 'Case study') : `// CHAPTER ${currentCase.chapter} // 08`;
     if (hudTitle) hudTitle.textContent = `MISSION: ${data.title.toUpperCase()}`;
-    if (hudLevel) hudLevel.textContent = `LEVEL: ${currentCase.level}`;
-    if (hudProgress) hudProgress.textContent = `PROGRESS: ${currentCase.progress}`;
+    if (hudLevel) hudLevel.textContent = isTuMenh ? data.status : `LEVEL: ${currentCase.level}`;
+    if (hudProgress) hudProgress.textContent = isTuMenh ? '' : `PROGRESS: ${currentCase.progress}`;
+    if (isTuMenh) {
+      const facts = [...data.facts, data.status];
+      document.querySelectorAll('#case-facts p').forEach((element, index) => {
+        element.textContent = facts[index];
+      });
+      document.getElementById('cover-status').textContent = data.status;
+      document.getElementById('chapter-navigation').hidden = true;
+    }
 
     // Hero Section
     const caseKicker = document.getElementById('case-kicker');
@@ -452,6 +504,15 @@
       if (labelLearning) labelLearning.textContent = 'BUILD LOG & OUTCOME';
       if (chapterNavKicker) chapterNavKicker.textContent = '// MISSION COMPLETE / NEXT STAGE';
       if (chapterNavTitle) chapterNavTitle.textContent = 'Continue To Next Chapter';
+    }
+
+    if (isTuMenh) {
+      navBackLink.href = `${lang === 'vi' ? 'index.html' : 'en.html'}#tu-menh`;
+      navBackLink.textContent = lang === 'vi' ? '← Dự án' : '← Projects';
+      if (params.get('lang') !== lang) {
+        params.set('lang', lang);
+        history.replaceState(null, '', `?${params}${location.hash}`);
+      }
     }
 
     // Previous & Next Chapter Buttons

@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" href="data:,">
   <title>Case Study | Duong Nguyen</title>
   <meta name="description" content="In-depth product and engineering case study by Duong Nguyen.">
 
@@ -13,6 +14,11 @@
   <link rel="preload" href="fonts/handjet.woff2" as="font" type="font/woff2" crossorigin>
 
   <link rel="stylesheet" href="styles.css">
+  <style>
+    @media (max-width: 1023px) {
+      body[data-case="tu-menh"] header nav { display: none; }
+    }
+  </style>
 </head>
 <body class="t-creative-artsy t-authkit bg-[var(--ca-surface)] text-[var(--ca-ink)] antialiased selection:bg-[var(--ca-yellow)] selection:text-[var(--ca-ink)]">
 
@@ -127,7 +133,7 @@
       </div>
 
       <!-- Facts Grid: 4 Stamp Cards with Washi Tape -->
-      <div class="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
+      <div id="case-facts" class="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
         <!-- Role -->
         <div class="ca-pop relative -rotate-1" data-delay="0.05">
           <span aria-hidden="true" class="ca-tape-strip absolute -left-3 -top-2 z-10 h-5 w-14 -rotate-[36deg] bg-white/70 shadow-[0_1px_3px_rgba(17,18,18,0.15)]"></span>
@@ -173,7 +179,7 @@
         <div class="border-3 border-white bg-white p-6 shadow-md rounded sm:p-10">
           <div class="flex items-center justify-between border-b border-[var(--ca-tick)]/40 pb-3">
             <span id="coverKicker" class="ca-mono text-xs font-bold uppercase tracking-wider text-[var(--ca-gray)]">// SYSTEM FLOW DIAGRAM</span>
-            <span class="ca-mono text-[10px] font-bold text-[var(--ca-green)] uppercase">PRODUCTION VALIDATED</span>
+            <span id="cover-status" class="ca-mono text-[10px] font-bold text-[var(--ca-green)] uppercase">PRODUCTION VALIDATED</span>
           </div>
 
           <!-- Flow Diagram Items rendered dynamically by case-study.js -->
@@ -223,7 +229,7 @@
       </div>
 
       <!-- Next / Prev Chapter Navigation Footer -->
-      <div class="mt-20 border-t-2 border-[var(--ca-ink)]/20 pt-8">
+      <div id="chapter-navigation" class="mt-20 border-t-2 border-[var(--ca-ink)]/20 pt-8">
         <div class="flex flex-col items-center justify-between gap-6 sm:flex-row">
           <a id="prevChapterBtn" href="#" class="ca-mono group flex items-center gap-3 rounded-lg border-2 border-[var(--ca-ink)] bg-white px-5 py-3 text-sm font-bold uppercase tracking-wider text-[var(--ca-ink)] shadow-[2.5px_2.5px_0_var(--ca-ink)] transition-transform hover:-translate-y-0.5">
             <span>←</span>
