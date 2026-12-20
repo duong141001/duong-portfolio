@@ -28,7 +28,7 @@
     link.addEventListener('click', closeMobileNav);
   });
   document.addEventListener('click', (e) => {
-    if (mobileMenu && mobileToggle && !mobileMenu.classList.contains('hidden') && !mobileMenu.contains(e.target) && !mobileToggle.contains(e.target)) {
+    if (!mobileMenu?.classList.contains('hidden') && !mobileMenu.contains(e.target) && e.target !== mobileToggle && !mobileToggle.contains(e.target)) {
       closeMobileNav();
     }
   });

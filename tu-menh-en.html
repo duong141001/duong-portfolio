@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Tứ Mệnh is a Vietnamese-language web app that brings together Tử Vi, Bát tự, numerology, Western astrology, Tarot and the I Ching. Code calculates the charts. AI explains the calculated facts, and the app checks the interpretation before showing it.">
+  <title>Tứ Mệnh — Dương Nguyễn</title>
+  <link rel="alternate" hreflang="vi" href="tu-menh.html">
+  <link rel="alternate" hreflang="en" href="tu-menh-en.html">
+  <script defer src="assets/portfolio-b/portfolio-motion-b.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/portfolio-b/portfolio-b.css">
+  <link rel="stylesheet" href="assets/portfolio-b/tu-menh.css">
+</head>
+<body class="case-page">
+  <a class="skip-link" href="#noi-dung">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="en.html">Dương Nguyễn</a>
+      <div class="lang-switch" role="group" aria-label="Choose language">
+        <a href="tu-menh.html" hreflang="vi" lang="vi" aria-label="VI, Tiếng Việt — Design B">VI</a>
+        <a href="tu-menh-en.html" hreflang="en" lang="en" aria-current="page" aria-label="EN, English — Design B">EN</a>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="en.html#ky-nang">Skills</a><a href="en.html#du-an">Projects</a><a href="en.html#kinh-nghiem">Experience</a><a href="#lien-he">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="noi-dung">
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="wrap case-hero-grid">
+        <div>
+          <p class="eyebrow">Launching soon</p>
+          <h1 id="case-title">Tứ Mệnh</h1>
+          <p class="lead">Tứ Mệnh is a Vietnamese-language web app that brings together Tử Vi, Bát tự, numerology, Western astrology, Tarot and the I Ching. Code calculates the charts. AI explains the calculated facts, and the app checks the interpretation before showing it.</p>
+          <div class="actions"><a class="button" href="en.html#du-an">← Back to projects</a></div>
+        </div>
+        <figure class="project-evidence">
+          <img src="assets/portfolio-b/tu-menh-sample.png" width="1120" height="758" alt="Part of a sample Tử Vi chart and its quick analysis">
+          <figcaption>QA screenshot using a fictional person’s chart.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section>
+      <div class="wrap case-copy">
+        <p class="eyebrow">01 / Tứ Mệnh</p>
+        <h2>Role and delivery</h2>
+        <p>As Product Owner and coordinator, I led research, made product and pricing decisions, approved designs, and reviewed and merged changes. Agents wrote the code. Each feature had its own spec, branch, pull request and tests, plus browser screenshots at 390 and 1440 px in light and dark modes.</p>
+        <p class="eyebrow">As of 17 December 2026</p>
+        <dl class="case-metrics"><div><dt>commits</dt><dd>422</dd></div><div><dt>merged pull requests</dt><dd>91</dd></div><div><dt>local end-to-end tests</dt><dd>88</dd></div></dl>
+        <p>The project started on 11 December 2026. Every pull request ran type checks and chart calculation regression tests.</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap case-copy">
+        <p class="eyebrow">02 / Tứ Mệnh</p>
+        <h2>Market research</h2>
+        <p>Interest in yearly readings and compatibility rises before Tết. Tứ Mệnh prioritised the yearly outlook for the period from mid-December through January, ahead of Tết on 6 February 2027.</p>
+        <p>In reviewing Vietnamese Tử Vi and Tarot sites, I found that many used stock descriptions and treated each system separately. Brand testing also revealed mistrust of AI-led astrology. I removed AI from the name, buttons and package names while keeping third-party model disclosure in the consent prompt and privacy policy.</p>
+        <p>Reaching customers was the main risk. The launch plan focuses on short-form content posted under the brand’s own name on TikTok and Threads.</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap case-copy">
+        <p class="eyebrow">03 / Tứ Mệnh</p>
+        <h2>Technical investigation</h2>
+        <p>Tử Vi builds on the open-source ziwei-doushu engine and keeps its connection to the original project for calculation fixes. TypeScript handles the calculations. The app adds the Vietnamese lunar calendar, place names and historical time zones, and uses true solar time for Tử Vi. For births abroad, it uses IANA time zones and accounts for daylight saving.</p>
+        <p>The model receives structured facts and the meanings of each star and number. The server checks its terms against the calculated facts, retries once and returns the reading credit if the retry fails. The prompt rules out certain predictions and advice on health or investing.</p>
+        <p>Caching, a site-wide budget cap and bot protection help manage costs. The app has light and dark modes, can be installed on a phone, and generates PDFs with a cover on the device.</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap case-copy">
+        <p class="eyebrow">04 / Tứ Mệnh</p>
+        <h2>Sources and licenses</h2>
+        <table class="case-table">
+          <thead><tr><th scope="col">Source</th><th scope="col">Use</th><th scope="col">License</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">ziwei-doushu</th><td>Tử Vi chart calculation</td><td>MIT; retains copyright notice</td></tr>
+            <tr><th scope="row">王多鱼AI interpretation guide v4.0</th><td>Reference for the twelve palaces</td><td>CC BY 4.0; attribution provided</td></tr>
+            <tr><th scope="row">Tử Vi Toàn Thư, Cốt Tủy Phú and the I Ching</th><td>Interpretations, hexagrams and lines</td><td>Public domain</td></tr>
+            <tr><th scope="row">astronomy-engine</th><td>Planetary positions and moon phases</td><td>MIT</td></tr>
+            <tr><th scope="row">1909 Rider–Waite–Smith Tarot</th><td>Card meanings; original project artwork</td><td>Public domain</td></tr>
+          </tbody>
+        </table>
+        <p>Classical texts are presented in the original Chinese, a Sino-Vietnamese reading and an original Vietnamese explanation. The project excludes non-commercial sources and does not copy copyrighted readings. Readings are for reference and entertainment; astrology is not scientifically validated.</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap case-copy">
+        <p class="eyebrow">05 / Tứ Mệnh</p>
+        <h2>What sets it apart</h2>
+        <dl class="case-differences">
+          <dt>One profile, four systems</dt><dd>Enter birth details once to access all four chart systems and a combined reading, alongside Tarot and the I Ching.</dd>
+          <dt>Vietnamese calendar and time</dt><dd>Uses local lunar dates, place names and historical time zones rather than applying today’s time zone to every birth year.</dd>
+          <dt>Readings grounded in chart data</dt><dd>Calculates charts separately, verifies the interpretation and returns the credit if the reading still fails the check.</dd>
+          <dt>Privacy and readable language</dt><dd>No sign-in required or names sent to the AI provider; preserves Sino-Vietnamese terms and explains them in original Vietnamese prose.</dd>
+        </dl>
+      </div>
+    </section>
+    <section>
+      <div class="wrap case-copy">
+        <p class="eyebrow">06 / Tứ Mệnh</p>
+        <h2>Business model</h2>
+        <p>Basic charts are free and include 3 readings a day. Detailed packages are one-time unlocks, not subscriptions. Payments use VietQR and are confirmed through SePay; the app does not store card details.</p>
+        <p class="eyebrow">As of 17 December 2026</p>
+        <table class="case-table">
+          <thead><tr><th scope="col">Package</th><th scope="col">Price</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Detailed reading for 1 chart</th><td>99,000 VND</td></tr>
+            <tr><th scope="row">All 4 charts</th><td>199,000 VND</td></tr>
+            <tr><th scope="row">Compatibility across 4 systems</th><td>149,000 VND</td></tr>
+            <tr><th scope="row">2027 yearly outlook</th><td>199,000 VND</td></tr>
+            <tr><th scope="row">Complete bundle</th><td>349,000 VND</td></tr>
+            <tr><th scope="row">Extra reading credits</th><td>29,000 VND</td></tr>
+          </tbody>
+        </table>
+        <p>Ads are not enabled. They may be added later to free tools such as the calendar or daily card, but not to paid reading pages.</p>
+      </div>
+    </section>
+    <section>
+      <div class="wrap case-copy">
+        <p class="eyebrow">07 / Tứ Mệnh</p>
+        <h2>Status and next steps</h2>
+        <p><strong>Launching soon</strong></p>
+        <p>The full set of chart systems, readings, payments, PDFs with a cover and the installable app have been tested privately.</p>
+        <p>Next: prepare the hosting for launch, then improve reading previews, share images and discovery, and publish content for the 2027 yearly outlook.</p>
+      </div>
+    </section>
+    <section id="lien-he">
+      <div class="wrap contact-grid">
+        <div><p class="eyebrow">04 / Contact</p><h2>Contact</h2><p class="lead">Get in touch about Scrum Master or Project Coordinator opportunities, or the projects above.</p></div>
+        <div><div class="actions"><a class="button" href="mailto:duongnguyendang.work@gmail.com">Send email</a><a class="button" href="files/CV-Nguyen-Dang-Duong-SM-PO-EN.pdf" type="application/pdf">Download CV (PDF)</a></div><a class="email" href="mailto:duongnguyendang.work@gmail.com">duongnguyendang.work@gmail.com</a><div class="contact-links"><a href="https://www.linkedin.com/in/nguyen-dang-duong/">LinkedIn</a></div></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">Dương Nguyễn · 2026</footer>
+</body>
+</html>
